@@ -1,0 +1,6 @@
+# Atlas Router — model and cost strategy
+Separate model used to build ATLAS from model used at runtime. Provider-neutral interface, approved model IDs and endpoints only. Do not assume availability of Astra, Sol, GPT-5.5, Opus or Gemini labels or prior quoted prices/scores; verify current enterprise catalog, actual billing and data policy before procurement. Earlier conversation figures are not validated for this package.
+
+Proposed experiment: strongest approved reasoning model for architecture/planner/high-risk review, cheaper approved coding model for bounded worker tasks and docs; deterministic tools for graph, matching, scheduling and schema. Single-model baseline first; no automatic fallback to unapproved provider. Route by complexity, risk, budget and data class; cap retries and context. Independent review can be human or approved model with independent evidence.
+
+Measure input/cache read/cache write/output tokens, actual billed cost, latency, retry count, tool cost and independent pass. Cost per secure feature = all run costs / independently passing features; undefined if zero. Compare identical tasks, budgets, tools and permissions. No numerical cost savings claim before benchmark. If model endpoint unavailable, manual mode; no source upload workaround.

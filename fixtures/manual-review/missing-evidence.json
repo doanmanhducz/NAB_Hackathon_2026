@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1.0",
+  "packet_id": "m0-missing-evidence",
+  "source_kind": "synthetic",
+  "base_revision": "demo-base-01",
+  "current_revision": "demo-base-01",
+  "candidate_revision": "demo-proposal-02",
+  "allowed_paths": ["docs/release-note.md"],
+  "changed_paths": ["docs/release-note.md"],
+  "required_checks": [
+    {
+      "id": "NOTE-TITLE",
+      "requirement": "The release note heading is exactly 'Report export'.",
+      "evidence_refs": []
+    }
+  ],
+  "evidence": []
+}

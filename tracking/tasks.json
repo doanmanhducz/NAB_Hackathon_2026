@@ -1,0 +1,882 @@
+{
+  "schema_version": "1.0",
+  "baseline": "1.0.0",
+  "tasks": [
+    {
+      "id": "T00",
+      "phase": "0",
+      "priority": "P0",
+      "title": "Readiness and capability inventory",
+      "depends_on": [],
+      "decision_gates": [],
+      "work": "Read docs, inspect only approved workspace metadata, prepare questions; no execution",
+      "deliverables": "Readiness report and capability profile",
+      "acceptance": "Capability matrix; inventory and scope report; unresolved decisions explicitly OPEN",
+      "review": "No permissions inferred; missing approvals block dependent work",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T01",
+      "phase": "1",
+      "priority": "P0",
+      "title": "Versioned contracts and synthetic fixtures",
+      "depends_on": [
+        "T00"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Define graph, plan, worker, tool, event, evidence and gate envelopes; reject invalid references",
+      "deliverables": "schemas/, fixtures/contracts/",
+      "acceptance": "Schema validation positive/negative fixtures; stable IDs and unknown states",
+      "review": "Independent contract review; draft allowed before D06",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T23",
+      "phase": "1",
+      "priority": "P0",
+      "title": "Core ports and static plugin registry",
+      "depends_on": [
+        "T01"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Define minimal interfaces, dependency direction, registry metadata; no dynamic imports",
+      "deliverables": "core/, ports/, registry schema",
+      "acceptance": "Fake adapter swap without core edits; incompatible manifest rejected",
+      "review": "Contract tests and no speculative infrastructure",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T02",
+      "phase": "1",
+      "priority": "P0",
+      "title": "File-native storage and recovery",
+      "depends_on": [
+        "T01",
+        "T23"
+      ],
+      "decision_gates": [
+        "D01",
+        "D07"
+      ],
+      "work": "Implement immutable revisions, single writer, manifest pointer, query/index and recovery",
+      "deliverables": "adapters/storage/, fixtures/storage/",
+      "acceptance": "Atomic publication, crash windows, stale revisions, duplicate event and corruption fixtures",
+      "review": "Authorized test evidence; no database dependency",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T03",
+      "phase": "1",
+      "priority": "P0",
+      "title": "Guard and approved tool registry",
+      "depends_on": [
+        "T01",
+        "T23"
+      ],
+      "decision_gates": [
+        "D02",
+        "D07"
+      ],
+      "work": "Implement typed requests, pinned registry, output bounds, canonical paths; verify host boundary",
+      "deliverables": "policies/, tools/registry.json, guard/",
+      "acceptance": "Denied path/network/command/modified tool cases; host enforcement evidence",
+      "review": "Independent security owner review; no prompt-only enforcement",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T24",
+      "phase": "1",
+      "priority": "P0",
+      "title": "Cursor integration and manual fallback",
+      "depends_on": [
+        "T01",
+        "T03"
+      ],
+      "decision_gates": [
+        "D07",
+        "D09"
+      ],
+      "work": "Map verified native capabilities; create minimal rules/skills/agent adapter; no SDK requirement",
+      "deliverables": "adapters/cursor/, adapters/manual/, .cursor/",
+      "acceptance": "Capability matrix; contract roundtrip and manual fallback; unsupported features explicit",
+      "review": "No unsupported dispatch claims; approved launcher only",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T25",
+      "phase": "2",
+      "priority": "P0",
+      "title": "Project discovery and profiling",
+      "depends_on": [
+        "T03",
+        "T23"
+      ],
+      "decision_gates": [
+        "D01",
+        "D04"
+      ],
+      "work": "Inventory and fingerprint approved roots; detect stack and domain hints; record coverage",
+      "deliverables": "modules/discovery/, fixtures/discovery/",
+      "acceptance": "Known/mixed/unsupported framework and excluded path fixtures",
+      "review": "Owner confirms domain; no live DB access",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T04",
+      "phase": "2",
+      "priority": "P0",
+      "title": "Reuse first script and build extractor adapter",
+      "depends_on": [
+        "T03",
+        "T25"
+      ],
+      "decision_gates": [
+        "D01",
+        "D02"
+      ],
+      "work": "Inventory old scripts; wrap approved one; add missing extraction only where necessary",
+      "deliverables": "adapters/language/, tools/extractors/",
+      "acceptance": "Original/wrapped output parity; route, function, control and dependency fixture coverage",
+      "review": "Pin approved digest; unsupported constructs unknown",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T05",
+      "phase": "2",
+      "priority": "P0",
+      "title": "Banking domain pack and invariants",
+      "depends_on": [
+        "T01",
+        "T25"
+      ],
+      "decision_gates": [
+        "D04"
+      ],
+      "work": "Define operations, states, actors, ownership, authorization, idempotency and audit obligations",
+      "deliverables": "knowledge/static/domain/, modules/domain/",
+      "acceptance": "Owner-approved workflow fixture and invariant mapping",
+      "review": "No inferred business certification",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T06",
+      "phase": "2",
+      "priority": "P0",
+      "title": "Intended and observed baseline graph",
+      "depends_on": [
+        "T02",
+        "T04",
+        "T05"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Build typed graph views, stable IDs, index, graph query and bounded traversal",
+      "deliverables": "modules/map/, fixtures/graph/",
+      "acceptance": "Gold node/edge comparison; provenance and partial coverage",
+      "review": "Inferred and extracted edges separated",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T07",
+      "phase": "3",
+      "priority": "P0",
+      "title": "Offline advisory import and CVE mapping",
+      "depends_on": [
+        "T03",
+        "T06"
+      ],
+      "decision_gates": [
+        "D08"
+      ],
+      "work": "Normalize resolved packages; verify approved snapshot; match ecosystem versions; link evidence",
+      "deliverables": "modules/intel/, fixtures/advisory/",
+      "acceptance": "Version boundary, alias, stale, unsupported ecosystem and unknown reachability fixtures",
+      "review": "No network; fictional demo data labeled",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T08",
+      "phase": "3",
+      "priority": "P0",
+      "title": "Graph delta and impact closure",
+      "depends_on": [
+        "T06"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Compute changed nodes/edges and reverse dependencies; broaden on uncertain coverage",
+      "deliverables": "modules/map/impact/, fixtures/impact/",
+      "acceptance": "Gold impacted closure including shared controls and unknowns",
+      "review": "Full rebuild comparison; no unrelated refactor",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T26",
+      "phase": "3",
+      "priority": "P0",
+      "title": "Incremental indexing and context compilation",
+      "depends_on": [
+        "T08",
+        "T07"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Implement content keys, scoped retrieval, lazy skill selection, budgets and fallback",
+      "deliverables": "modules/context/, adapters/storage/indexes/",
+      "acceptance": "Cold/warm fixture parity; policy included; stale cache invalidated; truncation explicit",
+      "review": "Security coverage parity before optimization",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T09",
+      "phase": "3",
+      "priority": "P0",
+      "title": "Adaptive Planner and task DAG",
+      "depends_on": [
+        "T05",
+        "T08",
+        "T26"
+      ],
+      "decision_gates": [
+        "D05",
+        "D06"
+      ],
+      "work": "Build structured plan proposal and worker contract; use approved model or manual plan",
+      "deliverables": "modules/planner/, fixtures/plans/",
+      "acceptance": "Reject cycles, invalid scope, missing mandatory rule and unknown critical evidence",
+      "review": "Core validates; planner cannot grant permissions",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T10",
+      "phase": "4",
+      "priority": "P0",
+      "title": "Sequential Core and dispatch lifecycle",
+      "depends_on": [
+        "T02",
+        "T03",
+        "T09",
+        "T24"
+      ],
+      "decision_gates": [
+        "D07"
+      ],
+      "work": "Implement state transitions, ready queue and manual/Cursor-mediated dispatch",
+      "deliverables": "core/, adapters/manual/",
+      "acceptance": "Resume, approval, budget, retry, dependency and failure tests",
+      "review": "No autonomous spawning claim; persist accepted transitions",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T27",
+      "phase": "4",
+      "priority": "P0",
+      "title": "Observability and error taxonomy",
+      "depends_on": [
+        "T10"
+      ],
+      "decision_gates": [
+        "D07"
+      ],
+      "work": "Add trace IDs, structured events, typed errors, bounded metrics",
+      "deliverables": "modules/trace/, fixtures/trace/",
+      "acceptance": "Trace failure from requirement to gate; redaction fixture",
+      "review": "No raw secrets/source in default logs",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T11",
+      "phase": "4",
+      "priority": "P0",
+      "title": "Worker reconciliation and drift",
+      "depends_on": [
+        "T04",
+        "T10",
+        "T27"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Re-extract observed delta independently; compare intended graph and change budget",
+      "deliverables": "modules/verify/reconcile/",
+      "acceptance": "Stale proposal, drift, out-of-scope patch and missing evidence tests",
+      "review": "Worker cannot self-approve high-risk change",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T12",
+      "phase": "5",
+      "priority": "P0",
+      "title": "Security ledger and phase handoff",
+      "depends_on": [
+        "T11"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Implement ledger lifecycle, evidence references and generated handoff",
+      "deliverables": "modules/trace/, docs generation",
+      "acceptance": "Threat-to-rule-to-action-to-evidence trace with residual risk",
+      "review": "No static/runtime conflation",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T13",
+      "phase": "5",
+      "priority": "P0",
+      "title": "Independent evidence fixture validation",
+      "depends_on": [
+        "T03",
+        "T12"
+      ],
+      "decision_gates": [
+        "D03"
+      ],
+      "work": "Validate synthetic evidence envelopes against frozen source revisions; preserve provenance and uncertainty",
+      "deliverables": "modules/verify/fixtures/, fixtures/evidence/",
+      "acceptance": "Valid, stale, malformed and unmatched evidence fixtures; reject gold-label leakage",
+      "review": "No synthetic fixture presented as actual runtime evidence",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T14",
+      "phase": "5",
+      "priority": "P0",
+      "title": "Legacy scope and debt triage",
+      "depends_on": [
+        "T08",
+        "T11"
+      ],
+      "decision_gates": [
+        "D04",
+        "D06"
+      ],
+      "work": "Apply change budget and risk routing to brownfield feature",
+      "deliverables": "modules/verify/scope/, fixtures/legacy/",
+      "acceptance": "Denied scope expansion; unrelated debt separated; related critical unknown escalated",
+      "review": "Owner approval for exceptions; no broad refactor",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T15",
+      "phase": "6",
+      "priority": "P0",
+      "title": "Static gate and external handoff",
+      "depends_on": [
+        "T12",
+        "T13",
+        "T14"
+      ],
+      "decision_gates": [
+        "D06",
+        "D07"
+      ],
+      "work": "Implement gate statuses and approved external evidence import contract",
+      "deliverables": "modules/verify/gates/",
+      "acceptance": "Missing evidence blocks; external verification pending; no self-release",
+      "review": "Independent release authority remains external",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T16",
+      "phase": "6",
+      "priority": "P0",
+      "title": "Business chain-risk candidate reasoning",
+      "depends_on": [
+        "T05",
+        "T08"
+      ],
+      "decision_gates": [
+        "D04"
+      ],
+      "work": "Link conditions, controls, shared invariant and evidence; bound graph traversal",
+      "deliverables": "modules/domain/risk/, fixtures/chains/",
+      "acceptance": "Supported, contradicted and unknown chain fixtures",
+      "review": "No live exploit requests or exploitability claim",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T17",
+      "phase": "6",
+      "priority": "P0",
+      "title": "Evidence invalidation and targeted QA",
+      "depends_on": [
+        "T12",
+        "T15",
+        "T26"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Implement evidence keys, reuse, invalidation and targeted independent checks",
+      "deliverables": "modules/verify/evidence/",
+      "acceptance": "Changed source, policy, advisory and config stale affected evidence; mandatory gates retained",
+      "review": "Unknown coverage broadens invalidation",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T28",
+      "phase": "6",
+      "priority": "P0",
+      "title": "Recovery and controlled uplift workflow",
+      "depends_on": [
+        "T10",
+        "T27",
+        "T17"
+      ],
+      "decision_gates": [
+        "D07"
+      ],
+      "work": "Integrate targeted recovery and proposal-only uplift queue",
+      "deliverables": "core/recovery/, tracking/improvements.json",
+      "acceptance": "Crash/retry/circuit-breaker fixtures; improvement proposal and rejected policy change",
+      "review": "Independent review required; no self-granted execution",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T29",
+      "phase": "6",
+      "priority": "P0",
+      "title": "Maintainability and integration QA",
+      "depends_on": [
+        "T23",
+        "T24",
+        "T28",
+        "T16"
+      ],
+      "decision_gates": [
+        "D06",
+        "D07"
+      ],
+      "work": "Review coupling, schemas, docs, migration, regression and recovery; resolve P0 defects",
+      "deliverables": "QA report, contract test evidence",
+      "acceptance": "Adapter swap, dependency direction, both flow walkthroughs and denial evidence",
+      "review": "No DONE on unexecuted tests",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T18",
+      "phase": "7",
+      "priority": "P0",
+      "title": "Matched benchmark and demo",
+      "depends_on": [
+        "T15",
+        "T16",
+        "T17",
+        "T29"
+      ],
+      "decision_gates": [
+        "D04",
+        "D05",
+        "D10"
+      ],
+      "work": "Run authorized baseline/ablation; show greenfield and brownfield; report failures",
+      "deliverables": "benchmark protocol/results, demo evidence",
+      "acceptance": "Raw runs, cold/warm measurements and independent oracle or explicit static-only limitation",
+      "review": "No fabricated savings or security pass",
+      "status": "TODO",
+      "owner": "DEV-C",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T19",
+      "phase": "7",
+      "priority": "P0",
+      "title": "Release candidate docs and handover",
+      "depends_on": [
+        "T18"
+      ],
+      "decision_gates": [
+        "D06"
+      ],
+      "work": "Review docs, tracker, package manifest, acceptance matrix and rollback",
+      "deliverables": "README, HANDOVER, SESSION-STATE, release notes",
+      "acceptance": "Clean setup walkthrough; traceable evidence; open blockers and exact next action",
+      "review": "Design/demo readiness distinct from production release",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T20",
+      "phase": "Later",
+      "priority": "P1",
+      "title": "Approved parallel worker adapter",
+      "depends_on": [
+        "T10",
+        "T11",
+        "T29"
+      ],
+      "decision_gates": [
+        "D07",
+        "D09"
+      ],
+      "work": "Use native parallel capability only if approved; compare sequential overhead",
+      "deliverables": "adapters/cursor/parallel/",
+      "acceptance": "Isolation, conflicting writes and stale proposals tests",
+      "review": "Single writer preserved",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T21",
+      "phase": "Later",
+      "priority": "P1",
+      "title": "Cross-repo and richer CPG adapter",
+      "depends_on": [
+        "T04",
+        "T16",
+        "T29"
+      ],
+      "decision_gates": [
+        "D01",
+        "D07"
+      ],
+      "work": "Reuse approved analyzer; link authorized service contracts",
+      "deliverables": "adapters/language/cpg/",
+      "acceptance": "ACL, unsupported edges and gold graph coverage",
+      "review": "No cross-project data leakage",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T22",
+      "phase": "Later",
+      "priority": "P1",
+      "title": "Adaptive model routing and advisory operations",
+      "depends_on": [
+        "T07",
+        "T18"
+      ],
+      "decision_gates": [
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "work": "Measure actual billing; manual selection fallback; approved import workflow",
+      "deliverables": "modules/router/, operations docs",
+      "acceptance": "Matched routing benefit and approved endpoint evidence",
+      "review": "No unapproved provider or automatic web fetch",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T30",
+      "phase": "Later",
+      "priority": "P1",
+      "title": "Second framework/domain adapter",
+      "depends_on": [
+        "T23",
+        "T29"
+      ],
+      "decision_gates": [
+        "D01",
+        "D04"
+      ],
+      "work": "Add one real adapter after MVP; measure effort and coverage",
+      "deliverables": "adapters/language/, domain pack",
+      "acceptance": "Core unchanged; contract and domain fixture tests",
+      "review": "No speculative framework expansion",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T31",
+      "phase": "Later",
+      "priority": "P2",
+      "title": "Optional database storage adapter",
+      "depends_on": [
+        "T02",
+        "T29"
+      ],
+      "decision_gates": [
+        "D01",
+        "D07",
+        "D11"
+      ],
+      "work": "Only in separately approved environment; keep file-native baseline",
+      "deliverables": "adapters/storage/optional/",
+      "acceptance": "Same storage contract, recovery and security parity; measured benefit",
+      "review": "No live customer DB connection; no mandatory dependency",
+      "status": "TODO",
+      "owner": "DEV-A",
+      "reviewer": "DEV-C",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    },
+    {
+      "id": "T32",
+      "phase": "Later",
+      "priority": "P1",
+      "title": "Research and competitive evidence verification",
+      "depends_on": [
+        "T00"
+      ],
+      "decision_gates": [],
+      "work": "Verify 2024+ bibliography in separately authorized research environment; remove unsupported claims",
+      "deliverables": "research-basis.md, claim ledger",
+      "acceptance": "Publisher metadata, research scope and claim ledger",
+      "review": "No browsing from restricted workspace",
+      "status": "TODO",
+      "owner": "DEV-B",
+      "reviewer": "DEV-A",
+      "evidence": [],
+      "changed_files": [],
+      "source_fingerprint": null,
+      "blockers": [],
+      "next_action": "Confirm eligibility and propose scoped work",
+      "updated_at": null
+    }
+  ]
+}

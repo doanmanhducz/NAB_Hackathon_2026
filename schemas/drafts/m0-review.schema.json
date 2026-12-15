@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atlas:draft:m0-review:0.1.0",
+  "title": "ATLAS M0 review input (draft)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "packet_id", "source_kind", "base_revision", "current_revision",
+    "candidate_revision", "allowed_paths", "changed_paths", "required_checks", "evidence"
+  ],
+  "properties": {
+    "schema_version": { "const": "0.1.0" },
+    "packet_id": { "$ref": "#/$defs/id" },
+    "source_kind": { "enum": ["synthetic", "operator-supplied"] },
+    "base_revision": { "$ref": "#/$defs/id" },
+    "current_revision": { "$ref": "#/$defs/id" },
+    "candidate_revision": { "$ref": "#/$defs/id" },
+    "allowed_paths": {
+      "type": "array", "uniqueItems": true,
+      "items": { "$ref": "#/$defs/path" }
+    },
+    "changed_paths": {
+      "type": "array", "uniqueItems": true,
+      "items": { "$ref": "#/$defs/path" }
+    },
+    "required_checks": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "requirement", "evidence_refs"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "requirement": { "type": "string", "minLength": 1 },
+          "evidence_refs": {
+            "type": "array", "uniqueItems": true,
+            "items": { "$ref": "#/$defs/id" }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "candidate_revision", "artifact", "locator"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "candidate_revision": { "$ref": "#/$defs/id" },
+          "artifact": { "$ref": "#/$defs/path" },
+          "locator": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$" },
+    "path": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9._-]*(/[A-Za-z0-9_][A-Za-z0-9._-]*)*$" }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "architecture_baseline": "1.0.0",
+  "roles": {
+    "DEV-A": "Lead architect, core intelligence, integration and sole merge coordinator",
+    "DEV-B": "Cursor integration, domain packs and legacy policy adapter",
+    "DEV-C": "Verification, observability, benchmark and delivery"
+  },
+  "pull_requests": [
+    {
+      "id": "F00",
+      "owner": "DEV-A",
+      "title": "Readiness and contract freeze",
+      "tasks": [
+        "T00",
+        "T01",
+        "T23"
+      ],
+      "merge_after": "None; D06 required for contract approval",
+      "status": "TODO"
+    },
+    {
+      "id": "A01",
+      "owner": "DEV-A",
+      "title": "Storage and guarded tools",
+      "tasks": [
+        "T02",
+        "T03"
+      ],
+      "merge_after": "F00",
+      "status": "TODO"
+    },
+    {
+      "id": "A02",
+      "owner": "DEV-A",
+      "title": "Discovery and extractor",
+      "tasks": [
+        "T25",
+        "T04"
+      ],
+      "merge_after": "A01",
+      "status": "TODO"
+    },
+    {
+      "id": "B01",
+      "owner": "DEV-B",
+      "title": "Cursor and domain packs",
+      "tasks": [
+        "T24",
+        "T05"
+      ],
+      "merge_after": "F00 for draft; A01/A02 for acceptance",
+      "status": "TODO"
+    },
+    {
+      "id": "A03",
+      "owner": "DEV-A",
+      "title": "Attack Map and offline CVE",
+      "tasks": [
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "merge_after": "A02, B01",
+      "status": "TODO"
+    },
+    {
+      "id": "A04",
+      "owner": "DEV-A",
+      "title": "Context and planner",
+      "tasks": [
+        "T26",
+        "T09",
+        "T16"
+      ],
+      "merge_after": "A03",
+      "status": "TODO"
+    },
+    {
+      "id": "A05",
+      "owner": "DEV-A",
+      "title": "Orchestration lifecycle",
+      "tasks": [
+        "T10"
+      ],
+      "merge_after": "A04, B01",
+      "status": "TODO"
+    },
+    {
+      "id": "C01",
+      "owner": "DEV-C",
+      "title": "Observability",
+      "tasks": [
+        "T27"
+      ],
+      "merge_after": "A05; mock draft earlier",
+      "status": "TODO"
+    },
+    {
+      "id": "A06",
+      "owner": "DEV-A",
+      "title": "Reconciliation",
+      "tasks": [
+        "T11"
+      ],
+      "merge_after": "C01",
+      "status": "TODO"
+    },
+    {
+      "id": "B02",
+      "owner": "DEV-B",
+      "title": "Legacy scope and debt triage",
+      "tasks": [
+        "T14"
+      ],
+      "merge_after": "A06",
+      "status": "TODO"
+    },
+    {
+      "id": "C02",
+      "owner": "DEV-C",
+      "title": "Ledger and evidence fixture validation",
+      "tasks": [
+        "T12",
+        "T13"
+      ],
+      "merge_after": "A06",
+      "status": "TODO"
+    },
+    {
+      "id": "C03",
+      "owner": "DEV-C",
+      "title": "Static gate and evidence invalidation",
+      "tasks": [
+        "T15",
+        "T17"
+      ],
+      "merge_after": "B02, C02",
+      "status": "TODO"
+    },
+    {
+      "id": "C04",
+      "owner": "DEV-C",
+      "title": "Recovery and uplift",
+      "tasks": [
+        "T28"
+      ],
+      "merge_after": "C03",
+      "status": "TODO"
+    },
+    {
+      "id": "A07",
+      "owner": "DEV-A",
+      "title": "Integration QA",
+      "tasks": [
+        "T29"
+      ],
+      "merge_after": "C04, A04",
+      "status": "TODO"
+    },
+    {
+      "id": "C05",
+      "owner": "DEV-C",
+      "title": "Matched benchmark and demo",
+      "tasks": [
+        "T18"
+      ],
+      "merge_after": "A07",
+      "status": "TODO"
+    },
+    {
+      "id": "A08",
+      "owner": "DEV-A",
+      "title": "Release candidate and final handover",
+      "tasks": [
+        "T19"
+      ],
+      "merge_after": "C05",
+      "status": "TODO"
+    }
+  ],
+  "optional_tasks": [
+    "T20",
+    "T21",
+    "T22",
+    "T30",
+    "T31",
+    "T32"
+  ],
+  "note": "Task DAG and approval gates remain authoritative; PR order is a proposed integration sequence, not authorization."
+}

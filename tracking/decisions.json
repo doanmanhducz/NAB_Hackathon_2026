@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "decisions": [
+    {
+      "id": "D01",
+      "question": "Target stack, approved Python/runtime, filesystem locking and atomic rename semantics",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D02",
+      "question": "Existing scripts inventory, review, pinned digests and tool approval",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D03",
+      "question": "Independent synthetic evidence fixture provenance, permitted data and oracle isolation",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D04",
+      "question": "Synthetic banking workflow, owner-approved invariants and independent oracle or static-only scope",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D05",
+      "question": "Approved model endpoint, source classification, retention and billing; or manual-only plan",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D06",
+      "question": "Contract/schema and static/release gate policy approval",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D07",
+      "question": "Host enforcement, allowed roots, approved launcher and authorized test runner",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D08",
+      "question": "Advisory curator, snapshot integrity, coverage and freshness policy; or synthetic-only scope",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D09",
+      "question": "Cursor installed version, native capabilities, internal storage restrictions and enterprise policy",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D10",
+      "question": "Benchmark protocol, baseline, budgets, independent oracle and thresholds approved before runs",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    },
+    {
+      "id": "D11",
+      "question": "Separate approval for optional database adapter in non-restricted environment",
+      "status": "OPEN",
+      "owner": "DEV-A",
+      "decision": null,
+      "evidence": [],
+      "scope": null,
+      "expiry": null
+    }
+  ]
+}
