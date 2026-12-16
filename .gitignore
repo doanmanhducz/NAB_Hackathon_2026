@@ -1,0 +1,78 @@
+# ATLAS — keep real data, secrets and runtime state out of Git.
+# Policy: synthetic fixtures only until approved; no shared runtime KDB or
+# secrets in Git (docs/team-delivery-plan.md). This file is a safety net, not
+# an enforcement boundary — review what you stage.
+
+# --- ATLAS runtime state (per-project protected KDB, see docs/architecture.md)
+.atlas/
+
+# --- Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+*.secret
+*.secrets
+
+# --- Data exports and dumps (real data must never be committed).
+# Synthetic, labelled data belongs under fixtures/ or benchmarks/ only.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.har
+!fixtures/**/*.csv
+!fixtures/**/*.tsv
+!benchmarks/**/*.csv
+!benchmarks/**/*.tsv
+exports/
+dumps/
+data/raw/
+
+# --- Logs, traces and run output (may contain source or personal data)
+*.log
+logs/
+*.jsonl
+!fixtures/**/*.jsonl
+!benchmarks/**/*.jsonl
+tmp/
+scratch/
+
+# --- Personal plans and local drafts
+*.local.md
+drafts/local/
+
+# --- OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Language caches and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+coverage/
