@@ -1,0 +1,23 @@
+{"id":"e.b01","source":"act.customer","target":"ep.fe.home","relation":"INVOKES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b02","source":"svc.frontend","target":"ep.fe.home","relation":"EXPOSES","provenance":"boa@f86183a:src/frontend/frontend.py:99","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b03","source":"ep.fe.home","target":"fn.fe.home","relation":"HANDLED_BY","provenance":"boa@f86183a:src/frontend/frontend.py:99-100","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b04","source":"ep.fe.home","target":"bnd.internet","relation":"CROSSES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b05","source":"fn.fe.home","target":"ep.hist.get","relation":"INVOKES","provenance":"boa@f86183a:src/frontend/frontend.py:125-129 (history call)","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b06","source":"ep.hist.get","target":"bnd.cluster","relation":"CROSSES","provenance":"boa@f86183a:src/frontend/frontend.py:798","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b07","source":"svc.history","target":"ep.hist.get","relation":"EXPOSES","provenance":"boa@f86183a:src/ledger/transactionhistory/","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b08","source":"ep.hist.get","target":"fn.hist.get","relation":"HANDLED_BY","provenance":"TransactionHistoryController.java:166-167","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b09","source":"fn.hist.get","target":"ds.ledgerdb","relation":"READS","provenance":"via TransactionCache/LedgerReader; cache indirection not traced","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b10","source":"fn.hist.get","target":"op.view_history","relation":"IMPLEMENTS","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b11","source":"op.view_history","target":"inv.own_account","relation":"SUBJECT_TO","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b12","source":"ctl.jwt_rs256","target":"ep.hist.get","relation":"ENFORCES","provenance":"JWTVerifierGenerator.java:60; Controller.java:175","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b13","source":"ctl.acct_claim","target":"ep.hist.get","relation":"ENFORCES","provenance":"TransactionHistoryController.java:175-182","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b14","source":"ctl.history_limit","target":"fn.hist.get","relation":"ENFORCES","provenance":"TransactionCache.java:62,69","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b15","source":"svc.ledgerwriter","target":"ep.lw.post","relation":"EXPOSES","provenance":"LedgerWriterController.java:133","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b16","source":"ep.lw.post","target":"ds.ledgerdb","relation":"WRITES","provenance":"LedgerWriterController.java:177 transactionRepository.save","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b17","source":"svc.contacts","target":"ep.ct.post","relation":"EXPOSES","provenance":"contacts.py:93","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b18","source":"ep.ct.post","target":"ds.accountsdb","relation":"WRITES","provenance":"contacts.py:134 contacts_db.add_contact (not traced further)","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b19","source":"ctl.label_regex","target":"ep.ct.post","relation":"ENFORCES","provenance":"contacts.py:170","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b20","source":"svc.userservice","target":"ep.us.login","relation":"EXPOSES","provenance":"userservice.py:230","certainty":"extracted","evidence_refs":[]}
+{"id":"e.b21","source":"tc.b1","target":"ctl.jwt_rs256","relation":"MITIGATED_BY","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b22","source":"tc.b2","target":"ctl.acct_claim","relation":"MITIGATED_BY","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.b23","source":"tc.b2","target":"inv.own_account","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}

@@ -1,0 +1,47 @@
+{"id":"e.p01","source":"act.customer","target":"ep.exp.create","relation":"INVOKES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p02","source":"act.customer","target":"ep.exp.status","relation":"INVOKES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p03","source":"act.customer","target":"ep.exp.download","relation":"INVOKES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p04","source":"svc.export","target":"ep.exp.create","relation":"EXPOSES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p05","source":"svc.export","target":"ep.exp.status","relation":"EXPOSES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p06","source":"svc.export","target":"ep.exp.download","relation":"EXPOSES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p07","source":"ep.exp.create","target":"fn.exp.create","relation":"HANDLED_BY","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p08","source":"ep.exp.download","target":"fn.exp.download","relation":"HANDLED_BY","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p09","source":"fn.exp.create","target":"ds.export_jobs","relation":"WRITES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2,H3","certainty":"declared","evidence_refs":[]}
+{"id":"e.p10","source":"fn.exp.create","target":"ds.audit_log","relation":"WRITES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4","certainty":"declared","evidence_refs":[]}
+{"id":"e.p11","source":"fn.exp.processor","target":"ds.ledgerdb","relation":"READS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending); new read path to existing ledger-db","certainty":"declared","evidence_refs":[]}
+{"id":"e.p12","source":"fn.exp.processor","target":"bnd.processor","relation":"CROSSES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p13","source":"fn.exp.processor","target":"ds.export_files","relation":"WRITES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p14","source":"fn.exp.processor","target":"ds.export_jobs","relation":"WRITES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2","certainty":"declared","evidence_refs":[]}
+{"id":"e.p15","source":"fn.exp.download","target":"ds.export_jobs","relation":"READS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1","certainty":"declared","evidence_refs":[]}
+{"id":"e.p16","source":"fn.exp.download","target":"ds.export_files","relation":"READS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1","certainty":"declared","evidence_refs":[]}
+{"id":"e.p17","source":"fn.exp.download","target":"ds.audit_log","relation":"WRITES","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4","certainty":"declared","evidence_refs":[]}
+{"id":"e.p18","source":"fn.exp.create","target":"op.request_export","relation":"IMPLEMENTS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p19","source":"fn.exp.processor","target":"op.process_export","relation":"IMPLEMENTS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p20","source":"fn.exp.download","target":"op.retrieve_export","relation":"IMPLEMENTS","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p21","source":"op.request_export","target":"inv.H1","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p22","source":"op.request_export","target":"inv.H3","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p23","source":"op.request_export","target":"inv.H4","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p24","source":"op.retrieve_export","target":"inv.H1","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p25","source":"op.retrieve_export","target":"inv.H4","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p26","source":"op.process_export","target":"inv.H2","relation":"SUBJECT_TO","provenance":"domain-packs/history-export.md (public synthetic; D04 owner approval pending)","certainty":"declared","evidence_refs":[]}
+{"id":"e.p27","source":"ep.exp.create","target":"ctl.jwt_rs256","relation":"REQUIRES","provenance":"gap: no ENFORCES edge from this control yet","certainty":"declared","evidence_refs":[]}
+{"id":"e.p28","source":"ep.exp.status","target":"ctl.jwt_rs256","relation":"REQUIRES","provenance":"gap: no ENFORCES edge from this control yet","certainty":"declared","evidence_refs":[]}
+{"id":"e.p29","source":"ep.exp.download","target":"ctl.jwt_rs256","relation":"REQUIRES","provenance":"gap: no ENFORCES edge from this control yet","certainty":"declared","evidence_refs":[]}
+{"id":"e.p30","source":"ep.exp.create","target":"ctl.acct_claim","relation":"REQUIRES","provenance":"gap: no ENFORCES edge from this control yet","certainty":"declared","evidence_refs":[]}
+{"id":"e.p31","source":"ep.exp.download","target":"ctl.acct_claim","relation":"REQUIRES","provenance":"gap: no ENFORCES edge from this control yet","certainty":"declared","evidence_refs":[]}
+{"id":"e.p32","source":"tc.p1","target":"inv.H1","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p33","source":"tc.p1","target":"ctl.p.owner_recheck","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p34","source":"tc.p2","target":"inv.H1","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p35","source":"tc.p2","target":"ctl.p.owner_recheck","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p36","source":"tc.p3","target":"inv.H3","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p37","source":"tc.p3","target":"ctl.p.key_scope","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p38","source":"tc.p4","target":"ds.ledgerdb","relation":"HAS_EFFECT","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p39","source":"tc.p4","target":"ctl.p.row_cap","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p40","source":"tc.p5","target":"ep.exp.download","relation":"HAS_EFFECT","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p41","source":"tc.p5","target":"ctl.acct_claim","relation":"MITIGATED_BY","provenance":"reuse existing control; binding to new routes is the action","certainty":"declared","evidence_refs":[]}
+{"id":"e.p42","source":"tc.p6","target":"inv.H2","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p43","source":"tc.p6","target":"ctl.p.processor_only","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p44","source":"tc.p7","target":"inv.H4","relation":"VIOLATES","provenance":"inferred","certainty":"inferred","evidence_refs":[]}
+{"id":"e.p45","source":"tc.p7","target":"ctl.p.audit_redact","relation":"MITIGATED_BY","provenance":"proposed","certainty":"declared","evidence_refs":[]}
+{"id":"e.p46","source":"tc.p8","target":"ctl.label_regex","relation":"MITIGATED_BY","provenance":"contacts.py:170 (upstream; export must not silently depend on it)","certainty":"extracted","evidence_refs":[]}
+{"id":"e.p47","source":"tc.p8","target":"ctl.p.csv_escape","relation":"MITIGATED_BY","provenance":"proposed defence in depth","certainty":"declared","evidence_refs":[]}
