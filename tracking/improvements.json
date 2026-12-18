@@ -1,4 +1,22 @@
 {
   "schema_version": "1.0",
-  "proposals": []
+  "proposals": [
+    {
+      "id": "IMP-DEMO-01",
+      "status": "PROPOSED",
+      "title": "Allow demo-only positioning context that names existing CI/CD scanners",
+      "trigger": "Demo scenario 01 must explain that ATLAS complements the existing pipeline stages (SCA/SAST/IaC and DAST) rather than replacing them; the audience knows them by product name.",
+      "baseline": "AGENTS.md, README.md, HANDOVER.md 'Standalone scope' forbid any commercial scanner dependency, adapter, import, fixture, demo step or product comparison.",
+      "proposed_change": "Permit product names in positioning text of demo documents only, as a description of the surrounding pipeline. Keep every other prohibition: no dependency, adapter, import of results, fixture, scoring or comparison.",
+      "affected_modules": ["demo/scenario_01/README.md"],
+      "risk": "Wording drifts into implied comparison or efficacy claims. Mitigation: review demo docs for any claim about what those products do or miss.",
+      "expected_benefit": "Positioning is understandable to the audience without changing the standalone design.",
+      "alternatives": ["Describe stages generically (SCA/SAST/DAST) and never name products. This is the current rule and remains the fallback."],
+      "tests": "Review each demo doc: product names only in the Positioning section; no result import or comparison language.",
+      "rollback": "Delete the product names from demo/scenario_01/README.md; no other file depends on them.",
+      "owner": "DEV-A",
+      "approval": "PENDING - not granted. Protected scope text in AGENTS.md/README.md/HANDOVER.md has NOT been changed.",
+      "linked_task": "T18"
+    }
+  ]
 }

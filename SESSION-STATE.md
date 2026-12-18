@@ -16,3 +16,8 @@ See [docs/team-delivery-plan.md](docs/team-delivery-plan.md) and the canonical `
 
 ## Standalone scope
 Commercial scanner integration and comparison are out of scope. T13 covers independent evidence fixture validation; D03 governs fixture provenance and oracle isolation.
+
+## Session 2026-12-18 · demo scenario 01 (draft)
+Session/date | task IDs/status | changed files | source fingerprint | evidence/test status | approvals/ADRs | risks/blockers | improvement proposals | exact next action.
+
+2026-12-18 | none changed (all 33 TODO; D01–D11 OPEN) | branch `demo/auto_merge/scenario_01`: local merge of `origin/khoa/dev-b` (PR #1) and `origin/draft/C05-benchmark-protocol` (PR #2); added `demo/scenario_01/*`, `fixtures/demo-scenario-01/*.jsonl`; removed stray `RANDOM.md` | target Bank of Anthos `f86183a9952882d77c8ed30f8e48f051ec585c51` (public, Apache-2.0, partial static read); no enterprise source | static DRAFT only; Cursor, M0 cases, EmployeeHub POC and PR #1 skill NOT_RUN; no independent review | no approvals granted; PRs #1/#2 not merged on GitHub, nothing pushed | no host enforcement, no oracle, owner approval of the history-export domain pack pending (D04); product names in demo README need DEV-A sign-off | IMP-DEMO-01 PROPOSED | DEV-A reviews the branch; DEV-C independently checks the 8 threat candidates and the baseline coverage list; decide whether to open a PR from the demo branch.
