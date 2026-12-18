@@ -1,0 +1,41 @@
+# Scenario 01 · Shift-left threat map for a new function
+
+> DRAFT · public source · static · execution NOT_RUN · release NOT_ASSESSED · no task status changed (all 33 stay TODO)
+
+## What this is
+A threat map of a public, education-grade bank application (**Bank of Anthos**, Google, Apache-2.0, commit `f86183a`) and **how the map changes when a new function is added** ("export transaction history"). Each change ends in a call to action for the developer.
+
+Branch `demo/auto_merge/scenario_01` = `main` + PR #1 (`khoa/dev-b`: ATLAS skill, EmployeeHub POC, history-export domain pack) + PR #2 (`draft/C05-benchmark-protocol`). Merged **locally only**; nothing pushed, PRs untouched.
+
+## Positioning
+Current flow: requirement → Cursor implements → review → push to GitHub → CI/CD runs **Snyk** (SCA, SAST, IaC) and **Invicti** (DAST).
+
+ATLAS is a **design-time complement**, not an alternative:
+- It acts *before* code exists, on the requirement and the existing map.
+- It outputs a focus list for the developer and reviewer, and route/dependency hints for the later stages.
+- It does **not** run, import, score or compare against those tools. It claims nothing about what they would or would not find.
+- Naming the products here is positioning context only. The repository's "Standalone scope" (`AGENTS.md`, `README.md`, `HANDOVER.md`) forbids product comparison and demo steps naming scanners; a scope amendment is proposed in `tracking/improvements.json` (IMP-DEMO-01) for DEV-A to approve. Until then, names appear in this README only.
+
+## Files
+| File | Purpose |
+|---|---|
+| [baseline-map.md](baseline-map.md) | How the history read works today, controls and threat hypotheses |
+| [delta-map.md](delta-map.md) | What the new function adds; control gaps shown as dotted edges |
+| [threats-and-cta.md](threats-and-cta.md) | Threat candidate → developer action → reviewer evidence → hint for later stages |
+| [cost-roi-model.md](cost-roi-model.md) | Formulas and blanks, no invented numbers |
+| [demo-script.md](demo-script.md) | 7-minute walkthrough |
+| `../../fixtures/demo-scenario-01/*.jsonl` | Machine-readable nodes/edges (`docs/graph-schema.md` fields) |
+
+## Success criteria
+1. The map yields actions a developer can take in the same PR.
+2. The cost versus return is expressed as a measurable model, accepted by the owner.
+
+## Limits (read before presenting)
+- Coverage of the target is partial and listed in `baseline-map.md`. Anything not read is `UNKNOWN`.
+- The new function does not exist in the target; paths and symbols are illustrative. Business rules come from a synthetic domain pack whose owner approval is pending.
+- Threats are candidates from static reasoning. Reachability is not exploitability. No runtime evidence exists.
+- No Cursor was available, so the M0 prompt, EmployeeHub POC and the PR #1 skill were **not exercised**. PR #1 itself records that its follow-up fixes are untested.
+- One scenario is an anecdote. ROI needs the benchmark (D10) and an independent oracle (D03).
+
+## Reproduce
+Clone the target at the pinned commit, read the cited file:line from the `provenance` of each record. No command needs to run the target application.
