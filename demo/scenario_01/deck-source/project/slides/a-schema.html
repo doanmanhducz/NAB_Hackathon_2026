@@ -1,0 +1,16 @@
+<section id="a-schema" data-transition="fade">
+<p class="eyebrow">Appendix · engineers</p>
+<h2>Records and IDs</h2>
+<table class="compact">
+<tr><th style="width:24%">Item</th><th>Value</th></tr>
+<tr><td>Node fields</td><td><code>id</code> <code>type</code> <code>namespace</code> <code>attributes</code> <code>provenance</code> <code>certainty</code> <code>status</code></td></tr>
+<tr><td>Edge fields</td><td><code>id</code> <code>source</code> <code>target</code> <code>relation</code> <code>provenance</code> <code>certainty</code> <code>evidence_refs</code></td></tr>
+<tr><td>ID example</td><td><code>boa:ep:transactionhistory:GET:/transactions/:accountId</code></td></tr>
+<tr><td>Certainty used</td><td>declared, extracted, inferred. Nothing is verified. Evidence refs: MISSING on every record.</td></tr>
+<tr><td>Size</td><td>58 nodes and 71 edges: 25 and 23 baseline, 33 and 48 added by the export feature</td></tr>
+<tr><td>Control gap rule</td><td>A <code>REQUIRES</code> edge with no matching <code>ENFORCES</code> edge. The delta has 5.</td></tr>
+</table>
+<p class="small" style="margin-top:24px">Schema from the ATLAS graph-schema design. Records are JSONL under <code>fixtures/demo-scenario-01/</code>.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>11 / 14</span></div>
+<aside>The IDs were renamed to the namespace-qualified form after applying the ATLAS skill to our own map; an old-to-new table is kept in the repository. The control gap rule is the simplest check that could run in CI: it needs only the records, not the code.</aside>
+</section>

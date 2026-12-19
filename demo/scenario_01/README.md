@@ -24,6 +24,10 @@ ATLAS is a **design-time complement**, not an alternative:
 | [threats-and-cta.md](threats-and-cta.md) | Threat candidate → developer action → reviewer evidence → hint for later stages |
 | [cost-roi-model.md](cost-roi-model.md) | Formulas and blanks, no invented numbers |
 | [demo-script.md](demo-script.md) | 7-minute walkthrough |
+| [viewer.html](viewer.html) | Offline interactive map (open in a browser, no network): baseline, delta, click a threat, PR mock tab |
+| [pr-comment-mock.md](pr-comment-mock.md) | What the developer would see in a PR, and how it could fit the workflow. A mock, not a running integration |
+| [deck-source/](deck-source/) | Source of the 14-slide deck (main track 10 slides + 4 appendix slides). The live copy is a private claude.ai Slides artifact |
+| `../../fixtures/demo-scenario-01/ID-MAP.md` | Old draft ID to qualified ID table |
 | `../../fixtures/demo-scenario-01/*.jsonl` | Machine-readable nodes/edges (`docs/graph-schema.md` fields) |
 
 ## Success criteria

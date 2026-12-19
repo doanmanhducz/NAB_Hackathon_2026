@@ -1,0 +1,18 @@
+<section id="a-threats" data-transition="fade">
+<p class="eyebrow">Appendix · engineers</p>
+<h2>All 8 threat candidates</h2>
+<table class="compact">
+<tr><th style="width:36%">Candidate</th><th style="width:12%">CWE</th><th style="width:14%">Hint</th><th>Action</th></tr>
+<tr><td>Routes without token check</td><td>306</td><td><span class="tag high">HIGH</span></td><td>Reuse verify and account check</td></tr>
+<tr><td>Job id swapped between customers</td><td>639</td><td><span class="tag high">HIGH</span></td><td>Look up by job id and requester</td></tr>
+<tr><td>Export after ownership change</td><td>863</td><td><span class="tag high">HIGH</span></td><td>Check requester and current owner</td></tr>
+<tr><td>Idempotency key collision</td><td>639</td><td><span class="tag med">MEDIUM</span></td><td>Scope key to customer and account</td></tr>
+<tr><td>Unbounded export</td><td>770</td><td><span class="tag med">MEDIUM</span></td><td>Cap range, rows, concurrent jobs</td></tr>
+<tr><td>Job state tampering</td><td>285</td><td><span class="tag med">MEDIUM</span></td><td>Processor-only state changes</td></tr>
+<tr><td>Account numbers in audit or logs</td><td>532</td><td><span class="tag med">MEDIUM</span></td><td>Opaque request reference only</td></tr>
+<tr><td>CSV formula injection</td><td>1236</td><td><span class="tag low">LOW</span></td><td>Escape = + - @ cells anyway</td></tr>
+</table>
+<p class="small" style="margin-top:20px">Hints order the conversation only. Candidates, not findings. Reachability is not exploitability.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>12 / 14</span></div>
+<aside>Full wording, evidence a reviewer should expect and hints for later stages are in the threats and call-to-action file in the repository, and in the interactive map page.</aside>
+</section>

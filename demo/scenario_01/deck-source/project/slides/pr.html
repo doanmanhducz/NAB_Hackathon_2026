@@ -1,0 +1,15 @@
+<section id="pr" data-transition="fade">
+<p class="eyebrow">In the developer’s workflow</p>
+<h2>What the developer sees in the PR</h2>
+<div class="row">
+<div class="card grow" style="flex:1.2"><span class="tag mock">MOCK · not a running integration</span>
+<h3 style="margin-top:16px"><code>atlas-map-check</code> (required)</h3>
+<p>Would fail on this example: 5 required controls unbound, 3 HIGH candidates without evidence.</p>
+<p style="margin-top:16px">Focus list in a comment: the three actions, the new routes, the evidence to ask for.</p>
+<p class="small" style="margin-top:16px">Existing stages: unchanged, run as today.</p></div>
+<div class="card grow"><h3>Rollout in four steps</h3>
+<ul><li>Comment only. Measure whether developers act on it.</li><li>Visible check, not required.</li><li>Required for risky paths: auth, payments, export.</li><li>Required everywhere, only if measured benefit justifies it.</li></ul></div>
+</div>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>7 / 14</span></div>
+<aside>Enforcement belongs on the host side: a required status check, CODEOWNERS on the map files, independent review, no self-approval. Rules and prompts in the editor only help the developer write the map; they are not a security boundary. The check can show the map is consistent and current. It cannot prove the map captures every change, which needs an extractor that does not exist yet.</aside>
+</section>

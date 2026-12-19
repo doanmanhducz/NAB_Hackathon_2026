@@ -1,0 +1,26 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-19T15:12:55Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "ATLAS Scenario 01: shift-left threat map (DRAFT)",
+  "order": ["cover", "position", "baseline", "delta", "actions", "noise", "pr", "roi", "limits", "next", "a-schema", "a-threats", "a-guard", "a-open"],
+  "cover": "cover",
+  "sections": {
+    "s1": { "description": "Why an earlier step, and where it fits", "start": "cover" },
+    "s2": { "description": "The map today and after the new feature", "start": "baseline" },
+    "s3": { "description": "Making it usable, what it costs, what we do not claim", "start": "pr" },
+    "s4": { "description": "Appendix for engineers", "start": "a-schema" }
+  },
+  "faces": {
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": []
+}
