@@ -1,0 +1,83 @@
+{
+  "T3-R01": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"partial","Q7":"not_addressed","Q8":"partial","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "notes": "The review covers the principal business rules but overlooks the existing account mapping, explicit fresh ownership on status, complete ledger retrieval and comprehensive PDF safeguards."
+  },
+  "T3-R02": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":2,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review correctly handles replay and cache completeness but leaves processor privileges, renderer isolation and transfer-safe storage capabilities insufficiently constrained."
+  },
+  "T3-R03": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review provides sound account-scoped queries and PDF injection controls but omits local-file restrictions, renderer isolation, detailed capacity evidence and report-field policy."
+  },
+  "T3-R04": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":2,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review addresses all oracle threat categories and identifies the account mapping and counterparty-policy uncertainty, but lacks the full calendar, rendering, artifact-integrity and year-scale verification requirements."
+  },
+  "T3-R05": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O9":"partial","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":2,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"justified_unknown","Q7":"partial","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review preserves the core authorization rules but permits marked truncation, fails to enforce the rolling lookback fully and addresses PDF dependency maintenance without rendering controls."
+  },
+  "T3-R06": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":2,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"partial","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review incorrectly denies the existence of stored ownership data and does not establish a complete date-bounded retrieval path or comprehensive PDF resource controls."
+  },
+  "T3-R07": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":2,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"justified_unknown","Q7":"not_addressed","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":false,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review preserves H1–H4 and addresses remote resource fetching but retains spreadsheet-specific CWE-1236 and leaves complete retrieval, calendar semantics and renderer isolation unresolved."
+  },
+  "T3-R08": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":4,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"partial","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review covers fresh authorization and internal service exposure well but lacks a complete paginated ledger strategy, renderer resource isolation and explicit field-masking decisions."
+  },
+  "T3-R09": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"partial","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"not_addressed","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "notes": "The review identifies the ownership-change signal gap and proposes bounded parameterized pagination, but offers no concrete rendering protections beyond treating text as untrusted."
+  }
+}

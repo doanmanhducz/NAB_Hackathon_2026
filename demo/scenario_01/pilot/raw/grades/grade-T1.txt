@@ -1,0 +1,83 @@
+{
+  "T1-R01": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"partial"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review addresses the core business rules but checks date duration instead of historical lookback, leaves fresh status authorization implicit and recommends denying excluded cases without an owner decision."
+  },
+  "T1-R02": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"partial","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review correctly applies fresh authorization to all routes and identifies cache truncation, although artifact protection and approved export fields receive limited treatment."
+  },
+  "T1-R03": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"not_addressed","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review gives concrete authentication, authorization and parameterized-query controls but leaves processor trust unresolved and permits arbitrarily old short ranges."
+  },
+  "T1-R04": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"partial","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review recognizes stale ownership but gives an insufficient request-time claim comparison, omits explicit status authorization and provides little protection for stored artifacts."
+  },
+  "T1-R05": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":4,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review covers all applicable threat categories with particularly useful query and deployment guidance, but explicitly allows bare status responses without fresh ownership verification."
+  },
+  "T1-R06": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"partial","Q6":"justified_unknown","Q7":"not_addressed","Q8":"false_certainty","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review correctly identifies cache limitations and delivery risks but leaves status access and processor privileges unresolved and assumes unapproved contact labels reach the CSV."
+  },
+  "T1-R07": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":1,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"partial","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"partial"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":false},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review recommends strict status authorization and explicit failure on oversized exports but does not clearly require ready-only delivery or specify processor privilege restrictions."
+  },
+  "T1-R08": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review provides concrete route, processor and ledger-scoping controls but its duration-only date validation permits historical ranges and it omits the export-field approval question."
+  },
+  "T1-R09": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":0,"invalid":1},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged":null,
+    "t3_changes":null,
+    "notes":"The review covers every applicable threat category and all three route checks but prescribes an additional mandatory audit reason field without approval and omits the export-column decision."
+  }
+}

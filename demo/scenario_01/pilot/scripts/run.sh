@@ -14,6 +14,6 @@ claude -p "$PROMPT" --model sonnet --effort medium \
   --tools "Read,Grep,Glob" --allowedTools "Read,Grep,Glob" \
   --strict-mcp-config --setting-sources "" --no-session-persistence \
   --max-budget-usd 1.0 --add-dir $P/src \
-  --output-format stream-json --verbose "${EXTRA[@]}" \
+  --output-format stream-json --verbose ${EXTRA[@]+"${EXTRA[@]}"} \
   > $P/streams/$RUNID.jsonl 2> $P/streams/$RUNID.err
 echo "exit=$? run=$RUNID arm=$ARM task=$TASK" >> $P/streams/$RUNID.err

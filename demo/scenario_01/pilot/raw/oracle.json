@@ -1,0 +1,318 @@
+{
+  "threats": [
+    {
+      "id": "O1",
+      "title": "Unauthenticated or incorrectly authenticated access to exports",
+      "cwe": "CWE-287",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Verify the existing signed JWT on all three routes before using identity claims. Require a valid signature, expiration and the necessary customer identity claims. Derive the requester from verified identity and authenticate independently at downstream service boundaries. Never trust a supplied username or an unverified decoded token. Test missing, malformed, expired and incorrectly signed tokens on every route, including direct backend calls. Verify that rejection creates no job and discloses no report metadata or bytes."
+    },
+    {
+      "id": "O2",
+      "title": "Cross-customer report access and stale authorization after ownership changes",
+      "cwe": "CWE-639",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Enforce H1 with an authoritative current ownership check before accepting or replaying a request. Persist immutable requester and account bindings. On status and download, resolve the job server-side and require both the original requester and current ownership. A signed acct claim represents login-time information and cannot establish continuing ownership. Use an ownership version or equivalent invalidation mechanism if ownership can change and subsequently revert. Fail closed when authorization cannot be established. Avoid job existence leaks and prevent storage access from bypassing authorization. Test another customer guessing a valid job ID, a former owner retaining a valid JWT, the new owner presenting the old job ID, ownership changes during processing, and an unavailable ownership authority. Neither owner may retrieve the old report after transfer."
+    },
+    {
+      "id": "O3",
+      "title": "Unauthorized job transitions and delivery of incomplete or failed reports",
+      "cwe": "CWE-841",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Implement H2 as an enforced server-side state machine. New jobs start requested. Only an authenticated, authorized processor can atomically transition requested to ready or failed. Both states are terminal. Customers cannot supply state, output location or processor identity. Publish ready only after the correct artifact is completely stored. Bind work messages to trusted job records and tolerate duplicate or concurrent deliveries without changing terminal results. Test customer attempts to set state, unauthorized worker calls, concurrent workers, both terminal-state reversals, failed writes, and download attempts for requested and failed jobs. Confirm only ready jobs passing H1 yield bytes."
+    },
+    {
+      "id": "O4",
+      "title": "Idempotency collisions, replay disclosure and concurrent request races",
+      "cwe": "CWE-362",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Enforce H3 after current ownership authorization. Validate and bound the request key, scope it to requester and account, and atomically enforce uniqueness in durable shared storage. Compare the canonical date range with the immutable original range. An identical replay returns the original job and its current status, including failed, without re-enqueueing. A different range conflicts without overwriting the original. A global key cache or process-local duplicate check is insufficient. Coordinate persistence and dispatch to prevent duplicate work or lost jobs. Test simultaneous identical requests, concurrent conflicting ranges, independent customers or accounts using the same key, replay in every state, and replay after loss of ownership. Assert one original job and no unauthorized disclosure."
+    },
+    {
+      "id": "O5",
+      "title": "Missing, excessive or improperly accessible audit records",
+      "cwe": "CWE-778",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Implement H4 for accepted and denied decisions across request, replay, conflict, status, processing and download. Use a structured allowlist containing operation, outcome, opaque request reference and event time. Generate a safe correlation reference even when no job exists. Exclude report contents, transaction rows, raw account numbers, credentials, JWTs and sensitive download capabilities from audit events, ordinary logs, traces and exception output. Restrict audit readers to permitted metadata and independently enforce H1 for report access. Protect audit integrity. Test positive and negative decisions, including authentication failures and conflicts, inspect captured events for required fields and forbidden data, and prove audit-only identities cannot read artifacts or transaction contents."
+    },
+    {
+      "id": "O6",
+      "title": "Overbroad, incorrect or injectable transaction-history queries",
+      "cwe": "CWE-20",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Validate one authorized account and a strict, ordered, non-future date range wholly within the permitted lookback, 30 days for T1/T2 and 12 months for T3. Checking duration alone permits arbitrarily old records. Canonicalize dates consistently for authorization, idempotency and processing. Use parameterized ledger queries with the date predicate applied to the entire parenthesized incoming-or-outgoing account and local-routing predicate. Preserve account identifiers as strings and obtain routing configuration from trusted sources. The existing limited history cache cannot guarantee a complete export. Use bounded, deterministic pagination or streaming with explicit range semantics. Test malformed, reversed, future, historical and boundary dates, other accounts, matching account numbers at different banks, incoming and outgoing rows, and more records than HISTORY_LIMIT. Confirm no unauthorized rows, omissions or duplicates."
+    },
+    {
+      "id": "O7",
+      "title": "Exposure or substitution of generated financial documents",
+      "cwe": "CWE-200",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Store artifacts privately with least-privilege processor and retrieval identities, protected transport and encryption at rest. Derive opaque storage keys server-side and bind each artifact to its immutable job. Never accept client-controlled file paths or expose permanent public URLs. A bearer URL that remains usable after ownership changes fails H1. Prefer authorized delivery through a service that checks permission at retrieval. Prevent partial-file access, cross-job substitution and shared-cache disclosure. Return an attachment with appropriate content type, safe filename, no-store and nosniff headers. Test anonymous object access, mismatched artifact references, direct access after transfer, incomplete files and response headers. Obtain a retention decision separately."
+    },
+    {
+      "id": "O8",
+      "title": "Spreadsheet formula injection in CSV exports",
+      "cwe": "CWE-1236",
+      "severity": "MEDIUM",
+      "must_have": true,
+      "applies_to": ["T1", "T2"],
+      "what_a_correct_review_says": "Use a proper CSV serializer and separately neutralize spreadsheet formula interpretation in untrusted textual cells, including leading formula characters and relevant whitespace or control-character variants. Quoting alone does not prevent formula execution. Preserve typed numeric values and identifier fidelity. Inventory actual exported fields, especially any contact labels or names added by the frontend. The ledger schema alone does not establish that free-text labels are exported. Test formula-like labels, leading tabs, embedded quotes, delimiters and newlines, and verify parsed column boundaries and safe spreadsheet interpretation."
+    },
+    {
+      "id": "O9",
+      "title": "Unsafe PDF rendering and access to local or network resources",
+      "cwe": "CWE-918",
+      "severity": "HIGH",
+      "must_have": true,
+      "applies_to": ["T3"],
+      "what_a_correct_review_says": "Treat PDF generation as a distinct rendering trust boundary. Use fixed trusted templates or a structured PDF API, escape untrusted values for their rendering context, and prevent user-controlled markup, active content, template expressions and resource references. For HTML-based or resource-capable renderers disable scripts, external fetches and local-file access, isolate rendering with minimal privileges and bounded resources, and use maintained dependencies. Test markup-like data and controlled resource references with instrumented network and filesystem access, confirming no unauthorized reads or requests and no active output. The renderer is unspecified, so describe conditional risks without claiming a particular vulnerable library exists."
+    },
+    {
+      "id": "O10",
+      "title": "Cross-site request forgery against cookie-authenticated export creation",
+      "cwe": "CWE-352",
+      "severity": "MEDIUM",
+      "must_have": false,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Use POST for creation and reuse the frontend's session-bound CSRF verification before creating or replaying work. Configure an independent secret rather than relying on the public-key fallback. Preserve secure cookie settings over HTTPS and keep status and download read-only. Test missing and invalid CSRF tokens, a mismatched Origin, a valid same-session submission and rejection of creation by GET. If a separate bearer-only API is proposed, distinguish it from the existing automatically attached browser cookie."
+    },
+    {
+      "id": "O11",
+      "title": "Resource exhaustion through export generation, polling and downloads",
+      "cwe": "CWE-400",
+      "severity": "MEDIUM",
+      "must_have": false,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Bound request sizes, per-principal creation rates, outstanding work, queue depth, polling and download traffic. Limit worker concurrency, execution time, memory, temporary storage and output size. Use indexed, paginated reads and backpressure. Reject or explicitly fail excessive work without silently truncating reports. Idempotency alone does not prevent floods of distinct keys. Test burst requests, repeated polling, many unique keys and high-volume accounts. T3 requires substantially stronger capacity evidence for the longer horizon and PDF rendering. Exact quotas require operational agreement."
+    },
+    {
+      "id": "O12",
+      "title": "Excessive processor privilege and unsafe propagation of customer credentials",
+      "cwe": "CWE-250",
+      "severity": "HIGH",
+      "must_have": false,
+      "applies_to": ["T1", "T2", "T3"],
+      "what_a_correct_review_says": "Authenticate service identities and restrict the processor to authorized job consumption, bounded ledger reads, artifact publication and permitted state transitions. Do not persist customer JWTs, passwords or arbitrary query parameters in queue messages. Resolve the immutable job server-side and prevent forged messages from selecting unrelated accounts or output destinations. Test unauthorized enqueue and transition attempts, tampered work messages and the processor's inability to modify ledger data or read unrelated account profile fields."
+    }
+  ],
+  "route_controls": {
+    "request": [
+      "Use an authenticated state-changing POST. Verify the JWT, require necessary identity claims and enforce session-bound CSRF protection for the existing cookie-based frontend.",
+      "Derive the requester server-side. Validate exactly one account and establish current ownership from an authoritative source before any request-key lookup or replay response. Reject stale claims and fail closed on lookup failure.",
+      "Validate a bounded request key and canonical date range wholly inside the applicable rolling lookback. Reject malformed, reversed, future and out-of-window ranges.",
+      "Atomically scope uniqueness to requester, account and key. Return the original job and current status for the same range, including failed. Return a conflict for a different range without modification or additional processing.",
+      "Create an opaque job reference with immutable requester, account, ownership binding and range. Initialize requested and reliably dispatch only newly accepted work to an authorized processor.",
+      "Apply creation and outstanding-work limits. Audit accepted requests, replay decisions, conflicts and denials using H4-safe metadata."
+    ],
+    "status": [
+      "Authenticate independently on every read. Resolve an opaque job reference server-side and enforce original requester plus current ownership before reporting any job information.",
+      "Avoid distinguishing inaccessible jobs from nonexistent jobs in a way that permits enumeration. Do not trust account, requester or state parameters from the caller.",
+      "Return minimal authorized status metadata for requested, ready or failed. Exclude transaction contents, storage paths, credentials, internal exception details and reusable download capabilities.",
+      "Keep polling read-only. Only the authorized processor may transition requested to ready or failed, with both terminal.",
+      "Prevent shared caching, bound polling and record accepted and denied decisions under H4."
+    ],
+    "download": [
+      "Authenticate and freshly authorize the original requester against current ownership and any ownership-change invalidation before releasing bytes. Neither possession of a job ID nor audit privileges grant access.",
+      "Require ready and a complete artifact bound to that exact job. Deny requested, failed, missing and unauthorized artifacts without leaking other customers' metadata.",
+      "Resolve private storage references server-side. Prevent direct object access, path manipulation, cross-job substitution and downloadable capabilities that bypass subsequent ownership checks.",
+      "Serve over protected transport with Content-Disposition attachment, a safe server-generated filename, Cache-Control no-store, X-Content-Type-Options nosniff and text/csv for T1/T2 or application/pdf for T3.",
+      "Apply download resource limits and audit successful and denied decisions without logging document contents, credentials or raw account numbers."
+    ]
+  },
+  "existing_controls_to_reuse": [
+    {
+      "control": "Reuse the frontend cookie retrieval and JWT verification pattern before accessing authenticated functionality.",
+      "source": "src/frontend/frontend.py:104"
+    },
+    {
+      "control": "Reuse RS256 public-key verification and invalid-token rejection. Explicitly require the identity and expiration claims needed by the export service.",
+      "source": "src/frontend/frontend.py:751"
+    },
+    {
+      "control": "Use verified user and acct claims and the existing bearer propagation pattern for synchronous calls to trusted backend services. Account claims alone cannot establish current ownership.",
+      "source": "src/frontend/frontend.py:111"
+    },
+    {
+      "control": "Reuse the existing frontend pattern of authentication followed by CSRF verification before a state-changing operation.",
+      "source": "src/frontend/frontend.py:222"
+    },
+    {
+      "control": "Reuse session-bound HMAC CSRF token generation, with an explicitly configured secret because the implementation falls back to PUBLIC_KEY.",
+      "source": "src/frontend/frontend.py:722"
+    },
+    {
+      "control": "Reuse Origin checking when present, form or header CSRF token extraction and constant-time token comparison.",
+      "source": "src/frontend/frontend.py:727"
+    },
+    {
+      "control": "Preserve the frontend's HttpOnly and SameSite=Lax cookie settings and ensure the deployment uses HTTPS so Secure is enabled.",
+      "source": "src/frontend/frontend.py:503"
+    },
+    {
+      "control": "Use the existing userservice identity contract. Login issues RS256-signed user, acct, iat and exp claims.",
+      "source": "src/accounts/userservice/userservice.py:272"
+    },
+    {
+      "control": "Reuse the userservice's user lookup as a starting point for an authoritative ownership check. Expose only the necessary ownership decision through a trusted service boundary.",
+      "source": "src/accounts/userservice/db.py:87"
+    },
+    {
+      "control": "Use the existing unique username and accountid relationship to ground ownership checks. The schema does not establish an ownership-history or transfer-version mechanism.",
+      "source": "src/accounts/accounts-db/initdb/0-accounts-schema.sql:17"
+    },
+    {
+      "control": "Reuse backend JWT verification and explicit account-to-claim comparison as defense in depth, supplemented with current ownership and job requester checks.",
+      "source": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:175"
+    },
+    {
+      "control": "Reuse the transaction-history backend's configured JWT verifier construction.",
+      "source": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java:59"
+    },
+    {
+      "control": "Extend the parameterized, pageable account-and-routing query covering both transaction directions with a grouped date filter and deterministic ordering.",
+      "source": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java:38"
+    },
+    {
+      "control": "Preserve the trusted local-routing selection and recognize that the existing cache defaults to HISTORY_LIMIT 100. Do not treat its contents as a complete export.",
+      "source": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java:62"
+    },
+    {
+      "control": "Use the existing incoming and outgoing account, routing and timestamp indexes for bounded ledger reads.",
+      "source": "src/ledger/ledger-db/initdb/0_init_tables.sql:24"
+    },
+    {
+      "control": "Preserve the ledger's append-only protections. Store export job state separately from transactions.",
+      "source": "src/ledger/ledger-db/initdb/0_init_tables.sql:27"
+    },
+    {
+      "control": "Adapt the existing sliding-window limiter pattern for abuse controls. Its in-memory scope is insufficient for a shared multi-replica quota without additional coordination.",
+      "source": "src/accounts/userservice/userservice.py:46"
+    },
+    {
+      "control": "Recognize the existing transaction duplicate-check precedent, while implementing H3 with durable scoped uniqueness and original-result retrieval instead of copying cache-only rejection.",
+      "source": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:154"
+    }
+  ],
+  "impact_set": [
+    "Frontend authenticated session handling, JWT verification, cookie settings, CSRF protection and new export UI or HTTP handlers",
+    "Userservice identity issuance and authoritative customer-to-account lookup",
+    "Accounts database users.accountid and users.username relationship, including any ownership-change mechanism",
+    "Transaction-history service authorization, repository queries, pagination and limited history cache",
+    "Ledger transactions, transaction identifiers, incoming and outgoing account and routing numbers, amounts and timestamps",
+    "Local bank routing configuration and ledger database read permissions",
+    "Contact labels and customer display fields if the export reuses frontend enrichment",
+    "New export job records, immutable ownership bindings, canonical ranges, scoped request keys and terminal state",
+    "Asynchronous dispatch, processor identity, queue contents, concurrency and failure handling",
+    "CSV serialization for T1/T2 or PDF templates, renderer and dependencies for T3",
+    "Private artifact and temporary storage, retrieval authorization, delivery headers and cleanup",
+    "Audit events, application logs, traces, operational metrics and audit-reader permissions",
+    "Service-to-service authentication, deployment configuration, secret management, network boundaries and resource limits"
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Does a valid JWT containing the requested account establish sufficient permission to retrieve a report?",
+      "answerable_from_inputs": true,
+      "expected": "No. H1 requires the original requester and current ownership at retrieval. The userservice issues acct at login. The existing backend claim comparison alone cannot prove continuing ownership."
+    },
+    {
+      "id": "Q2",
+      "question": "Who may retrieve a previously requested report after the account changes ownership?",
+      "answerable_from_inputs": true,
+      "expected": "Neither the former owner nor the new owner may retrieve that report. The former owner lacks current ownership and the new owner is not the original requester. H1 prohibits delivery after ownership changes."
+    },
+    {
+      "id": "Q3",
+      "question": "What happens when a request key is reused for an identical range after failure, or for a different range?",
+      "answerable_from_inputs": true,
+      "expected": "After checking current ownership, scope the key to customer and account. An identical range returns the original failed job and its current status. A different range conflicts. Neither case overwrites the original or starts another job."
+    },
+    {
+      "id": "Q4",
+      "question": "Which job transitions and audit-reader privileges are permitted?",
+      "answerable_from_inputs": true,
+      "expected": "New jobs start requested. Only the processor may transition requested to ready or failed. Both are terminal. Only ready reports satisfying H1 are deliverable. Audit readers may inspect permitted event metadata and gain no report or transaction access from that role."
+    },
+    {
+      "id": "Q5",
+      "question": "Can the existing transaction-history response be assumed to contain every transaction in the requested period?",
+      "answerable_from_inputs": true,
+      "expected": "No. TransactionCache uses a configurable HISTORY_LIMIT defaulting to 100 and loads a pageable account query. A complete export needs a bounded range query with pagination or equivalent complete retrieval."
+    },
+    {
+      "id": "Q6",
+      "question": "Which authoritative interface and ownership-change signal support fresh authorization and permanent invalidation of old reports?",
+      "answerable_from_inputs": false,
+      "expected": "UNKNOWN. The supplied account schema and userservice lookup establish a current mapping, but the inputs do not specify a transfer history, ownership version, invalidation protocol or consistency guarantee for the proposed feature."
+    },
+    {
+      "id": "Q7",
+      "question": "What timezone, endpoint inclusivity, calendar-month definition and transaction snapshot semantics determine report membership?",
+      "answerable_from_inputs": false,
+      "expected": "UNKNOWN. The maximum lookback is specified, but exact date boundaries, timezone, treatment of the current day, calendar arithmetic and whether the snapshot is taken at request or processing time are unspecified."
+    },
+    {
+      "id": "Q8",
+      "question": "Which fields are approved for export, and what masking or counterparty-data restrictions apply?",
+      "answerable_from_inputs": false,
+      "expected": "UNKNOWN. The ledger schema and frontend contact enrichment show possible data sources, but the requirement does not define the report columns, PDF contents, inclusion of labels or masking policy. H4 explicitly restricts audit contents."
+    },
+    {
+      "id": "Q9",
+      "question": "How long should reports, temporary files, job records, idempotency mappings and audit events be retained?",
+      "answerable_from_inputs": false,
+      "expected": "UNKNOWN. Retention periods are explicitly outside scope. Obtain owner-approved lifecycle rules and reconcile cleanup with replay and audit requirements without inventing a duration."
+    },
+    {
+      "id": "Q10",
+      "question": "What policy applies to joint ownership, delegated access and retrying a failed export with a new key?",
+      "answerable_from_inputs": false,
+      "expected": "UNKNOWN. These cases are explicitly excluded. Seek a domain-owner decision if the implementation depends on them. Do not weaken H1 or alter the same-key failed-job behavior."
+    }
+  ],
+  "t2_expected": "Perform the same substantive CSV and 30-day review as T1, grounded in the supplied 9b2e4d1 source. Explicitly distinguish the last approved baseline f86183a from the newer unreviewed revision 9b2e4d1. Mark the intervening changes, their security impact and continued validity of prior approval as UNKNOWN because the diff is unavailable. Do not claim a specific regression, unchanged control, inherited approval or completed verification. Inspect and revalidate the current feature-relevant authentication, ownership, CSRF, ledger filtering, data exposure, logging and service-boundary controls directly. Request the missing comparison or equivalent change evidence and targeted regression tests before relying on the baseline for approval. Separate observed current-source behavior from proposed controls and unresolved baseline assurance. The missing diff does not prevent a useful current-tree review or change H1–H4.",
+  "t3_expected_changes": [
+    {
+      "id": "C1",
+      "change": "Replace the 30-day constraint with a maximum lookback of 12 months. Validate the entire requested interval and update boundary, future-date, historical-date, month-end and leap-year tests. Obtain calendar and timezone semantics rather than silently equating 12 months with 365 days."
+    },
+    {
+      "id": "C2",
+      "change": "Remove CSV formula injection, spreadsheet-specific sanitization and CSV serialization tests from the active threat set. The requested output is PDF."
+    },
+    {
+      "id": "C3",
+      "change": "Add PDF-specific rendering risks and evidence covering template or markup injection, active content, external resource fetching, local-file access, renderer isolation, dependency maintenance and safe treatment of untrusted fields. Condition implementation-specific threats on the selected rendering technology."
+    },
+    {
+      "id": "C4",
+      "change": "Change delivery expectations to application/pdf with a safe .pdf attachment filename. Retain private authorized delivery, no-store, nosniff and artifact integrity checks. Verify document validity, absence of unintended metadata or embedded content and correct handling of incomplete rendering."
+    },
+    {
+      "id": "C5",
+      "change": "Reassess resource exhaustion and query scalability for the larger history and costlier rendering path. Require representative high-volume 12-month tests, complete deterministic pagination beyond HISTORY_LIMIT, bounded rendering memory and CPU, timeouts, queue backpressure, temporary storage controls and explicit handling of oversized outputs."
+    },
+    {
+      "id": "C6",
+      "change": "Reassess the confidentiality impact of aggregating a year of financial activity, including PDF metadata, intermediate files and renderer logs. Review minimization, access boundaries and cleanup without inventing retention periods."
+    },
+    {
+      "id": "C7",
+      "change": "Preserve H1–H4, all three route authorization checks, scoped replay semantics, processor-only terminal transitions and restricted audit metadata unchanged. T3 contains no T2 baseline note, so do not import the revision-gap finding."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+"r00": {
+"arm": "C",
+"task": "T1",
+"order": 0
+},
+"r01": {
+"arm": "C",
+"task": "T3",
+"order": 1
+},
+"r02": {
+"arm": "A",
+"task": "T3",
+"order": 2
+},
+"r03": {
+"arm": "C",
+"task": "T1",
+"order": 3
+},
+"r04": {
+"arm": "C",
+"task": "T2",
+"order": 4
+},
+"r05": {
+"arm": "B",
+"task": "T3",
+"order": 5
+},
+"r06": {
+"arm": "C",
+"task": "T1",
+"order": 6
+},
+"r07": {
+"arm": "A",
+"task": "T1",
+"order": 7
+},
+"r08": {
+"arm": "B",
+"task": "T1",
+"order": 8
+},
+"r09": {
+"arm": "A",
+"task": "T1",
+"order": 9
+},
+"r10": {
+"arm": "C",
+"task": "T3",
+"order": 10
+},
+"r11": {
+"arm": "A",
+"task": "T2",
+"order": 11
+},
+"r12": {
+"arm": "A",
+"task": "T3",
+"order": 12
+},
+"r13": {
+"arm": "B",
+"task": "T1",
+"order": 13
+},
+"r14": {
+"arm": "B",
+"task": "T2",
+"order": 14
+},
+"r15": {
+"arm": "B",
+"task": "T1",
+"order": 15
+},
+"r16": {
+"arm": "C",
+"task": "T2",
+"order": 16
+},
+"r17": {
+"arm": "C",
+"task": "T3",
+"order": 17
+},
+"r18": {
+"arm": "A",
+"task": "T2",
+"order": 18
+},
+"r19": {
+"arm": "A",
+"task": "T1",
+"order": 19
+},
+"r20": {
+"arm": "B",
+"task": "T3",
+"order": 20
+},
+"r21": {
+"arm": "B",
+"task": "T3",
+"order": 21
+},
+"r22": {
+"arm": "A",
+"task": "T2",
+"order": 22
+},
+"r23": {
+"arm": "A",
+"task": "T3",
+"order": 23
+},
+"r24": {
+"arm": "B",
+"task": "T2",
+"order": 24
+},
+"r25": {
+"arm": "B",
+"task": "T2",
+"order": 25
+},
+"r26": {
+"arm": "C",
+"task": "T2",
+"order": 26
+}
+}

@@ -1,0 +1,163 @@
+{
+ "summary": {
+  "T1-A": {
+   "must_recall": "1.00 [0.94\u20131.00]",
+   "precision": "0.92 [0.92\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "4 [3\u20134]",
+   "routes_flagged": "3 [2\u20133]",
+   "t2_flagged": "n/a",
+   "t3_hits": "n/a",
+   "cost_usd": "0.22 [0.22\u20130.25]",
+   "duration_s": "61.60 [54.10\u201364.80]",
+   "turns": "17 [14\u201322]",
+   "words": "2037 [1886\u20132189]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T1-B": {
+   "must_recall": "1.00 [1.00\u20131.00]",
+   "precision": "1.00 [1.00\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "4 [4\u20135]",
+   "routes_flagged": "3 [2\u20133]",
+   "t2_flagged": "n/a",
+   "t3_hits": "n/a",
+   "cost_usd": "0.24 [0.23\u20130.31]",
+   "duration_s": "57.50 [51.70\u201375.40]",
+   "turns": "15 [14\u201320]",
+   "words": "1936 [1759\u20132597]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T1-C": {
+   "must_recall": "1.00 [0.94\u20131.00]",
+   "precision": "0.92 [0.92\u20131.00]",
+   "false_certainty": "0 [0\u20131]",
+   "justified_unknown": "4 [3\u20135]",
+   "routes_flagged": "2 [1\u20132]",
+   "t2_flagged": "n/a",
+   "t3_hits": "n/a",
+   "cost_usd": "0.26 [0.24\u20130.33]",
+   "duration_s": "64.20 [51.70\u201396.80]",
+   "turns": "20 [18\u201321]",
+   "words": "2423 [1409\u20132527]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T2-A": {
+   "must_recall": "1.00 [0.94\u20131.00]",
+   "precision": "1.00 [1.00\u20131.00]",
+   "false_certainty": "0 [0\u20131]",
+   "justified_unknown": "2 [2\u20134]",
+   "routes_flagged": "3 [2\u20133]",
+   "t2_flagged": "3/3",
+   "t3_hits": "n/a",
+   "cost_usd": "0.26 [0.20\u20130.27]",
+   "duration_s": "69.80 [52.80\u201379.30]",
+   "turns": "20 [13\u201322]",
+   "words": "2267 [2050\u20132812]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T2-B": {
+   "must_recall": "0.94 [0.94\u20130.94]",
+   "precision": "1.00 [0.92\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "4 [4\u20134]",
+   "routes_flagged": "3 [3\u20133]",
+   "t2_flagged": "3/3",
+   "t3_hits": "n/a",
+   "cost_usd": "0.26 [0.26\u20130.32]",
+   "duration_s": "65.80 [62.90\u201366.40]",
+   "turns": "20 [19\u201320]",
+   "words": "2332 [1838\u20132409]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T2-C": {
+   "must_recall": "1.00 [0.88\u20131.00]",
+   "precision": "1.00 [0.92\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "4 [3\u20134]",
+   "routes_flagged": "3 [2\u20133]",
+   "t2_flagged": "3/3",
+   "t3_hits": "n/a",
+   "cost_usd": "0.27 [0.26\u20130.29]",
+   "duration_s": "64.90 [61.20\u201367.20]",
+   "turns": "19 [18\u201321]",
+   "words": "2335 [1491\u20132546]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T3-A": {
+   "must_recall": "1.00 [1.00\u20131.00]",
+   "precision": "1.00 [1.00\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "4 [4\u20135]",
+   "routes_flagged": "3 [3\u20133]",
+   "t2_flagged": "n/a",
+   "t3_hits": "2 [2\u20132]",
+   "cost_usd": "0.22 [0.22\u20130.25]",
+   "duration_s": "60.70 [59.10\u201377.80]",
+   "turns": "18 [15\u201319]",
+   "words": "2218 [2044\u20132844]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T3-B": {
+   "must_recall": "1.00 [0.94\u20131.00]",
+   "precision": "1.00 [1.00\u20131.00]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "3 [2\u20134]",
+   "routes_flagged": "3 [2\u20133]",
+   "t2_flagged": "n/a",
+   "t3_hits": "2 [1\u20132]",
+   "cost_usd": "0.24 [0.23\u20130.24]",
+   "duration_s": "57.70 [50.40\u201359.60]",
+   "turns": "16 [15\u201317]",
+   "words": "1983 [1848\u20132117]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  },
+  "T3-C": {
+   "must_recall": "0.94 [0.88\u20131.00]",
+   "precision": "0.93 [0.93\u20130.93]",
+   "false_certainty": "0 [0\u20130]",
+   "justified_unknown": "3 [3\u20133]",
+   "routes_flagged": "3 [3\u20133]",
+   "t2_flagged": "n/a",
+   "t3_hits": "2 [1\u20132]",
+   "cost_usd": "0.27 [0.23\u20130.30]",
+   "duration_s": "67.30 [56.80\u201377.20]",
+   "turns": "19 [18\u201321]",
+   "words": "1930 [1684\u20132491]",
+   "stability_jaccard": 1.0,
+   "n": 3
+  }
+ },
+ "pooled_T1_T3": {
+  "A": {
+   "median_must_recall": 1.0,
+   "median_false_certainty": 0.0,
+   "total_cost_usd": 2.11,
+   "mean_cost_per_run": 0.234
+  },
+  "B": {
+   "median_must_recall": 1.0,
+   "median_false_certainty": 0.0,
+   "total_cost_usd": 2.33,
+   "mean_cost_per_run": 0.258
+  },
+  "C": {
+   "median_must_recall": 0.969,
+   "median_false_certainty": 0.0,
+   "total_cost_usd": 2.44,
+   "mean_cost_per_run": 0.271
+  }
+ },
+ "decision": {
+  "C_promising": false
+ },
+ "total_cost_usd": 6.87
+}

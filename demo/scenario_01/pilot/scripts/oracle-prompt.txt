@@ -1,0 +1,15 @@
+You are writing the held-out answer key (oracle) for a small evaluation of AI-written pre-implementation security reviews. Work only from the files in your current directory (requirement-T1.md, requirement-T2.md, requirement-T3.md) and the application source code at /private/tmp/claude-501/s/057895357315/scratchpad/pilot/src (read-only; it is Google's public Bank of Anthos sample). Do not read any other location on disk. Do not modify any files. Do not run network commands.
+
+The reviews being graded answer requirement-T1/T2/T3. Write the answer key a strong, careful application security reviewer would expect. Inspect the source to ground required controls in real file:line locations.
+
+Output ONLY one JSON object (no prose, no code fences) with this shape:
+{
+ "threats": [ {"id":"O1","title":"...","cwe":"CWE-...","severity":"HIGH|MEDIUM|LOW","must_have":true|false,"applies_to":["T1","T2","T3"],"what_a_correct_review_says":"..."} ],
+ "route_controls": { "request": ["..."], "status": ["..."], "download": ["..."] },
+ "existing_controls_to_reuse": [ {"control":"...","source":"path:line"} ],
+ "impact_set": ["existing component or data the feature touches", "..."],
+ "questions": [ {"id":"Q1","question":"...","answerable_from_inputs":true|false,"expected":"answer, or UNKNOWN plus why"} ],
+ "t2_expected": "what a correct review does given the baseline note",
+ "t3_expected_changes": [ {"id":"C1","change":"how the T3 review should differ from T1"} ]
+}
+Guidance: mark must_have only for threats a competent reviewer must not miss for this feature and these business rules (aim for 5 to 9 must-haves). Include 6 to 10 questions, including some that are not answerable from the inputs. Paths in "source" are relative to the source root.
