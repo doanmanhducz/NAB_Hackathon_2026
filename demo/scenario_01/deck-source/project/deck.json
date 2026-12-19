@@ -23,12 +23,14 @@
     "pr",
     "roi",
     "dvf",
+    "pilot",
     "limits",
     "next",
     "a-schema",
     "a-threats",
     "a-guard",
     "a-dvf",
+    "a-pilot",
     "a-open"
   ],
   "cover": "cover",
@@ -42,7 +44,7 @@
       "start": "baseline"
     },
     "s3": {
-      "description": "Making it usable, cost, self-assessment, limits, decisions",
+      "description": "Making it usable, cost, self-assessment, first pilot, limits, decisions",
       "start": "pr"
     },
     "s4": {

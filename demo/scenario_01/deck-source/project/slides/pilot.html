@@ -1,0 +1,14 @@
+<section id="pilot" data-transition="fade">
+<p class="eyebrow">First pilot · 27 runs</p>
+<h2>Same model, three set-ups: no measurable gain yet</h2>
+<table>
+<tr><th style="width:34%">Set-up</th><th style="width:24%">All must-have threats fully found</th><th style="width:22%">Stale baseline flagged (T2)</th><th>Model cost per review</th></tr>
+<tr><td>A · default model</td><td>7 of 9 runs</td><td>3 of 3 runs</td><td>$0.23</td></tr>
+<tr><td>B · with the ATLAS skill</td><td>5 of 9 runs</td><td>3 of 3 runs</td><td>$0.26</td></tr>
+<tr><td>C · skill and baseline map</td><td>5 of 9 runs</td><td>3 of 3 runs</td><td>$0.27</td></tr>
+</table>
+<div class="card blue" style="margin-top:28px"><p style="font-size:28px"><b>What it tells us.</b> With the banking rules written into the ticket, the default model already reached every must-have threat, at least in part, in all 27 runs. The test was too easy to separate the set-ups. Next: a ticket without the rules.</p></div>
+<p class="small" style="margin-top:20px">3 runs per cell, one scenario. Answer key and blind grading by a different vendor’s model, not by people. Static only. Run in Claude Code, not Cursor.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>11 / 19</span></div>
+<aside>Say the result plainly: against the rule we registered before running, the ATLAS set-up is not promising on this task. Every set-up got the same requirement with the business rules H1 to H4 written in, and that alone was enough for the default model. This is a ceiling effect, not proof that ATLAS adds nothing. The likely place for value is the case where the rules are not in the ticket, which is what the next pilot should test. Every citation in all 27 answers pointed to a real file and line. Total model cost was 6 dollars 87 for the 27 runs, as reported by the command-line tool. Details, raw answers and grades are in the pilot folder of the repository.</aside>
+</section>

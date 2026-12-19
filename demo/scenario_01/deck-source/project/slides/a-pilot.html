@@ -1,0 +1,16 @@
+<section id="a-pilot" data-transition="fade">
+<p class="eyebrow">Appendix · engineers</p>
+<h2>Pilot method and full numbers</h2>
+<table class="compact">
+<tr><th style="width:46%">Per set-up, 9 runs each (T1 export, T2 stale baseline, T3 12 months and PDF)</th><th>A</th><th>B</th><th>C</th></tr>
+<tr><td>Must-have threats at least partly found</td><td>9 / 9</td><td>9 / 9</td><td>9 / 9</td></tr>
+<tr><td>All 3 new routes with required controls flagged</td><td>7 / 9</td><td>7 / 9</td><td>5 / 9</td></tr>
+<tr><td>Answers with false certainty</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Justified UNKNOWN, median of 5</td><td>4</td><td>4</td><td>3</td></tr>
+<tr><td>Citations that resolve to a real file and line</td><td>236 / 236</td><td>194 / 194</td><td>209 / 209</td></tr>
+<tr><td>Median wall time · median answer length</td><td>62 s · 2189 words</td><td>60 s · 1983</td><td>65 s · 2335</td></tr>
+</table>
+<p class="small" style="margin-top:20px">Protocol committed first, then the answer-key hash, then the runs. Same model, effort, tools (read and search only) and budget in every arm. One harness bug skipped arm A; it was fixed and rerun once. Grading of T3 changes was stricter than our spot-check, equally for all arms.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>18 / 19</span></div>
+<aside>The pre-registered rule: C counts as promising only if its median must-have recall and false certainty are no worse than A's, pooled over T1 and T3. C's median recall was 0.97 against 1.00 for A, the gap being one item graded partial. Blinding was partial: three answers still carried recognisable format markers. The citation check verifies the file exists and the line is in range, not that the line says what the answer claims. Developer acceptance and review time were not measured because there were no human participants.</aside>
+</section>

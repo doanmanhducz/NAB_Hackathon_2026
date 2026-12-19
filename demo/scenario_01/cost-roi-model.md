@@ -44,3 +44,6 @@ Early design-stage input to the dev team and a focus list for the later stages. 
 - **Break-even minutes per review** = (cost of one ATLAS review, model plus human minutes) ÷ (value of a minute of reviewer or developer time). Compare it with the minutes actually saved in the pilot. Both sides are UNKNOWN today. Time saved only has economic value if the team uses the freed capacity.
 - **Four measures to report first:** review time reduction; share of recommendations a developer accepts; share of items with a valid file-and-line source; cost per review.
 - An earlier illustrative dollar example from the DVF assessment is deliberately **not** used here: its inputs were assumed. See [dvf-review.md](dvf-review.md).
+
+## First measurement (pilot, 19 Dec 2026)
+Model cost of one pre-implementation review, CLI-reported: A $0.234, B $0.258, C $0.271 mean per run (27 runs, $6.87 in all). See [pilot/results.md](pilot/results.md). Minutes saved and the value of a minute remain UNKNOWN, so break-even is still not computable.
