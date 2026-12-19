@@ -1,11 +1,52 @@
-# ATLAS V1.0.0 — Cursor-Native Engineering Blueprint
-2026-12-15 | Design baseline and manual QA prototype | Hackathon draft
+# ATLAS — Map risk. Guide build.
 
-**Adaptive Threat-Led Agent System — Map the risk. Guide the build.**
+**Adaptive Threat-Led Agent System** is a hackathon prototype for reviewing software changes. It maps Python routes and function calls, then compares a proposed feature with the edited source. Separate tests check whether the feature behaves as intended.
 
-Try the [manual QA prototype in Cursor](adapters/manual/README.md), or start with the [T00 readiness and gap review](docs/readiness-t00.md), [HANDOVER](HANDOVER.md), [AGENTS](AGENTS.md), and [session state](SESSION-STATE.md). The machine-readable [tracker](tracking/tasks.json) is canonical: all tasks are TODO and environment decisions are OPEN. No executable harness, customer code, approved scripts, live advisory data or benchmark results are included.
+## Run the transaction history demo
 
-V1.0.0 is the project baseline, not a production release or a contract schema version. Cursor is the primary interface; the core is portable. No database, Docker, arbitrary network access, arbitrary command execution or SDK is required. File-native persistence remains mandatory for the baseline. Optional database adapters are future work only in explicitly approved environments.
+Use Python 3.11 from the repository root in an authorized development environment. The offline demo uses only the standard library. No model, database or server required.
+
+```sh
+python3 -I -B test_history.py fixtures/history_portal
+python3 -I history_demo.py --offline
+```
+
+Open the printed `file://` URL. In **Python · live changes**, select **Added only** and search for `download`. The four matches show where the handler lives, which route invokes it, and its calls to `owns` and `audit`.
+
+This replay uses a hand-written proposal and reference implementation. Expect **24 audited decisions**, **6 added implementation nodes** and **11 added relationships**. The other viewer tabs show a separate static reference, not the extracted Python app.
+
+For a model-generated proposal, follow the [live Scenario 01 walkthrough](demo/scenario_01/LIVE.md). With a pinned `.atlas/CURRENT.json`, `/atlas` writes only a proposal. Review it before a separate implementation session edits source.
+
+## Map a Python project
+
+```sh
+python3 -I atlas.py .
+```
+
+Replace `.` with an authorized project directory. The mapper parses source without importing the application. Open the returned `map.md` for symbols, relationships and unresolved locations. The target’s `.atlas/poc/` stores a local `CURRENT.json` pointer and per-revision `manifest.json`, `graph/nodes.jsonl`, `graph/edges.jsonl` and `delta.json`. Keep `.atlas/` out of Git.
+
+Run the command again after editing source. An unchanged scan reuses the revision, **not** cached parsing: every scan rereads and reparses eligible files. Limits: 500 Python files, 1 MiB per file, 16 MiB total. Dynamic calls, framework configuration and runtime authorization can remain unresolved. A missing edge does not prove a relationship is absent.
+
+## Try a feature change with Claude Code
+
+From the repository root, create a disposable employee portal with the development skill installed locally:
+
+```sh
+DEMO=$(python3 -I demo.py) && cd "$DEMO" && claude
+```
+
+```text
+/atlas Map this project and show the route and cross-file calls.
+/atlas Add GET /initials in portal.py using a helper in directory.py. Preserve /summary.
+```
+
+Unlike the pinned proposal workflow, this demo permits scoped Python edits and a map refresh. See the [demo guide](handover/DEV-A-map-demo.md) for expected results. Run `python3 -I test_atlas.py` from the ATLAS root for mapper regression checks.
+
+## Design baseline and approvals
+
+V1.0.0 identifies the design baseline, not a production release or schema version. These demos are not an approved enterprise harness. In restricted environments use the [manual Cursor workflow](adapters/manual/README.md). Static relationships do not establish release readiness.
+
+See [T00 readiness](docs/readiness-t00.md), [HANDOVER](HANDOVER.md), [AGENTS](AGENTS.md), [session state](SESSION-STATE.md) and the canonical [tracker](tracking/tasks.json).
 
 ## Reading map
 - Design: [architecture](docs/architecture.md), [ADRs](docs/architecture-decisions.md), [QA](docs/qa-review.md), [engineering principles](docs/engineering-principles.md), [quality attributes](docs/quality-attributes.md).
