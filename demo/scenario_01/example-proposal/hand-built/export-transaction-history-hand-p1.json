@@ -1,0 +1,1034 @@
+{
+ "schema": "atlas-proposal/0.1",
+ "proposal_id": "export-transaction-history-hand-p1",
+ "worker": "atlas",
+ "status": "proposed",
+ "parent_revision": "boa-f86183a-b0",
+ "source_commit": "f86183a9952882d77c8ed30f8e48f051ec585c51",
+ "feature": {
+  "title": "Export transaction history (hand-built reference)",
+  "requirement": "Customer requests an async export of one account and date range; request, status and download routes. Hand-built in a guided text session; kept as a reference next to the generated proposal."
+ },
+ "domain_rules": [
+  {
+   "id": "H1",
+   "pack": "history-export H v0.1",
+   "approval": "pending D04"
+  },
+  {
+   "id": "H2",
+   "pack": "history-export H v0.1",
+   "approval": "pending D04"
+  },
+  {
+   "id": "H3",
+   "pack": "history-export H v0.1",
+   "approval": "pending D04"
+  },
+  {
+   "id": "H4",
+   "pack": "history-export H v0.1",
+   "approval": "pending D04"
+  }
+ ],
+ "graph_delta": {
+  "add_nodes": [
+   {
+    "id": "boa:svc:export",
+    "type": "Service",
+    "namespace": "boa",
+    "attributes": {
+     "placement": "UNKNOWN: new service or module is a design decision"
+    },
+    "provenance": "requirement: export transaction history",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ep:export:POST:/exports",
+    "type": "Endpoint",
+    "namespace": "boa",
+    "attributes": {
+     "method": "POST",
+     "path": "/exports",
+     "note": "illustrative path"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1,H3",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ep:export:GET:/exports/:jobId",
+    "type": "Endpoint",
+    "namespace": "boa",
+    "attributes": {
+     "method": "GET",
+     "path": "/exports/{jobId}",
+     "note": "illustrative; status-access rule is an open owner question"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ep:export:GET:/exports/:jobId/file",
+    "type": "Endpoint",
+    "namespace": "boa",
+    "attributes": {
+     "method": "GET",
+     "path": "/exports/{jobId}/file",
+     "note": "illustrative path"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:fn:export.create",
+    "type": "Function",
+    "namespace": "boa",
+    "attributes": {
+     "symbol": "UNKNOWN until implemented"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:fn:export.processor",
+    "type": "Function",
+    "namespace": "boa",
+    "attributes": {
+     "symbol": "UNKNOWN until implemented",
+     "role": "async job processor"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:fn:export.download",
+    "type": "Function",
+    "namespace": "boa",
+    "attributes": {
+     "symbol": "UNKNOWN until implemented"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:op:request-export",
+    "type": "Operation",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Request export for one account and date range"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:op:process-export",
+    "type": "Operation",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Process export job"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:op:retrieve-export",
+    "type": "Operation",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Retrieve completed export"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:data:export-jobs",
+    "type": "DataAsset",
+    "namespace": "boa",
+    "attributes": {
+     "name": "export job records (state, requester, account, key)"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2,H3",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:data:export-files",
+    "type": "DataAsset",
+    "namespace": "boa",
+    "attributes": {
+     "name": "generated export files",
+     "sensitivity": "contains account numbers and amounts",
+     "retention": "OPEN: retention is out of scope in the domain pack"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:data:export-audit-log",
+    "type": "DataAsset",
+    "namespace": "boa",
+    "attributes": {
+     "name": "export audit events (no content, no raw account numbers)"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:boundary:processor-to-ledger-db",
+    "type": "Boundary",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Processor to ledger-db read path"
+    },
+    "provenance": "inferred from design",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:inv:H1",
+    "type": "Invariant",
+    "namespace": "boa",
+    "attributes": {
+     "text": "Check current ownership at request; at retrieval require original requester AND current owner"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:inv:H2",
+    "type": "Invariant",
+    "namespace": "boa",
+    "attributes": {
+     "text": "Only the processor moves requested to ready/failed; both terminal"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:inv:H3",
+    "type": "Invariant",
+    "namespace": "boa",
+    "attributes": {
+     "text": "Request key scoped to customer+account; same key+range returns original job; same key+different range conflicts"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H3",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:inv:H4",
+    "type": "Invariant",
+    "namespace": "boa",
+    "attributes": {
+     "text": "Audit accepted and denied decisions; exclude content, credentials, raw account numbers"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-owner-recheck",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Re-check requester and CURRENT ownership on every retrieval"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-key-scope",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Scope idempotency key to customer+account after ownership check"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-row-cap",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Bound date range, row count and concurrent jobs per customer"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-processor-only",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "State transitions writable only by processor identity"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-audit-redact",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Audit and logs carry opaque request ref only"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:ctl:p-csv-escape",
+    "type": "Control",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Neutralise leading = + - @ in any text cell at export time (defence in depth)"
+    },
+    "provenance": "proposed mitigation",
+    "certainty": "declared",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-bola-jobid",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Fetch another customer's export by jobId",
+     "cwe": "CWE-639",
+     "precondition": "download looks up job by id without re-checking requester",
+     "severity_hint": "HIGH"
+    },
+    "provenance": "inferred from delta",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-after-ownership-change",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Export delivered after account ownership changed",
+     "cwe": "CWE-863",
+     "precondition": "ownership checked only at request time",
+     "severity_hint": "HIGH"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1 scenario",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-key-collision",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Idempotency key collides across customers or ranges",
+     "cwe": "CWE-639",
+     "precondition": "key is global or not bound to range",
+     "severity_hint": "MEDIUM"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H3",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-unbounded",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Unbounded export exhausts ledger-db or processor",
+     "cwe": "CWE-770",
+     "precondition": "export query bypasses the 100-row HISTORY_LIMIT and has no range or concurrency cap",
+     "severity_hint": "MEDIUM"
+    },
+    "provenance": "TransactionCache.java:62 vs new read path",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-routes-without-auth",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "New routes ship without token verification or acct binding",
+     "cwe": "CWE-306",
+     "precondition": "new service does not reuse RS256 verify and acct-claim check",
+     "severity_hint": "HIGH"
+    },
+    "provenance": "control gap in this delta",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-state-tamper",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Non-processor actor flips job state",
+     "cwe": "CWE-285",
+     "precondition": "state column writable from request path",
+     "severity_hint": "MEDIUM"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-audit-leak",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "Account numbers or content leak via audit or logs",
+     "cwe": "CWE-532",
+     "precondition": "audit or log line includes row data",
+     "severity_hint": "MEDIUM"
+    },
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:tc:export-csv-formula",
+    "type": "ThreatCandidate",
+    "namespace": "boa",
+    "attributes": {
+     "name": "CSV formula injection via text cell",
+     "cwe": "CWE-1236",
+     "precondition": "a user-controlled text value reaches a cell. Today only contact label does, and it is limited to alphanumerics and spaces",
+     "severity_hint": "LOW (upstream control exists)"
+    },
+    "provenance": "contacts.py:170",
+    "certainty": "inferred",
+    "status": "proposed"
+   },
+   {
+    "id": "boa:fn:export.status",
+    "type": "Function",
+    "namespace": "boa",
+    "attributes": {
+     "symbol": "UNKNOWN until implemented",
+     "note": "Handler exists only if status is served separately. Who may read status independently of download is an OPEN owner decision (domain pack leaves it undecided); no access rule is proposed here."
+    },
+    "provenance": "domain-packs/history-export.md H2 (status), open decision",
+    "certainty": "declared",
+    "status": "proposed"
+   }
+  ],
+  "add_edges": [
+   {
+    "id": "boa:e:p01",
+    "source": "boa:actor:customer",
+    "target": "boa:ep:export:POST:/exports",
+    "relation": "INVOKES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p02",
+    "source": "boa:actor:customer",
+    "target": "boa:ep:export:GET:/exports/:jobId",
+    "relation": "INVOKES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p03",
+    "source": "boa:actor:customer",
+    "target": "boa:ep:export:GET:/exports/:jobId/file",
+    "relation": "INVOKES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p04",
+    "source": "boa:svc:export",
+    "target": "boa:ep:export:POST:/exports",
+    "relation": "EXPOSES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p05",
+    "source": "boa:svc:export",
+    "target": "boa:ep:export:GET:/exports/:jobId",
+    "relation": "EXPOSES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p06",
+    "source": "boa:svc:export",
+    "target": "boa:ep:export:GET:/exports/:jobId/file",
+    "relation": "EXPOSES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p07",
+    "source": "boa:ep:export:POST:/exports",
+    "target": "boa:fn:export.create",
+    "relation": "HANDLED_BY",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p08",
+    "source": "boa:ep:export:GET:/exports/:jobId/file",
+    "target": "boa:fn:export.download",
+    "relation": "HANDLED_BY",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p09",
+    "source": "boa:fn:export.create",
+    "target": "boa:data:export-jobs",
+    "relation": "WRITES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2,H3",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p10",
+    "source": "boa:fn:export.create",
+    "target": "boa:data:export-audit-log",
+    "relation": "WRITES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p11",
+    "source": "boa:fn:export.processor",
+    "target": "boa:data:ledger-db.transactions",
+    "relation": "READS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending); new read path to existing ledger-db",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p12",
+    "source": "boa:fn:export.processor",
+    "target": "boa:boundary:processor-to-ledger-db",
+    "relation": "CROSSES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p13",
+    "source": "boa:fn:export.processor",
+    "target": "boa:data:export-files",
+    "relation": "WRITES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p14",
+    "source": "boa:fn:export.processor",
+    "target": "boa:data:export-jobs",
+    "relation": "WRITES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H2",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p15",
+    "source": "boa:fn:export.download",
+    "target": "boa:data:export-jobs",
+    "relation": "READS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p16",
+    "source": "boa:fn:export.download",
+    "target": "boa:data:export-files",
+    "relation": "READS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H1",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p17",
+    "source": "boa:fn:export.download",
+    "target": "boa:data:export-audit-log",
+    "relation": "WRITES",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending) H4",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p18",
+    "source": "boa:fn:export.create",
+    "target": "boa:op:request-export",
+    "relation": "IMPLEMENTS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p19",
+    "source": "boa:fn:export.processor",
+    "target": "boa:op:process-export",
+    "relation": "IMPLEMENTS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p20",
+    "source": "boa:fn:export.download",
+    "target": "boa:op:retrieve-export",
+    "relation": "IMPLEMENTS",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p21",
+    "source": "boa:op:request-export",
+    "target": "boa:inv:H1",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p22",
+    "source": "boa:op:request-export",
+    "target": "boa:inv:H3",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p23",
+    "source": "boa:op:request-export",
+    "target": "boa:inv:H4",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p24",
+    "source": "boa:op:retrieve-export",
+    "target": "boa:inv:H1",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p25",
+    "source": "boa:op:retrieve-export",
+    "target": "boa:inv:H4",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p26",
+    "source": "boa:op:process-export",
+    "target": "boa:inv:H2",
+    "relation": "SUBJECT_TO",
+    "provenance": "domain-packs/history-export.md (public synthetic; D04 owner approval pending)",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p27",
+    "source": "boa:ep:export:POST:/exports",
+    "target": "boa:ctl:jwt-rs256-verify",
+    "relation": "REQUIRES",
+    "provenance": "gap: no ENFORCES edge from this control yet",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p28",
+    "source": "boa:ep:export:GET:/exports/:jobId",
+    "target": "boa:ctl:jwt-rs256-verify",
+    "relation": "REQUIRES",
+    "provenance": "gap: no ENFORCES edge from this control yet",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p29",
+    "source": "boa:ep:export:GET:/exports/:jobId/file",
+    "target": "boa:ctl:jwt-rs256-verify",
+    "relation": "REQUIRES",
+    "provenance": "gap: no ENFORCES edge from this control yet",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p30",
+    "source": "boa:ep:export:POST:/exports",
+    "target": "boa:ctl:acct-claim-match",
+    "relation": "REQUIRES",
+    "provenance": "gap: no ENFORCES edge from this control yet",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p31",
+    "source": "boa:ep:export:GET:/exports/:jobId/file",
+    "target": "boa:ctl:acct-claim-match",
+    "relation": "REQUIRES",
+    "provenance": "gap: no ENFORCES edge from this control yet",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p32",
+    "source": "boa:tc:export-bola-jobid",
+    "target": "boa:inv:H1",
+    "relation": "VIOLATES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p33",
+    "source": "boa:tc:export-bola-jobid",
+    "target": "boa:ctl:p-owner-recheck",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p34",
+    "source": "boa:tc:export-after-ownership-change",
+    "target": "boa:inv:H1",
+    "relation": "VIOLATES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p35",
+    "source": "boa:tc:export-after-ownership-change",
+    "target": "boa:ctl:p-owner-recheck",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p36",
+    "source": "boa:tc:export-key-collision",
+    "target": "boa:inv:H3",
+    "relation": "VIOLATES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p37",
+    "source": "boa:tc:export-key-collision",
+    "target": "boa:ctl:p-key-scope",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p38",
+    "source": "boa:tc:export-unbounded",
+    "target": "boa:data:ledger-db.transactions",
+    "relation": "HAS_EFFECT",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p39",
+    "source": "boa:tc:export-unbounded",
+    "target": "boa:ctl:p-row-cap",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p40",
+    "source": "boa:tc:export-routes-without-auth",
+    "target": "boa:ep:export:GET:/exports/:jobId/file",
+    "relation": "HAS_EFFECT",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p41",
+    "source": "boa:tc:export-routes-without-auth",
+    "target": "boa:ctl:acct-claim-match",
+    "relation": "MITIGATED_BY",
+    "provenance": "reuse existing control; binding to new routes is the action",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p42",
+    "source": "boa:tc:export-state-tamper",
+    "target": "boa:inv:H2",
+    "relation": "VIOLATES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p43",
+    "source": "boa:tc:export-state-tamper",
+    "target": "boa:ctl:p-processor-only",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p44",
+    "source": "boa:tc:export-audit-leak",
+    "target": "boa:inv:H4",
+    "relation": "VIOLATES",
+    "provenance": "inferred",
+    "certainty": "inferred",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p45",
+    "source": "boa:tc:export-audit-leak",
+    "target": "boa:ctl:p-audit-redact",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p46",
+    "source": "boa:tc:export-csv-formula",
+    "target": "boa:ctl:contact-label-regex",
+    "relation": "MITIGATED_BY",
+    "provenance": "contacts.py:170 (upstream; export must not silently depend on it)",
+    "certainty": "extracted",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p47",
+    "source": "boa:tc:export-csv-formula",
+    "target": "boa:ctl:p-csv-escape",
+    "relation": "MITIGATED_BY",
+    "provenance": "proposed defence in depth",
+    "certainty": "declared",
+    "evidence_refs": []
+   },
+   {
+    "id": "boa:e:p48",
+    "source": "boa:ep:export:GET:/exports/:jobId",
+    "target": "boa:fn:export.status",
+    "relation": "HANDLED_BY",
+    "provenance": "domain-packs/history-export.md H2; handler UNKNOWN, access rule undecided",
+    "certainty": "declared",
+    "evidence_refs": []
+   }
+  ],
+  "remove_node_ids": [],
+  "remove_edge_ids": []
+ },
+ "threats": [
+  {
+   "node_id": "boa:tc:export-bola-jobid",
+   "title": "Fetch another customer's export by jobId",
+   "cwe": "CWE-639",
+   "severity": "HIGH",
+   "affects": [
+    "boa:ctl:p-owner-recheck",
+    "boa:inv:H1"
+   ],
+   "action": "Look up the job by jobId **and** requester; never by id alone",
+   "evidence_expected": "Query/predicate includes requester; test: customer B + A's jobId \u2192 denied and audited",
+   "later_stage_hint": "Dynamic: swap jobId between two accounts. Hand over this route list"
+  },
+  {
+   "node_id": "boa:tc:export-after-ownership-change",
+   "title": "Export delivered after account ownership changed",
+   "cwe": "CWE-863",
+   "severity": "HIGH",
+   "affects": [
+    "boa:ctl:p-owner-recheck",
+    "boa:inv:H1"
+   ],
+   "action": "At retrieval check original requester **and** current owner of the account",
+   "evidence_expected": "Test: A requests, account moves to C, both A and C are denied (H1)",
+   "later_stage_hint": "Dynamic: repeat after an ownership change fixture (needs approved test data)"
+  },
+  {
+   "node_id": "boa:tc:export-key-collision",
+   "title": "Idempotency key collides across customers or ranges",
+   "cwe": "CWE-639",
+   "severity": "MEDIUM",
+   "affects": [
+    "boa:ctl:p-key-scope",
+    "boa:inv:H3"
+   ],
+   "action": "Scope the key to customer+account after the ownership check; same key + different range returns conflict, never overwrite",
+   "evidence_expected": "Test: two customers, same key; same customer, same key, different range",
+   "later_stage_hint": "Dynamic: replay requests with reused keys"
+  },
+  {
+   "node_id": "boa:tc:export-unbounded",
+   "title": "Unbounded export exhausts ledger-db or processor",
+   "cwe": "CWE-770",
+   "severity": "MEDIUM",
+   "affects": [
+    "boa:ctl:p-row-cap",
+    "boa:data:ledger-db.transactions"
+   ],
+   "action": "Bound date range and row count, limit concurrent jobs per customer, read in pages",
+   "evidence_expected": "Config/constants visible in the PR; test at the limit and just over",
+   "later_stage_hint": "Dynamic/perf: concurrent requests at the cap. Needs an approved environment"
+  },
+  {
+   "node_id": "boa:tc:export-routes-without-auth",
+   "title": "New routes ship without token verification or acct binding",
+   "cwe": "CWE-306",
+   "severity": "HIGH",
+   "affects": [
+    "boa:ctl:acct-claim-match",
+    "boa:ep:export:GET:/exports/:jobId/file"
+   ],
+   "action": "Reuse the existing RS256 verify and acct claim check on all three new routes; do not write a second implementation",
+   "evidence_expected": "Each new handler shows verify-then-bind before any data access; a test with a token for another account is rejected",
+   "later_stage_hint": "Static analysis: look at the new handler files for missing auth. Dynamic: call every new route with no token, a wrong-account token"
+  },
+  {
+   "node_id": "boa:tc:export-state-tamper",
+   "title": "Non-processor actor flips job state",
+   "cwe": "CWE-285",
+   "severity": "MEDIUM",
+   "affects": [
+    "boa:ctl:p-processor-only",
+    "boa:inv:H2"
+   ],
+   "action": "Make ready/failed writable only by the processor identity; terminal states immutable",
+   "evidence_expected": "State-transition test through the request path is rejected",
+   "later_stage_hint": "Static: grep writes to the state column"
+  },
+  {
+   "node_id": "boa:tc:export-audit-leak",
+   "title": "Account numbers or content leak via audit or logs",
+   "cwe": "CWE-532",
+   "severity": "MEDIUM",
+   "affects": [
+    "boa:ctl:p-audit-redact",
+    "boa:inv:H4"
+   ],
+   "action": "Log operation, outcome, opaque request ref, time only",
+   "evidence_expected": "Sample audit entry and a log test that raw account numbers never appear",
+   "later_stage_hint": "Static: logging statements near export code"
+  },
+  {
+   "node_id": "boa:tc:export-csv-formula",
+   "title": "CSV formula injection via text cell",
+   "cwe": "CWE-1236",
+   "severity": "LOW (upstream control exists)",
+   "affects": [
+    "boa:ctl:contact-label-regex",
+    "boa:ctl:p-csv-escape"
+   ],
+   "action": "Neutralise cells starting with = + - @ anyway; do not rely on contact-label validation staying as is",
+   "evidence_expected": "Unit test with =cmd, +1, -1, @x values",
+   "later_stage_hint": "Static: confirm no new text field is added to rows"
+  }
+ ],
+ "control_gaps": [
+  {
+   "requires_edge": "boa:e:p27",
+   "subject": "boa:ep:export:POST:/exports",
+   "control": "boa:ctl:jwt-rs256-verify",
+   "why": "new route requires the control; nothing enforces it yet"
+  },
+  {
+   "requires_edge": "boa:e:p28",
+   "subject": "boa:ep:export:GET:/exports/:jobId",
+   "control": "boa:ctl:jwt-rs256-verify",
+   "why": "new route requires the control; nothing enforces it yet"
+  },
+  {
+   "requires_edge": "boa:e:p29",
+   "subject": "boa:ep:export:GET:/exports/:jobId/file",
+   "control": "boa:ctl:jwt-rs256-verify",
+   "why": "new route requires the control; nothing enforces it yet"
+  },
+  {
+   "requires_edge": "boa:e:p30",
+   "subject": "boa:ep:export:POST:/exports",
+   "control": "boa:ctl:acct-claim-match",
+   "why": "new route requires the control; nothing enforces it yet"
+  },
+  {
+   "requires_edge": "boa:e:p31",
+   "subject": "boa:ep:export:GET:/exports/:jobId/file",
+   "control": "boa:ctl:acct-claim-match",
+   "why": "new route requires the control; nothing enforces it yet"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "Who may read export job status, independently of download?",
+   "status": "UNKNOWN",
+   "reason": "Domain pack does not say",
+   "owner": "domain owner (D04)"
+  },
+  {
+   "id": "Q2",
+   "question": "Retention of export files and job records",
+   "status": "UNKNOWN",
+   "reason": "Out of scope in the domain pack",
+   "owner": "domain owner"
+  }
+ ],
+ "coverage": {
+  "read": [
+   "src/ledger/transactionhistory",
+   "src/frontend/frontend.py",
+   "src/contacts/contacts.py",
+   "src/ledger/ledgerwriter"
+  ],
+  "limits": "Partial static reading of the pinned commit. Nothing run."
+ }
+}
