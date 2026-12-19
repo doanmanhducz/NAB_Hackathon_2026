@@ -1,0 +1,22 @@
+{
+  "bindings": [
+    ["hub:e3", "hub:fn:Employee.summary", "IMPLEMENTS", "hub:op:Directory"],
+    ["hub:e4", "hub:fn:Payroll.pdf", "IMPLEMENTS", "hub:op:Payroll"],
+    ["hub:e5", "hub:op:Payroll", "SUBJECT_TO", "hub:inv:Self"]
+  ],
+  "profile": "Synthetic HR portal with existing SSO. Directory managers see team names. Payroll stores monthly PDFs. Manager payroll delegation is unspecified. No runtime authorization logic is modeled.",
+  "REF": {
+    "task_id": "ref-1", "candidate_revision": "r5-ref", "proposal": "R1",
+    "request": "Remove the redundant Employee.legacy call from Employee.summary. Keep the callable function.",
+    "budget": "One call removal in Employee.summary only. Preserve public interface, output, errors, data scope and access decisions.",
+    "allowed_write": ["candidate.py"], "invariants": [],
+    "acceptance": "Only hub:e2 removed. Require candidate diff, independent call graph and output parity including empty names and denied access."
+  },
+  "PAY": {
+    "task_id": "pay-1", "candidate_revision": "r5-pay", "proposal": "P1",
+    "request": "Add monthly payslip PDF downloads for employees and department managers.",
+    "budget": "One new endpoint only. Preserve login, storage and directory behavior.",
+    "allowed_write": ["download.py"], "invariants": ["self@1: hub:inv:Self permits employee access only to their own records. Manager delegation unknown and critical."],
+    "acceptance": "Require owner-approved audience, delivery-time authorization, minimal disclosure and candidate-specific evidence for permitted and denied downloads."
+  }
+}

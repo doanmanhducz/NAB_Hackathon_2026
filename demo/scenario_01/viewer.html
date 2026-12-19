@@ -136,4 +136,80 @@ function show(v){['map','pr'].forEach(x=>document.getElementById('v-'+x).style.d
  ['base','delta','pr'].forEach(x=>document.getElementById('t-'+x).classList.toggle('on',x===v));if(v==='pr'){renderPR()}else{view=v;sel=null;draw()}}
 document.getElementById('t-base').onclick=()=>show('base');document.getElementById('t-delta').onclick=()=>show('delta');document.getElementById('t-pr').onclick=()=>show('pr');
 draw();
+// The live demo embeds only the separate synthetic Python projection, never pilot data.
+const liveData = document.getElementById('live-data');
+if (liveData) {
+  const data = JSON.parse(liveData.textContent);
+  const tab = document.createElement('button');
+  tab.textContent = 'Python · live changes';
+  document.querySelector('.tabs').append(tab);
+  const panel = document.createElement('section');
+  panel.className = 'pr';
+  document.body.append(panel);
+  const badge = document.querySelector('.badge'), original = badge.textContent;
+  function text(tag, value, parent=panel) {
+    const item = document.createElement(tag);
+    item.textContent = value;
+    parent.append(item);
+    return item;
+  }
+  text('h2', 'Transaction history · Python fixture');
+  text('p', `Revision ${data.base.slice(0,12)} → ${data.revision.slice(0,12)} · ${data.unknown.length} unresolved locations. Static relationships only.`);
+  text('h3', 'Route and call map');
+  const routeMap=text('div','');
+  function symbol(id, parent) {
+    const button=text('button',id.replace(/^project:(endpoint|fn):/,''),parent);
+    button.title=id;
+    button.onclick=()=>{filter.value=id; refresh()};
+  }
+  for(const edge of data.edges.filter(e=>e.relation==='HANDLED_BY')) {
+    const card=text('div','',routeMap); card.className='card';
+    text('strong',edge.added?'New route · ':'Existing route · ',card);
+    symbol(edge.source,card); text('span',' handled by ',card); symbol(edge.target,card);
+    const calls=data.edges.filter(e=>e.relation==='CALLS' && e.source===edge.target);
+    if(calls.length) {
+      const line=text('p','Calls: ',card);
+      for(const call of calls) symbol(call.target,line);
+    }
+  }
+  text('h3','All relationships');
+  panel.style.overflowWrap='anywhere'; panel.style.overflowX='auto';
+  const filter = text('input', '');
+  filter.placeholder = 'Filter by symbol or relationship';
+  filter.setAttribute('aria-label', filter.placeholder);
+  filter.style.width = 'min(100%, 24rem)';
+  const only = text('input', '');
+  only.type = 'checkbox'; only.id = 'added';
+  text('label', 'Added only').htmlFor = only.id;
+  const count = text('p', ''); count.setAttribute('aria-live', 'polite');
+  const table = text('table', '');
+  const head = table.createTHead().insertRow();
+  for (const name of ['Change','From','Relation','To','Evidence']) text('th',name,head);
+  const rows = table.createTBody();
+  function refresh() {
+    rows.replaceChildren();
+    for (const e of data.edges) {
+      const cells=[e.added?'New':'Existing',e.source,e.relation,e.target,e.provenance];
+      if ((only.checked && !e.added) || !cells.join(' ').toLowerCase().includes(filter.value.toLowerCase())) continue;
+      const row=rows.insertRow();
+      for (const cell of cells) row.insertCell().textContent=cell;
+      if (e.added) row.cells[0].style.fontWeight='bold';
+    }
+    count.textContent=`${rows.rows.length} of ${data.edges.length} relationships · ${data.nodes.length} symbols`;
+  }
+  filter.oninput=only.onchange=refresh; refresh();
+  for (const [name,items] of [['Symbols',data.nodes],['Coverage omissions',data.unknown],['Proposed checks (not test results)',data.checks]]) {
+    const section=text('details',''); text('summary',name,section);
+    for(const item of items) text('p',item,section);
+  }
+  for(const id of ['base','delta','pr']) document.getElementById('t-'+id).addEventListener('click',()=>{
+    panel.hidden=true; tab.classList.remove('on'); badge.textContent=original;
+  });
+  tab.onclick=()=>{
+    document.getElementById('v-map').style.display='none'; document.getElementById('v-pr').style.display='none';
+    document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===tab));
+    panel.hidden=false; badge.textContent='Synthetic Python · local draft · release NOT_ASSESSED';
+  };
+  tab.click();
+}
 </script></body></html>

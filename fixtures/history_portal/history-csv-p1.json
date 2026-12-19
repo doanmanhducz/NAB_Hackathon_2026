@@ -1,0 +1,257 @@
+{
+  "schema": "atlas-proposal/0.1",
+  "proposal_id": "history-csv-p1",
+  "worker": "atlas",
+  "status": "proposed",
+  "parent_revision": "1eb1a7027864d8114d7a34baeee6ef349a9333480b789bcba5cbdd698f2d5957",
+  "source_commit": "synthetic-sha256:a672cb66342d1b7f447f2e450c49787e4419c8f1a1e158f1eb2a9e4a1f72396c",
+  "feature": {
+    "title": "Synthetic CSV history",
+    "requirement": "Customer requests up to 30 days. Only the processor prepares a terminal report. Deliver ready CSV to the original requester with current ownership."
+  },
+  "domain_rules": [
+    {
+      "id": "H1",
+      "pack": "Transaction history exports H v0.1",
+      "approval": "D04 owner approval pending"
+    },
+    {
+      "id": "H2",
+      "pack": "Transaction history exports H v0.1",
+      "approval": "D04 owner approval pending"
+    },
+    {
+      "id": "H3",
+      "pack": "Transaction history exports H v0.1",
+      "approval": "D04 owner approval pending"
+    },
+    {
+      "id": "H4",
+      "pack": "Transaction history exports H v0.1",
+      "approval": "D04 owner approval pending"
+    }
+  ],
+  "graph_delta": {
+    "add_nodes": [
+      {
+        "id": "project:file:exports.py",
+        "type": "File",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:fn:exports.request_export",
+        "type": "Function",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:fn:exports.process",
+        "type": "Function",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:fn:exports.download",
+        "type": "Function",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:endpoint:exports:POST /exports",
+        "type": "Endpoint",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:endpoint:exports:GET /exports/{ref}",
+        "type": "Endpoint",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:risk:stale-ownership",
+        "type": "ThreatCandidate",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      },
+      {
+        "id": "project:risk:duplicate-job",
+        "type": "ThreatCandidate",
+        "namespace": "project",
+        "attributes": {},
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "status": "proposed"
+      }
+    ],
+    "add_edges": [
+      {
+        "id": "project:e:csv-01",
+        "source": "project:file:exports.py",
+        "target": "project:fn:exports.request_export",
+        "relation": "CONTAINS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-02",
+        "source": "project:file:exports.py",
+        "target": "project:fn:exports.process",
+        "relation": "CONTAINS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-03",
+        "source": "project:file:exports.py",
+        "target": "project:fn:exports.download",
+        "relation": "CONTAINS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-04",
+        "source": "project:endpoint:exports:POST /exports",
+        "target": "project:fn:exports.request_export",
+        "relation": "HANDLED_BY",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-05",
+        "source": "project:endpoint:exports:GET /exports/{ref}",
+        "target": "project:fn:exports.download",
+        "relation": "HANDLED_BY",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-06",
+        "source": "project:fn:exports.request_export",
+        "target": "project:fn:bank.owns",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-07",
+        "source": "project:fn:exports.request_export",
+        "target": "project:fn:bank.audit",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-08",
+        "source": "project:fn:exports.process",
+        "target": "project:fn:bank.audit",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-09",
+        "source": "project:fn:exports.process",
+        "target": "project:fn:bank.history",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-10",
+        "source": "project:fn:exports.download",
+        "target": "project:fn:bank.owns",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      },
+      {
+        "id": "project:e:csv-11",
+        "source": "project:fn:exports.download",
+        "target": "project:fn:bank.audit",
+        "relation": "CALLS",
+        "provenance": "request.md",
+        "certainty": "inferred",
+        "evidence_refs": []
+      }
+    ],
+    "remove_node_ids": [],
+    "remove_edge_ids": []
+  },
+  "threats": [
+    {
+      "node_id": "project:risk:stale-ownership",
+      "title": "Ownership changed before delivery",
+      "cwe": "CWE-862",
+      "severity": "HIGH",
+      "affects": [
+        "project:endpoint:exports:GET /exports/{ref}"
+      ],
+      "action": "Check original requester and current owner; audit decisions without payload.",
+      "evidence_expected": "Deny both customers after transfer.",
+      "later_stage_hint": "Review authorization lifecycle."
+    },
+    {
+      "node_id": "project:risk:duplicate-job",
+      "title": "Repeated request replaces report",
+      "cwe": "CWE-841",
+      "severity": "MEDIUM",
+      "affects": [
+        "project:endpoint:exports:POST /exports"
+      ],
+      "action": "Scope key to actor and account. Reject conflicting dates.",
+      "evidence_expected": "Identical retry returns original terminal state.",
+      "later_stage_hint": "Verify concurrency separately."
+    }
+  ],
+  "control_gaps": [],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "How long may reports be retained?",
+      "status": "UNKNOWN",
+      "reason": "Outside the synthetic exercise",
+      "owner": "Domain owner"
+    }
+  ],
+  "coverage": {
+    "read": [
+      "request.md",
+      "bank.py",
+      "knowledge/static/history-export-h0.1/domain-pack.md"
+    ],
+    "limits": "Hand-authored reference. No enforcement inferred from call edges. In-memory only."
+  }
+}
