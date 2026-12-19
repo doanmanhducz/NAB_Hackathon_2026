@@ -29,7 +29,7 @@ Efficiency only counts if quality holds. Do not present a cost figure without th
 
 **Net benefit ≈ H × (1−p) × (c_late − c_design) + H × p × (c_ci − c_design) − F × review_cost − cost per secure feature**
 
-`p` is the honest term: ATLAS adds value mainly where existing scanners cannot see the problem, such as **authorization and business-rule design flaws** (tc.p1, tc.p2, tc.p3), which depend on intent, not on a known-bad code pattern. For well-known patterns, expect `p` to be high and ATLAS's marginal value low.
+`p` is the honest term: ATLAS adds value mainly where existing scanners cannot see the problem, such as **authorization and business-rule design flaws** (boa:tc:export-bola-jobid, boa:tc:export-after-ownership-change, boa:tc:export-key-collision), which depend on intent, not on a known-bad code pattern. For well-known patterns, expect `p` to be high and ATLAS's marginal value low.
 
 ## How to fill it in for scenario 01
 1. Run the review of this scenario with a pinned model and record tokens, calls, minutes (pilot arm in `benchmarks/protocol.md`).
