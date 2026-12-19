@@ -1,15 +1,16 @@
 #!/bin/bash
 # usage: run.sh RUNID ARM(A|D|C) TASK(T1|T3)
 set -u
-P2=/private/tmp/claude-501/s/057895357315/scratchpad/pilot2
-SRC=/private/tmp/claude-501/s/057895357315/scratchpad/pilot/src
+REPO="${REPO:-$(cd "$(dirname "$0")/../../../.." && pwd)}"   # repository root; override with REPO=...
+P2="${P2:-/private/tmp/claude-501/s/057895357315/scratchpad/pilot2}"   # scratch workspace; override with P2=...
+SRC="${SRC:-/private/tmp/claude-501/s/057895357315/scratchpad/pilot/src}"   # read-only Bank of Anthos copy; override with SRC=...
 RUNID=$1; ARM=$2; TASK=$3
 D=$P2/runs/$RUNID; mkdir -p $D
 cp $P2/inputs/requirement-$TASK.md $D/requirement.md
 TOOLS="Read,Grep,Glob"; ALLOWED="Read,Grep,Glob"; EXTRA=()
 if [ "$ARM" = D ] || [ "$ARM" = C ]; then cp $P2/inputs/domain-pack.md $D/; fi
 if [ "$ARM" = C ]; then
-  cp -R /Users/quangnguyen/NAB_Hackathon_2026/demo/scenario_01/target-repo-kit/.atlas $D/.atlas
+  cp -R $REPO/demo/scenario_01/target-repo-kit/.atlas $D/.atlas
   rm -f $D/.atlas/proposals/atlas/*.json $D/.atlas/proposals/atlas/*.md
   mkdir -p $D/knowledge/static/history-export-h0.1 && cp $P2/inputs/domain-pack.md $D/knowledge/static/history-export-h0.1/domain-pack.md && rm -f $D/domain-pack.md
   TOOLS="Read,Grep,Glob,Write"; ALLOWED="Read,Grep,Glob,Write(.atlas/proposals/atlas/**)"

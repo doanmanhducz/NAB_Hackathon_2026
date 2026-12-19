@@ -71,3 +71,6 @@ You probably cannot. The live copy is a private Slides artifact, slug `42ad4fc7-
 - Report honestly: failed runs, validator failures, grader doubts, partial blinding, n = 3. No significance claims.
 - No secrets, and no personal data such as the user's email, in any file or request.
 - If cost would exceed **$15** for the arms, stop and ask the owner.
+
+## For a teammate on a different machine
+The scratch paths above (`/private/tmp/claude-501/...`) belong to the author's machine and will not exist for you. Recreate them anywhere: clone `GoogleCloudPlatform/bank-of-anthos`, check out `f86183a9952882d77c8ed30f8e48f051ec585c51`, copy it without `.git` to a read-only `src/`, and run `run.sh` with `P2=<your pilot2 workspace> SRC=<your src> REPO=<repo root>`. The approved plan is `PLAN-atlas-artifact-and-pilot2.md` in this folder.
