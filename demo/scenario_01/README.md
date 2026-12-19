@@ -26,7 +26,8 @@ ATLAS is a **design-time complement**, not an alternative:
 | [demo-script.md](demo-script.md) | 7-minute walkthrough |
 | [viewer.html](viewer.html) | Offline interactive map (open in a browser, no network): baseline, delta, click a threat, PR mock tab |
 | [pr-comment-mock.md](pr-comment-mock.md) | What the developer would see in a PR, and how it could fit the workflow. A mock, not a running integration |
-| [deck-source/](deck-source/) | Source of the 14-slide deck (main track 10 slides + 4 appendix slides). The live copy is a private claude.ai Slides artifact |
+| [dvf-review.md](dvf-review.md) | DVF assessment (from a separate Codex session) and what it changed in the deck |
+| [deck-source/](deck-source/) | Source of the 17-slide deck (main track 12 slides + 5 appendix slides). The live copy is a private claude.ai Slides artifact |
 | `../../fixtures/demo-scenario-01/ID-MAP.md` | Old draft ID to qualified ID table |
 | `../../fixtures/demo-scenario-01/*.jsonl` | Machine-readable nodes/edges (`docs/graph-schema.md` fields) |
 

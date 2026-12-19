@@ -39,3 +39,8 @@ Efficiency only counts if quality holds. Do not present a cost figure without th
 
 ## Positioning and limits
 Early design-stage input to the dev team and a focus list for the later stages. It does not replace, import from or score existing scanners (see README).
+
+## Break-even and what to measure (added after the DVF assessment)
+- **Break-even minutes per review** = (cost of one ATLAS review, model plus human minutes) ÷ (value of a minute of reviewer or developer time). Compare it with the minutes actually saved in the pilot. Both sides are UNKNOWN today. Time saved only has economic value if the team uses the freed capacity.
+- **Four measures to report first:** review time reduction; share of recommendations a developer accepts; share of items with a valid file-and-line source; cost per review.
+- An earlier illustrative dollar example from the DVF assessment is deliberately **not** used here: its inputs were assumed. See [dvf-review.md](dvf-review.md).
