@@ -43,3 +43,6 @@ I read every cited control line. Each one is the code the record names. Two cave
 - Two earlier runs were stopped before writing anything, because the map cited `ledger/...` instead of `src/ledger/...`. The converter now takes a path prefix.
 - `check_convention.py` C20 and C21 now measure the drawn flowchart rather than the whole graph, and the ID regex accepts `(),{}`. Re-checking the hand-built baseline and the Java-only mapper output gives unchanged results.
 - What I am not claiming: that this beats the hand-built map or pilot 2's arm C. No oracle grading was done here, and n = 2.
+
+## Note on `.gitignore`
+The repository `.gitignore` (from `main`) ignores every `.atlas/` folder and every `*.csv`, as a safety net for runtime state and real data. The two demo kits (`target-repo-kit/.atlas`, `hybrid/kit/.atlas`) and the two pilot `per-run.csv` files are synthetic demo data, so they were added with `git add -f`; `.gitignore` itself is unchanged. Until commit 46f1b5d's follow-up they were never in Git, so a clone of the earlier pushed branch lacked the baseline kit. In a real target repository the same rule would block the design (committed `.atlas/revisions/`), so the ignore rule needs an owner decision together with D06/D07.

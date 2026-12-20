@@ -1,0 +1,12 @@
+{
+ "schema_version": "atlas-manifest/0.1",
+ "revision": "boa-f86183a-b0",
+ "parent": null,
+ "view": "baseline",
+ "status": "demo baseline: draft projection treated as accepted for the demo; no DEV-A publication (D07 open)",
+ "source_fingerprint": {"repo": "GoogleCloudPlatform/bank-of-anthos", "commit": "f86183a9952882d77c8ed30f8e48f051ec585c51"},
+ "tool_versions": {"map": "hand-built in a guided text session, then checked with atlas_map.py"},
+ "coverage": "partial: history read path, contacts label validation, ledger write path. Other services not mapped.",
+ "omitted_for_demo": ["state.json", "ledger.jsonl", "events.jsonl", "evidence-index.json"],
+ "file_hashes": {"graph/nodes.jsonl": "sha256:7bf7289bf837bfdb2dcabb07ca07bbfc77dc8b73ab719c21fa538b7ed6e969d8", "graph/edges.jsonl": "sha256:ad6b0dace47f307a7cf43c04ab94c340ae718e56a25cbb8ef2d9a4f01799fdab"}
+}
