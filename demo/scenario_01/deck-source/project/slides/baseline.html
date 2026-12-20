@@ -1,18 +1,78 @@
 <section id="baseline" data-transition="fade">
-<p class="eyebrow">Today · Bank of Anthos</p>
+<p class="eyebrow">Today · Bank of Anthos · map of the history path</p>
 <h2>One path matters, guarded by three controls</h2>
-<div class="flow">
-<div class="step">Customer</div><div class="arrow">→</div>
-<div class="step"><code>GET /home</code></div><div class="arrow">→</div>
-<div class="step"><code>GET /transactions/:accountId</code></div><div class="arrow">→</div>
-<div class="step">Ledger database</div>
+<div class="row" style="align-items:flex-start;gap:24px">
+<div style="width:1250px"><svg viewBox="1 26 1088 528" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:Inter,Arial,sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6B7785"/></marker><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B3261E"/></marker></defs>
+<path d="M185 60L215 60" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M385 60L435 60" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M300 80L300 130" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M520 80L520 130" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M605 150L695 150" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M520 170L520 230" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M520 270L520 340" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M435 250L385 250" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M300 270L300 320" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M722 220L578 170" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M749 300L551 170" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M745 380L555 270" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M355 420L465 380" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M605 473L695 477" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M385 501L435 489" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M905 240L865 240" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<path d="M905 320L865 320" stroke="#6B7785" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<rect x="15" y="40" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="100" y="64" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Customer</text>
+<rect x="215" y="40" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="300" y="64" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">GET /home</text>
+<rect x="435" y="40" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="520" y="64" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">frontend.home</text>
+<rect x="215" y="130" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="300" y="146" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Boundary: internet →</text>
+<text x="300" y="162" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">frontend</text>
+<rect x="435" y="130" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="520" y="146" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">GET</text>
+<text x="520" y="162" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">/transactions/:accountId</text>
+<rect x="695" y="130" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="780" y="146" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Boundary: frontend →</text>
+<text x="780" y="162" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">backend</text>
+<rect x="435" y="230" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="520" y="254" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">getTransactions</text>
+<rect x="695" y="220" width="170" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="780" y="244" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">JWT RS256 verify</text>
+<rect x="695" y="300" width="170" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="780" y="324" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Account claim match</text>
+<rect x="695" y="380" width="170" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="780" y="404" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">History limit 100</text>
+<rect x="215" y="230" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="300" y="254" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">View own history</text>
+<rect x="215" y="320" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="300" y="344" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Own account only</text>
+<rect x="435" y="340" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="520" y="364" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">ledger-db transactions</text>
+<rect x="215" y="420" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="300" y="444" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">POST /transactions</text>
+<rect x="435" y="450" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="520" y="474" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">POST /contacts/:username</text>
+<rect x="695" y="460" width="170" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="780" y="484" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">accounts-db</text>
+<rect x="215" y="500" width="170" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="300" y="524" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Contact label regex</text>
+<rect x="905" y="220" width="170" height="40" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="990" y="244" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Forged token · CWE-347</text>
+<rect x="905" y="300" width="170" height="40" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="990" y="316" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">Read other&#x27;s history ·</text>
+<text x="990" y="332" font-size="13.5" font-weight="600" fill="#111827" text-anchor="middle">CWE-639</text>
+<text x="657" y="194" font-size="12.5" fill="#6B7785" text-anchor="middle" paint-order="stroke" stroke="#F6F7F9" stroke-width="5">ENFORCES</text>
+<text x="640" y="224" font-size="12.5" fill="#6B7785" text-anchor="middle" paint-order="stroke" stroke="#F6F7F9" stroke-width="5">ENFORCES</text>
+<text x="621" y="304" font-size="12.5" fill="#6B7785" text-anchor="middle" paint-order="stroke" stroke="#F6F7F9" stroke-width="5">ENFORCES</text>
+</svg>
 </div>
-<div class="row" style="margin-top:48px">
-<div class="card grow"><h3>Signature check</h3><p>The token is verified with the RS256 public key.</p></div>
-<div class="card grow"><h3>Account match</h3><p>The account in the path must equal the account in the token.</p></div>
-<div class="card grow"><h3>Row cap</h3><p>History returns at most 100 rows by default.</p></div>
+<div class="card grow" style="padding:22px 24px">
+<p style="margin:10px 0;font-size:24px"><span style="display:inline-block;width:26px;height:18px;border-radius:4px;vertical-align:middle;margin-right:10px;background:#F1F2F4;border:2px solid #6B7785"></span>existing</p><p style="margin:10px 0;font-size:24px"><span style="display:inline-block;width:26px;height:18px;border-radius:4px;vertical-align:middle;margin-right:10px;background:#E6F4EA;border:2px solid #2E7D32"></span>control (3)</p><p style="margin:10px 0;font-size:24px"><span style="display:inline-block;width:26px;height:18px;border-radius:4px;vertical-align:middle;margin-right:10px;background:#FFF3E0;border:2px solid #EF6C00"></span>threat candidate</p>
+<p style="font-size:24px;margin-top:18px">Signature check, account match with the token, and a row cap protect <code>GET /transactions/:accountId</code>.</p>
+<p class="small" style="margin-top:14px">19 of 25 nodes drawn. Commit f86183a, partial, nothing run.</p></div>
 </div>
-<p class="small" style="margin-top:40px">Read from public commit f86183a. Partial coverage. A control found in code is a hypothesis that it works: nothing was run.</p>
 <div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>4 / 22</span></div>
 <aside>This is the baseline view. The map is built from the code at a pinned commit; every record cites a file and line. The only reason to look closely at this path is that the new feature will sit next to it. Note the honest label: we found controls in code, we did not test them.</aside>
 </section>

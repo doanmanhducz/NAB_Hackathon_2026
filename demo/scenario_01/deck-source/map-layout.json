@@ -1,0 +1,604 @@
+{
+"L": {
+"base": {
+"boa:actor:customer": [
+100,
+60,
+"Customer"
+],
+"boa:ep:frontend:GET:/home": [
+300,
+60,
+"GET /home"
+],
+"boa:fn:frontend.home": [
+520,
+60,
+"frontend.home"
+],
+"boa:boundary:internet-to-frontend": [
+300,
+150,
+"Boundary: internet \u2192 frontend"
+],
+"boa:ep:transactionhistory:GET:/transactions/:accountId": [
+520,
+150,
+"GET /transactions/:accountId"
+],
+"boa:boundary:frontend-to-backend": [
+780,
+150,
+"Boundary: frontend \u2192 backend"
+],
+"boa:fn:transactionhistory.TransactionHistoryController.getTransactions": [
+520,
+250,
+"getTransactions"
+],
+"boa:ctl:jwt-rs256-verify": [
+780,
+240,
+"JWT RS256 verify"
+],
+"boa:ctl:acct-claim-match": [
+780,
+320,
+"Account claim match"
+],
+"boa:ctl:history-limit-100": [
+780,
+400,
+"History limit 100"
+],
+"boa:op:view-own-history": [
+300,
+250,
+"View own history"
+],
+"boa:inv:own-account-only": [
+300,
+340,
+"Own account only"
+],
+"boa:data:ledger-db.transactions": [
+520,
+360,
+"ledger-db transactions"
+],
+"boa:ep:ledgerwriter:POST:/transactions": [
+300,
+440,
+"POST /transactions"
+],
+"boa:ep:contacts:POST:/contacts/:username": [
+520,
+470,
+"POST /contacts/:username"
+],
+"boa:data:accounts-db": [
+780,
+480,
+"accounts-db"
+],
+"boa:ctl:contact-label-regex": [
+300,
+520,
+"Contact label regex"
+],
+"boa:tc:forged-token": [
+990,
+240,
+"Forged token \u00b7 CWE-347"
+],
+"boa:tc:history-bola": [
+990,
+320,
+"Read other's history \u00b7 CWE-639"
+]
+},
+"delta": {
+"boa:ctl:jwt-rs256-verify": [
+400,
+50,
+"JWT RS256 verify (existing)"
+],
+"boa:ctl:acct-claim-match": [
+680,
+50,
+"Account claim match (existing)"
+],
+"boa:actor:customer": [
+90,
+260,
+"Customer"
+],
+"boa:ep:export:POST:/exports": [
+300,
+150,
+"POST /exports"
+],
+"boa:ep:export:GET:/exports/:jobId": [
+540,
+150,
+"GET /exports/:jobId"
+],
+"boa:ep:export:GET:/exports/:jobId/file": [
+790,
+150,
+"GET /exports/:jobId/file"
+],
+"boa:fn:export.create": [
+300,
+260,
+"export.create"
+],
+"boa:fn:export.status": [
+540,
+260,
+"export.status (handler UNKNOWN)"
+],
+"boa:fn:export.download": [
+790,
+260,
+"export.download"
+],
+"boa:data:export-jobs": [
+300,
+380,
+"export jobs"
+],
+"boa:fn:export.processor": [
+540,
+380,
+"export.processor"
+],
+"boa:data:export-files": [
+790,
+380,
+"export files (account no. + amounts)"
+],
+"boa:data:export-audit-log": [
+540,
+480,
+"export audit log"
+],
+"boa:data:ledger-db.transactions": [
+170,
+480,
+"ledger-db (existing)"
+],
+"boa:boundary:processor-to-ledger-db": [
+900,
+480,
+"Boundary: processor \u2192 ledger-db"
+]
+}
+},
+"BE": [
+"boa:e:b01",
+"boa:e:b03",
+"boa:e:b04",
+"boa:e:b05",
+"boa:e:b06",
+"boa:e:b08",
+"boa:e:b09",
+"boa:e:b10",
+"boa:e:b11",
+"boa:e:b12",
+"boa:e:b13",
+"boa:e:b14",
+"boa:e:b16",
+"boa:e:b18",
+"boa:e:b19",
+"boa:e:b21",
+"boa:e:b22"
+],
+"DE": [
+"boa:e:p01",
+"boa:e:p02",
+"boa:e:p03",
+"boa:e:p07",
+"boa:e:p08",
+"boa:e:p09",
+"boa:e:p10",
+"boa:e:p11",
+"boa:e:p12",
+"boa:e:p13",
+"boa:e:p14",
+"boa:e:p15",
+"boa:e:p16",
+"boa:e:p17",
+"boa:e:p27",
+"boa:e:p28",
+"boa:e:p29",
+"boa:e:p30",
+"boa:e:p31",
+"boa:e:p48"
+],
+"W": 170,
+"H": 40,
+"nodes": {
+"boa:actor:customer": {
+"type": "Actor",
+"status": "baseline"
+},
+"boa:ep:frontend:GET:/home": {
+"type": "Endpoint",
+"status": "baseline"
+},
+"boa:fn:frontend.home": {
+"type": "Function",
+"status": "baseline"
+},
+"boa:boundary:internet-to-frontend": {
+"type": "Boundary",
+"status": "baseline"
+},
+"boa:ep:transactionhistory:GET:/transactions/:accountId": {
+"type": "Endpoint",
+"status": "baseline"
+},
+"boa:boundary:frontend-to-backend": {
+"type": "Boundary",
+"status": "baseline"
+},
+"boa:fn:transactionhistory.TransactionHistoryController.getTransactions": {
+"type": "Function",
+"status": "baseline"
+},
+"boa:ctl:jwt-rs256-verify": {
+"type": "Control",
+"status": "baseline"
+},
+"boa:ctl:acct-claim-match": {
+"type": "Control",
+"status": "baseline"
+},
+"boa:ctl:history-limit-100": {
+"type": "Control",
+"status": "baseline"
+},
+"boa:op:view-own-history": {
+"type": "Operation",
+"status": "baseline"
+},
+"boa:inv:own-account-only": {
+"type": "Invariant",
+"status": "baseline"
+},
+"boa:data:ledger-db.transactions": {
+"type": "DataAsset",
+"status": "baseline"
+},
+"boa:ep:ledgerwriter:POST:/transactions": {
+"type": "Endpoint",
+"status": "baseline"
+},
+"boa:ep:contacts:POST:/contacts/:username": {
+"type": "Endpoint",
+"status": "baseline"
+},
+"boa:data:accounts-db": {
+"type": "DataAsset",
+"status": "baseline"
+},
+"boa:ctl:contact-label-regex": {
+"type": "Control",
+"status": "baseline"
+},
+"boa:tc:forged-token": {
+"type": "ThreatCandidate",
+"status": "baseline"
+},
+"boa:tc:history-bola": {
+"type": "ThreatCandidate",
+"status": "baseline"
+},
+"boa:ep:export:POST:/exports": {
+"type": "Endpoint",
+"status": "proposed"
+},
+"boa:ep:export:GET:/exports/:jobId": {
+"type": "Endpoint",
+"status": "proposed"
+},
+"boa:ep:export:GET:/exports/:jobId/file": {
+"type": "Endpoint",
+"status": "proposed"
+},
+"boa:fn:export.create": {
+"type": "Function",
+"status": "proposed"
+},
+"boa:fn:export.status": {
+"type": "Function",
+"status": "proposed"
+},
+"boa:fn:export.download": {
+"type": "Function",
+"status": "proposed"
+},
+"boa:data:export-jobs": {
+"type": "DataAsset",
+"status": "proposed"
+},
+"boa:fn:export.processor": {
+"type": "Function",
+"status": "proposed"
+},
+"boa:data:export-files": {
+"type": "DataAsset",
+"status": "proposed"
+},
+"boa:data:export-audit-log": {
+"type": "DataAsset",
+"status": "proposed"
+},
+"boa:boundary:processor-to-ledger-db": {
+"type": "Boundary",
+"status": "proposed"
+}
+},
+"edges": {
+"boa:e:b01": {
+"s": "boa:actor:customer",
+"t": "boa:ep:frontend:GET:/home",
+"r": "INVOKES",
+"c": "inferred",
+"u": false
+},
+"boa:e:b03": {
+"s": "boa:ep:frontend:GET:/home",
+"t": "boa:fn:frontend.home",
+"r": "HANDLED_BY",
+"c": "extracted",
+"u": false
+},
+"boa:e:b04": {
+"s": "boa:ep:frontend:GET:/home",
+"t": "boa:boundary:internet-to-frontend",
+"r": "CROSSES",
+"c": "inferred",
+"u": false
+},
+"boa:e:b05": {
+"s": "boa:fn:frontend.home",
+"t": "boa:ep:transactionhistory:GET:/transactions/:accountId",
+"r": "INVOKES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b06": {
+"s": "boa:ep:transactionhistory:GET:/transactions/:accountId",
+"t": "boa:boundary:frontend-to-backend",
+"r": "CROSSES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b08": {
+"s": "boa:ep:transactionhistory:GET:/transactions/:accountId",
+"t": "boa:fn:transactionhistory.TransactionHistoryController.getTransactions",
+"r": "HANDLED_BY",
+"c": "extracted",
+"u": false
+},
+"boa:e:b09": {
+"s": "boa:fn:transactionhistory.TransactionHistoryController.getTransactions",
+"t": "boa:data:ledger-db.transactions",
+"r": "READS",
+"c": "inferred",
+"u": false
+},
+"boa:e:b10": {
+"s": "boa:fn:transactionhistory.TransactionHistoryController.getTransactions",
+"t": "boa:op:view-own-history",
+"r": "IMPLEMENTS",
+"c": "inferred",
+"u": false
+},
+"boa:e:b11": {
+"s": "boa:op:view-own-history",
+"t": "boa:inv:own-account-only",
+"r": "SUBJECT_TO",
+"c": "inferred",
+"u": false
+},
+"boa:e:b12": {
+"s": "boa:ctl:jwt-rs256-verify",
+"t": "boa:ep:transactionhistory:GET:/transactions/:accountId",
+"r": "ENFORCES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b13": {
+"s": "boa:ctl:acct-claim-match",
+"t": "boa:ep:transactionhistory:GET:/transactions/:accountId",
+"r": "ENFORCES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b14": {
+"s": "boa:ctl:history-limit-100",
+"t": "boa:fn:transactionhistory.TransactionHistoryController.getTransactions",
+"r": "ENFORCES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b16": {
+"s": "boa:ep:ledgerwriter:POST:/transactions",
+"t": "boa:data:ledger-db.transactions",
+"r": "WRITES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b18": {
+"s": "boa:ep:contacts:POST:/contacts/:username",
+"t": "boa:data:accounts-db",
+"r": "WRITES",
+"c": "inferred",
+"u": false
+},
+"boa:e:b19": {
+"s": "boa:ctl:contact-label-regex",
+"t": "boa:ep:contacts:POST:/contacts/:username",
+"r": "ENFORCES",
+"c": "extracted",
+"u": false
+},
+"boa:e:b21": {
+"s": "boa:tc:forged-token",
+"t": "boa:ctl:jwt-rs256-verify",
+"r": "MITIGATED_BY",
+"c": "inferred",
+"u": false
+},
+"boa:e:b22": {
+"s": "boa:tc:history-bola",
+"t": "boa:ctl:acct-claim-match",
+"r": "MITIGATED_BY",
+"c": "inferred",
+"u": false
+},
+"boa:e:p01": {
+"s": "boa:actor:customer",
+"t": "boa:ep:export:POST:/exports",
+"r": "INVOKES",
+"c": "declared",
+"u": false
+},
+"boa:e:p02": {
+"s": "boa:actor:customer",
+"t": "boa:ep:export:GET:/exports/:jobId",
+"r": "INVOKES",
+"c": "declared",
+"u": false
+},
+"boa:e:p03": {
+"s": "boa:actor:customer",
+"t": "boa:ep:export:GET:/exports/:jobId/file",
+"r": "INVOKES",
+"c": "declared",
+"u": false
+},
+"boa:e:p07": {
+"s": "boa:ep:export:POST:/exports",
+"t": "boa:fn:export.create",
+"r": "HANDLED_BY",
+"c": "declared",
+"u": false
+},
+"boa:e:p08": {
+"s": "boa:ep:export:GET:/exports/:jobId/file",
+"t": "boa:fn:export.download",
+"r": "HANDLED_BY",
+"c": "declared",
+"u": false
+},
+"boa:e:p09": {
+"s": "boa:fn:export.create",
+"t": "boa:data:export-jobs",
+"r": "WRITES",
+"c": "declared",
+"u": false
+},
+"boa:e:p10": {
+"s": "boa:fn:export.create",
+"t": "boa:data:export-audit-log",
+"r": "WRITES",
+"c": "declared",
+"u": false
+},
+"boa:e:p11": {
+"s": "boa:fn:export.processor",
+"t": "boa:data:ledger-db.transactions",
+"r": "READS",
+"c": "declared",
+"u": false
+},
+"boa:e:p12": {
+"s": "boa:fn:export.processor",
+"t": "boa:boundary:processor-to-ledger-db",
+"r": "CROSSES",
+"c": "inferred",
+"u": false
+},
+"boa:e:p13": {
+"s": "boa:fn:export.processor",
+"t": "boa:data:export-files",
+"r": "WRITES",
+"c": "declared",
+"u": false
+},
+"boa:e:p14": {
+"s": "boa:fn:export.processor",
+"t": "boa:data:export-jobs",
+"r": "WRITES",
+"c": "declared",
+"u": false
+},
+"boa:e:p15": {
+"s": "boa:fn:export.download",
+"t": "boa:data:export-jobs",
+"r": "READS",
+"c": "declared",
+"u": false
+},
+"boa:e:p16": {
+"s": "boa:fn:export.download",
+"t": "boa:data:export-files",
+"r": "READS",
+"c": "declared",
+"u": false
+},
+"boa:e:p17": {
+"s": "boa:fn:export.download",
+"t": "boa:data:export-audit-log",
+"r": "WRITES",
+"c": "declared",
+"u": false
+},
+"boa:e:p27": {
+"s": "boa:ep:export:POST:/exports",
+"t": "boa:ctl:jwt-rs256-verify",
+"r": "REQUIRES",
+"c": "declared",
+"u": false
+},
+"boa:e:p28": {
+"s": "boa:ep:export:GET:/exports/:jobId",
+"t": "boa:ctl:jwt-rs256-verify",
+"r": "REQUIRES",
+"c": "declared",
+"u": false
+},
+"boa:e:p29": {
+"s": "boa:ep:export:GET:/exports/:jobId/file",
+"t": "boa:ctl:jwt-rs256-verify",
+"r": "REQUIRES",
+"c": "declared",
+"u": false
+},
+"boa:e:p30": {
+"s": "boa:ep:export:POST:/exports",
+"t": "boa:ctl:acct-claim-match",
+"r": "REQUIRES",
+"c": "declared",
+"u": false
+},
+"boa:e:p31": {
+"s": "boa:ep:export:GET:/exports/:jobId/file",
+"t": "boa:ctl:acct-claim-match",
+"r": "REQUIRES",
+"c": "declared",
+"u": false
+},
+"boa:e:p48": {
+"s": "boa:ep:export:GET:/exports/:jobId",
+"t": "boa:fn:export.status",
+"r": "HANDLED_BY",
+"c": "declared",
+"u": true
+}
+}
+}
