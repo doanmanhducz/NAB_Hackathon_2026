@@ -35,3 +35,15 @@ Taken from the repository, not invented: `docs/graph-schema.md` (7 node fields, 
 
 ## Limits of this review
 The checker is mine and checks form, not truth: it cannot tell whether a control edge is correct. Two failures (the edge key count, the table-format key in `delta-map.md`) are checker artifacts and are marked as such. The teammate's fixture is synthetic Python and not comparable in size to Bank of Anthos.
+
+## Update 2026-12-20: teammate mapper with Spring Boot support (commit 8639238)
+
+Run with Python 3.13 (Anaconda) and OpenJDK 26 (Homebrew) on a copy of Bank of Anthos `src/ledger` (25 Java files, f86183a); no React parser installed, not needed for this target.
+
+- Tests on Python 3.13: `test_atlas.py` PASS (it failed on 3.9), `test_history.py` PASS, `test_web.py` not run (needs `tree_sitter`).
+- Output: 147 nodes (111 Function, 25 File, 11 Endpoint), 173 edges (111 CONTAINS, 51 CALLS, 11 HANDLED_BY), 0 `verified`.
+- Found: all 11 controller routes, including `GET /transactions/{accountId}` -> `getTransactions(String,String)` at `TransactionHistoryController.java:166`, and `POST /transactions`. Before this commit, Java was not parsed at all.
+- Not found: the three controls the hand-built baseline records (`verifier.verify` at :175, the `acct` claim match at :177, `historyLimit` at :57/:116). `getTransactions` has no outgoing CALLS edge; library and field calls are out of scope. No Control, Invariant, ThreatCandidate, REQUIRES or ENFORCES.
+- Convention check: 10 PASS / 8 FAIL / 2 INFO (code-only Python run before: 11 / 7 / 2). New failure C6: endpoint IDs contain a space (`...Controller:GET /balances/{accountId}`), so they are not `namespace:kind:name` without whitespace. Still failing: hashed edge IDs (173/173), no security layer, no Mermaid, too large for one view; 4 test files included.
+
+Conclusion unchanged, now with evidence on the Java target: code extraction reliably gives routes and handlers; the controls and threats still need the model plus the domain pack. Suggested small fixes for the mapper: encode the verb and path without spaces (for example `GET_/transactions/{accountId}`), readable edge IDs, exclude `src/test`, and emit `CALLS` to library calls inside handlers so a later step can recognise `verify` and claim checks.
