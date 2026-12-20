@@ -11,7 +11,7 @@ The slide deck "ATLAS Scenario 01: shift-left threat map (DRAFT)" is plain text.
 ## Edit rules
 - One `<section>` per file, with `id` equal to the file name. Slides are 1920×1080 px.
 - Keep content bottom at or above y = 920 px (the footer sits below). `./build.sh` then open `dist/index.html` to check.
-- Footer slide numbers (`n / 19`) are written by hand in each slide: renumber them when the order changes.
+- Footer slide numbers (`n / 22`) are written by hand in each slide: renumber them when the order changes.
 - Classes in use: `eyebrow`, `lead`, `row`, `card` (`blue`, `red`, `grow`), `tag` (`high`, `med`, `low`, `mock`), `step`, `big`, `small`, `foot`, `compact`.
 - No percentages or money claims without a source file. Product names (Snyk, Invicti) appear only on the `position` slide.
 - Every number on a slide must trace to a file in this repository (`pilot/results.md`, `pilot2/results.md`, `fixtures/`).

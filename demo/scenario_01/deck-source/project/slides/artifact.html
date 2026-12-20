@@ -1,0 +1,22 @@
+<section id="artifact" data-transition="fade">
+<p class="eyebrow">The deliverable</p>
+<h2>What /atlas leaves in the repository</h2>
+<div class="row">
+<div class="card grow" style="flex:1.1"><h3>Files, committed with the PR</h3>
+<pre style="font-size:21px;line-height:1.45;margin:12px 0 0;white-space:pre-wrap">.atlas/
+  CURRENT.json          pointer to accepted map
+  revisions/&lt;rev&gt;/
+    graph/*.jsonl        agents read this
+    MAP.md               people read this
+  proposals/atlas/
+    &lt;feature&gt;.json      written by /atlas
+    &lt;feature&gt;.md        generated from the JSON
+knowledge/static/…/domain-pack.md</pre></div>
+<div class="card blue grow"><h3>Life of a map</h3>
+<ul style="font-size:26px"><li>Developer runs <code>/atlas</code> on a feature</li><li>Proposal and its readable view go in the PR</li><li>Required check validates it, owners review</li><li>On merge, one writer publishes the next revision</li><li>The next feature starts from that revision</li></ul></div>
+</div>
+<div class="card" style="margin-top:22px"><p style="font-size:26px"><b>Example, written by the model and validated:</b> 36 new nodes, 59 new edges, 8 threat candidates, 13 required controls not yet enforced, 9 open questions. Every new route is linked to the controls it must inherit.</p></div>
+<p class="small" style="margin-top:14px">Not measured yet: whether starting the next feature from a published revision saves anything.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>13 / 22</span></div>
+<aside>This is the actual product. The review text a developer sees on screen is secondary; the files are what a teammate or an agent picks up later. Agents read the JSON, people read the generated Markdown, which includes a flowchart and an ID key. The example is from a real run of the command, headless, and passes the validator, which checks form only: it cannot tell whether a control edge is correct. The final step, one writer publishing revisions, is a design that still needs an owner decision.</aside>
+</section>

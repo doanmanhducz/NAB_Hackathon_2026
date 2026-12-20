@@ -1,0 +1,19 @@
+<section id="method" data-transition="fade">
+<p class="eyebrow">Method</p>
+<h2>How we ran the experiments</h2>
+<div class="row">
+<div class="card grow"><h3>1 · Plan first</h3><p style="font-size:24px">Protocol committed before any run. The decision rule is fixed in advance.</p></div>
+<div class="card grow"><h3>2 · Answer key</h3><p style="font-size:24px">Written by a different vendor’s model, hashed and committed before the runs.</p></div>
+<div class="card grow"><h3>3 · Same conditions</h3><p style="font-size:24px">Same model, tools, budget and read-only source. A fresh session for every run.</p></div>
+<div class="card grow"><h3>4 · Blind grading</h3><p style="font-size:24px">Answers shuffled and stripped of tool names. Machine checks on files read and citations.</p></div>
+<div class="card grow"><h3>5 · Apply the rule</h3><p style="font-size:24px">Unblind, then apply the rule we set in step 1. Report it even if it is negative.</p></div>
+</div>
+<table class="compact" style="margin-top:28px">
+<tr><th style="width:30%">Pilot</th><th style="width:34%">Ticket</th><th>Three set-ups, 3 runs each per task</th></tr>
+<tr><td>1 · 27 runs</td><td>Includes the bank’s rules</td><td>A default · B with the ATLAS skill · C skill and baseline map</td></tr>
+<tr><td>2 · 18 runs</td><td>No rules in the ticket</td><td>A ticket only · D plus the rules as a domain pack · C full <code>/atlas</code></td></tr>
+</table>
+<p class="small" style="margin-top:16px">Sonnet 5.5, read and search tools only, $1 cap per run. Two tasks: export for 30 days as CSV, and for 12 months as PDF (pilot 1 also a stale-baseline task).</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>11 / 22</span></div>
+<aside>The point of the method is that we could not tune the test after seeing results. The answer key and the grader are a different vendor's model, so the system under test does not grade itself, but they are still models and not people. Each run is a new headless session; arms differ only in what files and instructions they are given. We read three graded answers against the originals and agreed with all three.</aside>
+</section>

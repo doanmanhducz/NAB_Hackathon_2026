@@ -1,0 +1,15 @@
+<section id="a-convention" data-transition="fade">
+<p class="eyebrow">Appendix · engineers</p>
+<h2>Do generated maps follow the map convention?</h2>
+<table class="compact">
+<tr><th style="width:38%">Map</th><th style="width:14%">Pass / fail</th><th>Main gap</th></tr>
+<tr><td>Hand-built baseline</td><td>17 / 2</td><td>6 records cite a folder, not path:line</td></tr>
+<tr><td>Code-extracted, Python mapper on Bank of Anthos</td><td>11 / 7</td><td>No routes, controls or threats. Hashed edge IDs. No diagram</td></tr>
+<tr><td>Model-written proposals, 6 runs</td><td>16 / 3 each</td><td>Diagram too large to read (61 to 66 nodes)</td></tr>
+<tr><td>Teammate’s Python history fixture</td><td>11 / 7</td><td>3 IDs unqualified. No controls or threats</td></tr>
+</table>
+<div class="card blue" style="margin-top:24px"><p style="font-size:26px"><b>Best fit: both.</b> Code extracts files, calls and routes with path:line. The model and the domain pack add controls, invariants and threats. Code cannot see Flask <code>@app.route</code> or Java, so the target service is invisible to it today.</p></div>
+<p class="small" style="margin-top:14px">21 checks from the schema, skill and output contract. The checker tests form, not truth.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>21 / 22</span></div>
+<aside>The two sides fail in opposite ways. The code mapper never invents anything and cites a line for every record, but it saw no endpoints and no security content. The model builds the security layer, but a check that only tests form cannot tell whether a link is right. The pilot maps still used the hand-built baseline, since the code mapper reads Python only and the history service is Java. Edge IDs from the code mapper are content hashes, which change when anything is renamed.</aside>
+</section>

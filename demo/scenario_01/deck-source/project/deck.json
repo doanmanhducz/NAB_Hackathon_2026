@@ -23,7 +23,9 @@
     "pr",
     "roi",
     "dvf",
+    "method",
     "pilot",
+    "artifact",
     "limits",
     "next",
     "a-schema",
@@ -31,6 +33,7 @@
     "a-guard",
     "a-dvf",
     "a-pilot",
+    "a-convention",
     "a-open"
   ],
   "cover": "cover",
