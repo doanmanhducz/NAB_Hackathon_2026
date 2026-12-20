@@ -85,13 +85,17 @@ def main():
             al = set(re.findall(r"^\s+(n\d+)\[", m, re.M))
             kd = set(re.findall(r"^(?:- `|\| ?`?)(n\d+)`? \|", md, re.M))
             add("C19", bool(al) and al == kd, "node key `alias | stable ID | type` covers every alias", f"{len(al)} aliases, {len(kd)} keyed")
-            eids = set(re.findall(r"^(?:- `|\| ?`?)([\w:.\-/]+)`? \| `?[\w:.\-/{}]+`? \| `?[A-Z_]+`? \|", md, re.M))
-            add("C20", len(eids) >= len(E) * 0.9 if E else True, "edge key `edge ID | source | relation | target` covers the edges", f"{len(eids)} of {len(E)}")
+            eids = set(re.findall(r"^(?:- `|\| ?`?)([\w:.\-/(),{}]+)`? \| `?[\w:.\-/{}(),]+`? \| `?[A-Z_]+`? \|", md, re.M))
+            drawn = len(re.findall(r"^\s+n\d+ -[.-]*->", m, re.M))   # edges actually drawn in the flowchart
+            add("C20", len(eids) >= drawn * 0.9 if drawn else True, "edge key `edge ID | source | relation | target` covers the drawn edges", f"{len(eids)} keyed, {drawn} drawn ({len(E)} in graph)")
         else:
             add("C19", False, "node key `alias | stable ID | type`", "no Mermaid, so no aliases")
             add("C20", False, "edge key", "no Mermaid")
-        size = len(N) + len(E)
-        add("C21", size <= 120, "projection is small enough to read (SKILL: a small flowchart per view)", f"{len(N)} nodes + {len(E)} edges")
+        if mer:
+            dn, de = len(re.findall(r"^\s+n\d+\[", mer.group(1), re.M)), len(re.findall(r"^\s+n\d+ -[.-]*->", mer.group(1), re.M))
+        else:
+            dn, de = len(N), len(E)
+        add("C21", dn + de <= 120, "projection is small enough to read (SKILL: a small flowchart per view)", f"{dn} nodes + {de} edges drawn ({len(N)} + {len(E)} in graph)")
     out = {"label": label, "nodes": len(N), "edges": len(E),
            "summary": {k: sum(1 for r in R if r["result"] == k) for k in ("PASS", "FAIL", "INFO")}, "checks": R}
     print(json.dumps(out, indent=1))

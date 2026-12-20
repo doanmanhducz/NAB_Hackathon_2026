@@ -57,7 +57,9 @@ def mermaid(nodes, edges, new_ids=frozenset(), gap_ids=frozenset()):
     styles = []
     for i, e in enumerate(edges):
         arrow = "-.->" if e["id"] in gap_ids else "-->"
-        out.append(f'  {alias[e["source"]]} {arrow}|{e["id"].split(":")[-1]} {e["relation"]}| {alias[e["target"]]}')
+        tail = e["id"].split(":")[-1]
+        lab = f'{tail} {e["relation"]}' if len(tail) <= 14 and re.fullmatch(r"[\w.-]+", tail) else e["relation"]   # long IDs live in the edge key
+        out.append(f'  {alias[e["source"]]} {arrow}|{lab}| {alias[e["target"]]}')
         if e["id"] in gap_ids:
             styles.append(f"  linkStyle {i} stroke:#B3261E,stroke-width:2px")
     out.append("  classDef new fill:#E3ECFA,stroke:#1559B7,color:#0F1B2D")
@@ -86,8 +88,20 @@ def render_revision(atlas, rev):
              f"> Generated from `graph/*.jsonl` by `atlas_map.py`. Do not edit. Canonical data is the JSONL.",
              f"> source `{man.get('source_fingerprint', {}).get('commit', 'UNKNOWN')}` · view `{man.get('view')}` · "
              f"parent `{man.get('parent')}` · status `{man.get('status', 'UNKNOWN')}` · {len(nodes)} nodes, {len(edges)} edges", ""]
-    m, alias = mermaid(nodes, edges, gap_ids=g)
-    lines += m + keys(nodes, edges, alias)
+    if len(nodes) > 40:   # too big for one flowchart: draw the entry slice, key the whole graph
+        byid = {n["id"]: n for n in nodes}
+        eps = {n["id"] for n in nodes if n["type"] == "Endpoint"}
+        hs = {e["target"] for e in edges if e["relation"] == "HANDLED_BY" and e["source"] in eps}
+        cs = {e["target"] for e in edges if e["relation"] == "CALLS" and e["source"] in hs}
+        keep = eps | hs | cs
+        se = [e for e in edges if e["source"] in keep and e["target"] in keep and e["relation"] in ("HANDLED_BY", "CALLS")]
+        lines += [f"Entry slice: {len(keep)} of {len(nodes)} nodes (endpoints, their handlers, functions the handlers call). "
+                  "The whole graph is in `graph/*.jsonl`; agents read that.", ""]
+        m, alias = mermaid([byid[i] for i in sorted(keep)], se, gap_ids=g)
+        lines += m + keys([byid[i] for i in sorted(keep)], se, alias)
+    else:
+        m, alias = mermaid(nodes, edges, gap_ids=g)
+        lines += m + keys(nodes, edges, alias)
     lines += ["", f"Coverage: {man.get('coverage', 'UNKNOWN')}", "", FOOTER, ""]
     path = os.path.join(atlas, "revisions", rev, "MAP.md")
     open(path, "w").write("\n".join(lines))

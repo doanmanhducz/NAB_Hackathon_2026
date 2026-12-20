@@ -1,69 +1,70 @@
 {
-  "v": 5,
-  "createdOnFiles": {
-    "v": 1,
-    "at": "2026-12-19T15:12:55Z"
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-19T15:12:55Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "ATLAS Scenario 01: shift-left threat map (DRAFT)",
+ "order": [
+  "cover",
+  "position",
+  "differ",
+  "baseline",
+  "delta",
+  "actions",
+  "noise",
+  "pr",
+  "roi",
+  "dvf",
+  "method",
+  "pilot",
+  "artifact",
+  "hybrid",
+  "limits",
+  "next",
+  "a-schema",
+  "a-threats",
+  "a-guard",
+  "a-dvf",
+  "a-pilot",
+  "a-convention",
+  "a-open"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Why an earlier step, where it fits, and why not just ask the AI",
+   "start": "cover"
   },
-  "lists": "css",
-  "format": {
-    "v": 1,
-    "shared": [
-      "project/deck.css"
-    ]
+  "s2": {
+   "description": "The map today and after the new feature",
+   "start": "baseline"
   },
-  "title": "ATLAS Scenario 01: shift-left threat map (DRAFT)",
-  "order": [
-    "cover",
-    "position",
-    "differ",
-    "baseline",
-    "delta",
-    "actions",
-    "noise",
-    "pr",
-    "roi",
-    "dvf",
-    "method",
-    "pilot",
-    "artifact",
-    "limits",
-    "next",
-    "a-schema",
-    "a-threats",
-    "a-guard",
-    "a-dvf",
-    "a-pilot",
-    "a-convention",
-    "a-open"
-  ],
-  "cover": "cover",
-  "sections": {
-    "s1": {
-      "description": "Why an earlier step, where it fits, and why not just ask the AI",
-      "start": "cover"
-    },
-    "s2": {
-      "description": "The map today and after the new feature",
-      "start": "baseline"
-    },
-    "s3": {
-      "description": "Making it usable, cost, self-assessment, first pilot, limits, decisions",
-      "start": "pr"
-    },
-    "s4": {
-      "description": "Appendix for engineers",
-      "start": "a-schema"
-    }
+  "s3": {
+   "description": "Making it usable, cost, self-assessment, two pilots, the demo run, limits, decisions",
+   "start": "pr"
   },
-  "faces": {
-    "space-grotesk": {
-      "family": "Space Grotesk",
-      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
-    },
-    "inter": {
-      "family": "Inter",
-      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
-    }
+  "s4": {
+   "description": "Appendix for engineers",
+   "start": "a-schema"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
   },
-  "designSystems": []
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
 }

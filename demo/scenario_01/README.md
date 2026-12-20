@@ -29,8 +29,9 @@ ATLAS is a **design-time complement**, not an alternative:
 | [dvf-review.md](dvf-review.md) | DVF assessment (from a separate Codex session) and what it changed in the deck |
 | [pilot2/](pilot2/) | Pilot 2: ticket without the bank's rules, arms A / D (domain pack) / C (`/atlas`). Domain pack helps clearly; skill, contract and map add a validated artifact but no review gain |
 | [map-convention-review.md](map-convention-review.md) | Do code-generated and model-generated maps follow the map convention? |
+| [hybrid/](hybrid/) | Demo run end to end: the teammate's mapper builds the map from Java and Python, `/atlas` adds the threat model as one validated proposal (2 runs, $0.92). Kit, proposals, generated Markdown, slide figure. |
 | [pilot/](pilot/) | A/B/C pilot: pre-registered protocol, 27 headless runs, Codex oracle and blind grading, results (ceiling effect; no measurable gain for the ATLAS arms on this task) |
-| [deck-source/](deck-source/) | Source of the 22-slide deck (main track 14 slides + 8 appendix slides). The live copy is a private claude.ai Slides artifact |
+| [deck-source/](deck-source/) | Source of the 23-slide deck (main track 15 slides + 8 appendix slides). The live copy is a private claude.ai Slides artifact |
 | `../../fixtures/demo-scenario-01/ID-MAP.md` | Old draft ID to qualified ID table |
 | `../../fixtures/demo-scenario-01/*.jsonl` | Machine-readable nodes/edges (`docs/graph-schema.md` fields) |
 

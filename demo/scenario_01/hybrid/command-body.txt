@@ -1,0 +1,12 @@
+Feature: the export feature in requirement.md
+
+1. Follow `skills/atlas/SKILL.md` and `skills/atlas/OUTPUT-CONTRACT.md` (vendor both into this repository).
+2. Read `.atlas/CURRENT.json` and load that revision from `.atlas/revisions/`. If there is no `CURRENT.json`, give guidance only and write nothing.
+3. Start from the map. This revision was built by code: it has services, files, functions, routes and calls, but no controls, invariants or threats, and no Flask routes. Find in the map the routes and functions the feature touches or sits next to.
+4. Read source only to confirm what the map cannot show. For each existing control the feature must reuse, add a Control node and an ENFORCES edge from the existing map node (reuse its ID exactly), certainty `extracted` with the `path:line` you read. Do not add a control you did not read in source.
+5. Read the domain pack under `knowledge/static/` if one is present. Its rules are mandatory; undecided policy becomes an UNKNOWN question.
+6. Threat model on the graph: new nodes for the feature, REQUIRES edges from each new route to the controls it needs, ThreatCandidate nodes with VIOLATES or MITIGATED_BY edges, and every control gap (REQUIRES with no ENFORCES) listed.
+7. Write exactly one file, `.atlas/proposals/atlas/<proposal_id>.json`, in the contract shape. Write nothing else: no source edits, no change to `revisions/` or `CURRENT.json`.
+8. Final message: the review (threats with severity and CWE, action in this PR, evidence a reviewer should see, existing controls to reuse with path:line, UNKNOWN questions), then the proposal path, then the footer line.
+
+After the run, generate the human view with `python3 -I tools/atlas_map.py validate .atlas .atlas/proposals/atlas/<proposal_id>.json` and commit both files in the PR.

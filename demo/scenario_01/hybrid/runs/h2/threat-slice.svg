@@ -1,0 +1,61 @@
+<svg viewBox="0 0 1400 530" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:Inter,Arial,sans-serif">
+<defs><marker id="ta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6B7785"/></marker><marker id="tr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B3261E"/></marker><marker id="tg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E7D32"/></marker></defs>
+<text x="20" y="38" font-size="17" font-weight="700" fill="#4A5361">Existing, map from code</text>
+<text x="380" y="38" font-size="17" font-weight="700" fill="#4A5361">New routes</text>
+<text x="740" y="38" font-size="17" font-weight="700" fill="#4A5361">Controls</text>
+<text x="1100" y="38" font-size="17" font-weight="700" fill="#4A5361">HIGH threats (2 of 10)</text>
+<path d="M300 80C520 80 520 180 740 180" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#tg)" opacity="0.85"/>
+<path d="M300 80C520 80 520 80 740 80" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#tg)" opacity="0.85"/>
+<path d="M300 130C520 130 520 230 740 230" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#tg)" opacity="0.85"/>
+<path d="M300 130C520 130 520 130 740 130" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#tg)" opacity="0.85"/>
+<path d="M660 80C700 80 700 230 740 230" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 130 740 130" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 180 740 180" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 80 740 80" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 380 740 380" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 330 740 330" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 80C700 80 700 280 740 280" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 130C700 130 700 230 740 230" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 130C700 130 700 180 740 180" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 130C700 130 700 430 740 430" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 130C700 130 700 280 740 280" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 180C700 180 700 230 740 230" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 180C700 180 700 180 740 180" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 180C700 180 700 430 740 430" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 180C700 180 700 480 740 480" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M660 180C700 180 700 280 740 280" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-dasharray="8 5" marker-end="url(#tr)" opacity="0.85"/>
+<path d="M1100 80C1060 80 1060 80 1020 80" fill="none" stroke="#6B7785" stroke-width="1.4" marker-end="url(#ta)" opacity="0.85"/>
+<path d="M1100 130C1060 130 1060 430 1020 430" fill="none" stroke="#6B7785" stroke-width="1.4" marker-end="url(#ta)" opacity="0.85"/>
+<rect x="20" y="110" width="280" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="160.0" y="135.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">frontend.create_app</text>
+<rect x="20" y="60" width="280" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/>
+<text x="160.0" y="85.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">TransactionHistoryController.…</text>
+<rect x="380" y="60" width="280" height="40" rx="8" fill="#E3EDFB" stroke="#1559B7" stroke-width="2"/>
+<text x="520.0" y="85.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">POST /exports</text>
+<rect x="380" y="110" width="280" height="40" rx="8" fill="#E3EDFB" stroke="#1559B7" stroke-width="2"/>
+<text x="520.0" y="135.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">GET /exports/{jobId}</text>
+<rect x="380" y="160" width="280" height="40" rx="8" fill="#E3EDFB" stroke="#1559B7" stroke-width="2"/>
+<text x="520.0" y="185.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">GET /exports/{jobId}/download</text>
+<rect x="740" y="60" width="280" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="880.0" y="85.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">account equals JWT acct claim</text>
+<rect x="740" y="110" width="280" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="880.0" y="135.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">_verify_csrf</text>
+<rect x="740" y="160" width="280" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="880.0" y="185.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">RS256 JWT verification (Java)</text>
+<rect x="740" y="210" width="280" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/>
+<text x="880.0" y="235.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">verify_token</text>
+<rect x="740" y="260" width="280" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/>
+<text x="880.0" y="285.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">decision audit (H4)</text>
+<rect x="740" y="310" width="280" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/>
+<text x="880.0" y="335.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">date range, rate and job limi…</text>
+<rect x="740" y="360" width="280" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/>
+<text x="880.0" y="385.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">scoped request key (H3)</text>
+<rect x="740" y="410" width="280" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/>
+<text x="880.0" y="435.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">original requester and curren…</text>
+<rect x="740" y="460" width="280" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/>
+<text x="880.0" y="485.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">processor-only terminal state…</text>
+<rect x="1100" y="60" width="280" height="40" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="1240.0" y="85.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">export of another account</text>
+<rect x="1100" y="110" width="280" height="40" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="1240.0" y="135.0" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">job IDOR or stale ownership a…</text>
+</svg>
