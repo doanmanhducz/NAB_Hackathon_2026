@@ -1,0 +1,20 @@
+{
+ "cited": [
+  70,
+  70
+ ],
+ "excerpt": [
+  "        \"\"\"",
+  "        contacts = list()",
+  "        statement = self.contacts_table.select().where(",
+  "            self.contacts_table.c.username == username",
+  "        )"
+ ],
+ "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+ "lines": [
+  68,
+  72
+ ],
+ "path": "src/accounts/contacts/db.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  181,
+  181
+ ],
+ "excerpt": [
+  "",
+  "        # Don't allow identical contacts",
+  "        for contact in contacts_db.get_contacts(username):",
+  "            if (contact[\"account_num\"] == req[\"account_num\"]",
+  "                    and contact[\"routing_num\"] == req[\"routing_num\"]):"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  179,
+  183
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

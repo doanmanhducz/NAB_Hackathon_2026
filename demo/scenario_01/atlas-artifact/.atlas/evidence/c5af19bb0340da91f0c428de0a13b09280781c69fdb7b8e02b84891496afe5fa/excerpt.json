@@ -1,0 +1,20 @@
+{
+ "cited": [
+  119,
+  119
+ ],
+ "excerpt": [
+  "            req = {",
+  "                k: (bleach.clean(v) if isinstance(v, str) else v)",
+  "                for k, v in request.get_json().items()",
+  "            }",
+  "            _validate_new_contact(req)"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  117,
+  121
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

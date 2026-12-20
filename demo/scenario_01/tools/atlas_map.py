@@ -95,7 +95,11 @@ def render_revision(atlas, rev):
         cs = {e["target"] for e in edges if e["relation"] == "CALLS" and e["source"] in hs}
         keep = eps | hs | cs
         se = [e for e in edges if e["source"] in keep and e["target"] in keep and e["relation"] in ("HANDLED_BY", "CALLS")]
-        lines += [f"Entry slice: {len(keep)} of {len(nodes)} nodes (endpoints, their handlers, functions the handlers call). "
+        what = "endpoints, their handlers, functions the handlers call"
+        if len(keep) + len(se) > 120:   # still too big: endpoints and handlers only
+            keep = eps | hs; what = "endpoints and their handlers"
+            se = [e for e in edges if e["source"] in keep and e["target"] in keep and e["relation"] == "HANDLED_BY"]
+        lines += [f"Entry slice: {len(keep)} of {len(nodes)} nodes ({what}). "
                   "The whole graph is in `graph/*.jsonl`; agents read that.", ""]
         m, alias = mermaid([byid[i] for i in sorted(keep)], se, gap_ids=g)
         lines += m + keys([byid[i] for i in sorted(keep)], se, alias)

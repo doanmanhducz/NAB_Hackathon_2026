@@ -1,0 +1,20 @@
+{
+ "cited": [
+  751,
+  751
+ ],
+ "excerpt": [
+  "                          options={\"verify_signature\": False})",
+  "",
+  "    def verify_token(token):",
+  "        \"\"\"",
+  "        Validates token using userservice public key"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  749,
+  753
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

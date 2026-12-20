@@ -1,0 +1,20 @@
+{
+ "cited": [
+  395,
+  395
+ ],
+ "excerpt": [
+  "",
+  "    @app.route(\"/login\", methods=['GET'])",
+  "    def login_page():",
+  "        \"\"\"",
+  "        Renders login page. Redirects to /home if user already has a valid token."
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  393,
+  397
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

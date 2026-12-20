@@ -1,0 +1,20 @@
+{
+ "cited": [
+  172,
+  172
+ ],
+ "excerpt": [
+  "                               cluster_name=cluster_name,",
+  "                               contacts=api_response[CONTACTS_NAME],",
+  "                               csrf_token=_generate_csrf_token(token),",
+  "                               cymbal_logo=os.getenv('CYMBAL_LOGO', 'false'),",
+  "                               history=api_response[TRANSACTION_LIST_NAME],"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  170,
+  174
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  230,
+  230
+ ],
+ "excerpt": [
+  "            raise UserWarning('passwords do not match')",
+  "",
+  "    @app.route('/login', methods=['POST'])",
+  "    def login():",
+  "        \"\"\"Login a user and return a JWT token"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  228,
+  232
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  715,
+  715
+ ],
+ "excerpt": [
+  "        return resp",
+  "",
+  "    def _is_valid_oauth_redirect_uri(redirect_uri):",
+  "        \"\"\"Validate redirect_uri against ALLOWED_OAUTH_REDIRECT_URI (exact match).\"\"\"",
+  "        allowed_uri = os.environ.get('ALLOWED_OAUTH_REDIRECT_URI')"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  713,
+  717
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

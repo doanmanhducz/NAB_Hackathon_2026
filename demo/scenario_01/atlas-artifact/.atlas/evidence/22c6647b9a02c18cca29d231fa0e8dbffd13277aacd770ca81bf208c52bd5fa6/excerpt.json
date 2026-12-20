@@ -1,0 +1,20 @@
+{
+ "cited": [
+  477,
+  477
+ ],
+ "excerpt": [
+  "            # login success",
+  "            token = req.json()['token']",
+  "            claims = decode_token(token)",
+  "            max_age = claims['exp'] - claims['iat']",
+  ""
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  475,
+  479
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

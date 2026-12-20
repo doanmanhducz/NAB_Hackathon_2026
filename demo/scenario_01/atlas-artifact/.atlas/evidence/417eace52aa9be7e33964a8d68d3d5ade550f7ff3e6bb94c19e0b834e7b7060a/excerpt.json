@@ -1,0 +1,20 @@
+{
+ "cited": [
+  70,
+  70
+ ],
+ "excerpt": [
+  "            LOGGER.debug(\"Cache loaded from db\");",
+  "            Pageable request = PageRequest.of(0, historyLimit);",
+  "            return dbRepo.findForAccount(accountId,",
+  "                localRoutingNum,",
+  "                request);"
+ ],
+ "file_sha256": "e6d1121b36526b776f0410f3a8518ad10720c6f950df53cc2b6632b92dfdc2f5",
+ "lines": [
+  68,
+  72
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  804,
+  804
+ ],
+ "excerpt": [
+  "    app.config[\"CONTACTS_URI\"] = 'http://{}/contacts'.format(",
+  "        os.environ.get('CONTACTS_API_ADDR'))",
+  "    app.config['PUBLIC_KEY'] = open(os.environ.get('PUB_KEY_PATH'), 'r').read()",
+  "    app.config['LOCAL_ROUTING'] = os.getenv('LOCAL_ROUTING_NUM')",
+  "    # timeout in seconds for calls to the backend"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  802,
+  806
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

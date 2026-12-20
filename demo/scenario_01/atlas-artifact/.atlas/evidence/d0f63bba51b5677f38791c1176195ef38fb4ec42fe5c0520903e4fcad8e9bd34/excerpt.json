@@ -1,0 +1,20 @@
+{
+ "cited": [
+  42,
+  42
+ ],
+ "excerpt": [
+  "",
+  "",
+  "def create_app():",
+  "    \"\"\"Flask application factory to create instances",
+  "    of the Contact Service Flask App"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  40,
+  44
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

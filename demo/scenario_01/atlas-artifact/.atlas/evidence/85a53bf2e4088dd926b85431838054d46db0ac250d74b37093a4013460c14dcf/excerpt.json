@@ -1,0 +1,14 @@
+{
+ "cited": [
+  167,
+  167
+ ],
+ "excerpt": null,
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  165,
+  169
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": "secret-bearing file or line"
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  238,
+  238
+ ],
+ "excerpt": [
+  "                if label:",
+  "                    # new contact. Add to contacts list",
+  "                    _add_contact(label,",
+  "                                 recipient,",
+  "                                 app.config['LOCAL_ROUTING'],"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  236,
+  240
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

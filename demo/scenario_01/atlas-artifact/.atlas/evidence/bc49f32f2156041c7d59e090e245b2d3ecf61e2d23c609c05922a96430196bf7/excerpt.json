@@ -1,0 +1,20 @@
+{
+ "cited": [
+  187,
+  187
+ ],
+ "excerpt": [
+  "            # Add user_data to database",
+  "            app.logger.debug(\"Adding user to the database\")",
+  "            users_db.add_user(user_data)",
+  "            app.logger.info(\"Successfully created user.\")",
+  ""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  185,
+  189
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

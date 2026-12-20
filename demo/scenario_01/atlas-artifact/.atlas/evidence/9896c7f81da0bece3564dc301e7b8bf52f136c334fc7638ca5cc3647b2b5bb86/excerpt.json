@@ -1,0 +1,20 @@
+{
+ "cited": [
+  61,
+  61
+ ],
+ "excerpt": [
+  "        return timestamps",
+  "",
+  "    def is_limited(self, key, record=False):",
+  "        \"\"\"Check if key has reached max_attempts within the window.\"\"\"",
+  "        now = time.monotonic()"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  59,
+  63
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

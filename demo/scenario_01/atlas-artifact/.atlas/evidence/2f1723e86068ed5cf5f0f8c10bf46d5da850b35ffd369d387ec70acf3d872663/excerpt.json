@@ -1,0 +1,20 @@
+{
+ "cited": [
+  147,
+  147
+ ],
+ "excerpt": [
+  "     * @return HTTP Status 200 if server is healthy and serving requests.",
+  "     */",
+  "    @GetMapping(\"/healthy\")",
+  "    public ResponseEntity liveness() {",
+  "        if (!ledgerReader.isAlive()) {"
+ ],
+ "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+ "lines": [
+  145,
+  149
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java",
+ "withheld": null
+}

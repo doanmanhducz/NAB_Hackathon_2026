@@ -1,0 +1,20 @@
+{
+ "cited": [
+  109,
+  109
+ ],
+ "excerpt": [
+  "     * Formatting = \"{accountNum}:{type}:{amount}\"",
+  "     */",
+  "    public String toString() {",
+  "        return String.format(\"%s->$%.2f->%s\",",
+  "                fromAccountNum, amount / CENTS_PER_DOLLAR, toAccountNum);"
+ ],
+ "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+ "lines": [
+  107,
+  111
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java",
+ "withheld": null
+}

@@ -1,0 +1,2733 @@
+{
+ "refs": {
+  "extras/jwt/jwt-secret.yaml:23": {
+   "digest": "410bffe083fec2b48d774b6c34c98f22535b3be729393982155271648ab9c249",
+   "file_sha256": "ae3a35f912d7de75b8922dac02131cdd6752e241f56b392eb99d3514f4092bd6",
+   "records": [
+    "boa:e:tl-t-01",
+    "boa:thr:committed-jwt-key"
+   ],
+   "status": "OK"
+  },
+  "kubernetes-manifests/config.yaml:40": {
+   "digest": "4058dc78c6560d64292209245b50b5cfe07e1fcd67d3035688a975a0e94e1479",
+   "file_sha256": "df31b1604d1318f33554d70befe3835c30a3011e21a7d6ff47ac5d0a26f9e921",
+   "records": [
+    "boa:thr:demo-creds"
+   ],
+   "status": "OK"
+  },
+  "kubernetes-manifests/frontend.yaml:35": {
+   "digest": "79febb9102f0f7e2fdc5a246604a886c8f18c87127fec3b6fcd363b8385ed157",
+   "file_sha256": "91f1dcbf92274e1093ba9f83b4e8f5502758e9dfef97025d874f342e257a94a3",
+   "records": [
+    "boa:bnd:browser-frontend"
+   ],
+   "status": "OK"
+  },
+  "kubernetes-manifests/frontend.yaml:73": {
+   "digest": "7d37fb4d682c18b029d5dc1e29fab44ef49a66b8494c818b51dbe6cc9585c8d0",
+   "file_sha256": "91f1dcbf92274e1093ba9f83b4e8f5502758e9dfef97025d874f342e257a94a3",
+   "records": [
+    "boa:thr:plaintext-http"
+   ],
+   "status": "OK"
+  },
+  "kubernetes-manifests/ledger-db.yaml:18": {
+   "digest": "cc37e71fa3689f84f99667fc89c47c8f0fda9141f071738bd867ffc062de10a7",
+   "file_sha256": "a53a2fc13e3e1117998eccffa98ebf593f73fdf13eb6f66641e8b4d9c430eb29",
+   "records": [
+    "boa:data:db-credentials",
+    "boa:thr:default-db-creds"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/__init__.py:1": {
+   "digest": "1bfc99536a42d9a0d516708b2c81f482d185dcab9b9ce63885070cb2db035f32",
+   "file_sha256": "aac01e438db7dfd2e143d7c3f7aa5383b5e09dee20bf3d3e67aa701bc68c1c17",
+   "records": [
+    "boa:file:src/accounts/contacts/__init__.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:1": {
+   "digest": "1d1acb41cc5fb72e9ead5302e51d6fdd35d05da8582b62cc7629a7a0c5b89e9e",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:file:src/accounts/contacts/contacts.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:112": {
+   "digest": "2650afb80848c49a4cec240bd0edba2c093ab2e2b79eb94312d3584e28ea4de7",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:tl-f-17-jwt"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:115": {
+   "digest": "4c6c7042136b78e9258990d8c1c6abb6871f59399f0791625e64134a888822fa",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:tl-f-17-usr"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:119": {
+   "digest": "c5af19bb0340da91f0c428de0a13b09280781c69fdb7b8e02b84891496afe5fa",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:thr:malformed-input"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:121": {
+   "digest": "e64cd3a7b43134c7ca3b2ee3d168587d8b416544546272fb63e1b4924f76c3dd",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:calls:contacts.create_app.add_contact--contacts.create_app._validate_new_contact",
+    "boa:e:tl-f-17-val"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:123": {
+   "digest": "a052a49f3977f97a9a3e90f48ad78d664f99b8844d0aa3788f024eb3be29a8a9",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:calls:contacts.create_app.add_contact--contacts.create_app._check_contact_allowed"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:134": {
+   "digest": "d96efb0bb761d6e618e26a5794822f4785ec383de92c355e0d8e0b90d6665204",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:calls:contacts.create_app.add_contact--db.ContactsDb.add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:151": {
+   "digest": "63212f63a93006a066ae36f8b82398e4545148301eb8f36ef48c3673b9adeecd",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:ctl:contact-validation",
+    "boa:e:contains:contacts.create_app--contacts.create_app._validate_new_contact",
+    "boa:fn:contacts:contacts.create_app._validate_new_contact"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:173": {
+   "digest": "a3e39c22f04a6a8f0af3369e14d46334a679dcc7dc518c358695d4d7f6343f77",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app._check_contact_allowed",
+    "boa:fn:contacts:contacts.create_app._check_contact_allowed"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:181": {
+   "digest": "6e64b1f03d2fb1241705a41664045c318c29a0511bd7f16f205ff8eeb341bea9",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:calls:contacts.create_app._check_contact_allowed--db.ContactsDb.get_contacts"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:190": {
+   "digest": "ab6ee54c9e94336d03ccbc022c7bf52efaf965fb2aae51d649a4d63014ea5cd8",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app._shutdown",
+    "boa:fn:contacts:contacts.create_app._shutdown"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:42": {
+   "digest": "d0f63bba51b5677f38791c1176195ef38fb4ec42fe5c0520903e4fcad8e9bd34",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:src/accounts/contacts/contacts.py--contacts.create_app",
+    "boa:fn:contacts:contacts.create_app"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:52": {
+   "digest": "7e43bf8bd6906d1c44056dab77d1a1cf7a9d0e470ae2a5245f5623d238480606",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:exposes:contacts--GET-/version",
+    "boa:e:handled_by:GET-/version--contacts.create_app.version",
+    "boa:ep:contacts:GET:/version"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:53": {
+   "digest": "f0bf25cc2f03e306ed4d6dbbae2dc833be440dad27dbf9f71725ac5c7146b897",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app.version",
+    "boa:fn:contacts:contacts.create_app.version"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:59": {
+   "digest": "dd29c11c3c6a76122a26ece4062c2c04e662be2d9ffdb6578721e28168413886",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:exposes:contacts--GET-/ready",
+    "boa:e:handled_by:GET-/ready--contacts.create_app.ready",
+    "boa:ep:contacts:GET:/ready"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:60": {
+   "digest": "73fa76ad3dedbf86fe8c3364a02294f485490979a686f388ae51ab55f7478baf",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app.ready",
+    "boa:fn:contacts:contacts.create_app.ready"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:64": {
+   "digest": "cc718506c73a397fa2fd0339a40c21669b44a10e89c6f9f10edd00e23eb8e122",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:exposes:contacts--GET-/contacts/{username}",
+    "boa:e:handled_by:GET-/contacts/{username}--contacts.create_app.get_contacts",
+    "boa:ep:contacts:GET:/contacts/{username}"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:65": {
+   "digest": "22f1d7a2220b9076b48f0ccb21309e440e022b8a491f6450b203847469c99bc2",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app.get_contacts",
+    "boa:fn:contacts:contacts.create_app.get_contacts"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:77": {
+   "digest": "3f0638ff2403c7a6ae8e664a459bdb5c6bd3cf6f366cc3c5fa4464aa234cfaca",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:ctl:py-jwt-verify",
+    "boa:e:tl-f-16-jwt"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:80": {
+   "digest": "85188550e911f017d0f4938afdfd5d6532d6ba1870acac1c86ea991b55e55735",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:ctl:username-claim-match",
+    "boa:e:tl-f-02-usr",
+    "boa:e:tl-f-16-usr"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:83": {
+   "digest": "696688acde786bc115b82894cde7ea643da8802d0a9547623b82be39a6fbc540",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:calls:contacts.create_app.get_contacts--db.ContactsDb.get_contacts"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:93": {
+   "digest": "0319640ca8e3474a9fe05f46d1c3478e8eeb39af41143ebf6f256763393c1f5e",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:exposes:contacts--POST-/contacts/{username}",
+    "boa:e:handled_by:POST-/contacts/{username}--contacts.create_app.add_contact",
+    "boa:ep:contacts:POST:/contacts/{username}"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/contacts.py:94": {
+   "digest": "7bed6a95a4c0fcc2db837238bce6cb1cb87bfd2f074d7bfa8e1913ad2223e9df",
+   "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+   "records": [
+    "boa:e:contains:contacts.create_app--contacts.create_app.add_contact",
+    "boa:fn:contacts:contacts.create_app.add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:1": {
+   "digest": "f1230257dc55aeec73c0020be60614d75de3733650e158649aad125ce3cd61ce",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:file:src/accounts/contacts/db.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:30": {
+   "digest": "7fdc7506f4a135fdf7baddf683bc262db8e17b58f7d1d5b9f4808bf92f9af89e",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:contains:src/accounts/contacts/db.py--db.ContactsDb.__init__",
+    "boa:fn:contacts:db.ContactsDb.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:33": {
+   "digest": "658742b4649348769885cee2f4be6d3838df0e1629fb46cbb052c2977f13241d",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:data:contacts"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:49": {
+   "digest": "7dfbe944b7a411d6fc1b9cfb60155698cdfa71b5f80bad88fcc924b56db97665",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:contains:src/accounts/contacts/db.py--db.ContactsDb.add_contact",
+    "boa:fn:contacts:db.ContactsDb.add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:56": {
+   "digest": "6e05070106c78968172798c035565bcb0144e59370dd92b8e87e1f6786d8a664",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:tl-d-03"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:59": {
+   "digest": "6d640964cfe00d4e2e3bc3858d055a55264ac0206acc888aa02807f5fac9bba4",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:tl-x-21"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:61": {
+   "digest": "2ff73ae133690639bedb9ba157db66c449b2f9285dfb3a1ba8513d7544b773bd",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:contains:src/accounts/contacts/db.py--db.ContactsDb.get_contacts",
+    "boa:fn:contacts:db.ContactsDb.get_contacts"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/contacts/db.py:70": {
+   "digest": "6b231907db5d9dc70eb4b5e11597a10a4572778618dcd5aeea29d14214d5f483",
+   "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+   "records": [
+    "boa:e:tl-d-04"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/__init__.py:1": {
+   "digest": "93d0c5339fa747319902163ebe83c5dcc280ea3eba6121358ba9958cb3e99d58",
+   "file_sha256": "8e77e832eb099b23a9d02cffb651eab1b70dd80da64ecf41d23b146756135548",
+   "records": [
+    "boa:file:src/accounts/userservice/__init__.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:1": {
+   "digest": "e7951103a976f6b398a3f7b821dc52f6a7bfa7d0fef08b09960b03d75dad40b9",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:file:src/accounts/userservice/db.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:30": {
+   "digest": "1aa38277a2cccfe0b7305e32212c5b87a55eeb80ffab3cdd6ba1e8ac887b3c04",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/db.py--db.UserDb.__init__",
+    "boa:fn:userservice:db.UserDb.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:33": {
+   "digest": "6dcccde18879d0e8362853806bd9a34a9d39b8cd837a3c85e5015d16ffec5010",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:data:users"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:55": {
+   "digest": "fe0a8aa4f56a54db61df7b12d9e846682c10b9b1ab77d4838a5df3fe14dd2a76",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/db.py--db.UserDb.add_user",
+    "boa:fn:userservice:db.UserDb.add_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:62": {
+   "digest": "780843cd8e9418ecad16dc1627e515bc2b17fd9df063def61347fd22e9356aab",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:tl-d-01"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:65": {
+   "digest": "446e6376b994eab106bdc5430f238e32750d3f0d472226fd70d79ae1f25adc13",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:tl-x-20"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:67": {
+   "digest": "5fc8f8a1d6980fdac94665830aa9f15a036c7619809d8fbd413b53fbe3e24f57",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/db.py--db.UserDb.generate_accountid",
+    "boa:fn:userservice:db.UserDb.generate_accountid"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:87": {
+   "digest": "9c2a1fe52e9618167636a3a4f2c454bb96c40dbe85cf1c7588191afd99a0843d",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/db.py--db.UserDb.get_user",
+    "boa:fn:userservice:db.UserDb.get_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/db.py:96": {
+   "digest": "f4e54ab9072bb7714ab86c9fb735b5fda92da2dc4782fb9faa7f6b37679f5f81",
+   "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+   "records": [
+    "boa:e:tl-d-02"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:1": {
+   "digest": "d31967211649b9110a1dc0547b3f7e83937f315a1c1fc50c69d5a05516853baa",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:file:src/accounts/userservice/userservice.py"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:114": {
+   "digest": "d6b879a28422b91e0a9fc7968a7e4a875d65f777366698eb4e946aa062e804aa",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:exposes:userservice--GET-/version",
+    "boa:e:handled_by:GET-/version--userservice.create_app.version",
+    "boa:ep:userservice:GET:/version"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:115": {
+   "digest": "8174bd01dbdce01a6f91f447545e493e574c6caa55cb93a0fe8454493003e3a3",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:userservice.create_app--userservice.create_app.version",
+    "boa:fn:userservice:userservice.create_app.version"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:121": {
+   "digest": "35aa56f562a31129171aa252942763d90a5ff36f9efef1f64a3f379586a02308",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:exposes:userservice--GET-/ready",
+    "boa:e:handled_by:GET-/ready--userservice.create_app.readiness",
+    "boa:ep:userservice:GET:/ready"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:122": {
+   "digest": "d46b95224818be17672fd393565d355385b4ecbb3d0a010cc257fed61cd0115e",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:userservice.create_app--userservice.create_app.readiness",
+    "boa:fn:userservice:userservice.create_app.readiness"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:128": {
+   "digest": "9fa3598b4d5370d524639fa78612061e87641b3383302981a5f8e6dc58ec3616",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:exposes:userservice--POST-/users",
+    "boa:e:handled_by:POST-/users--userservice.create_app.create_user",
+    "boa:ep:userservice:POST:/users"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:129": {
+   "digest": "c4ff77d676628e5314fe4a88bd44ee5f0d25990336db697eccc4109ffc1e4c49",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:userservice.create_app--userservice.create_app.create_user",
+    "boa:fn:userservice:userservice.create_app.create_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:150": {
+   "digest": "a8b854b0f9acbb7ed87db5fa25b0c00dda6058a87509e061485687efa832ccb1",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:ctl:signup-ratelimit",
+    "boa:e:tl-f-12-srl",
+    "boa:e:tl-f-19-srl"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:157": {
+   "digest": "5d2f262a990df649521f33940e632cfe9f2487ca883663fd54b996279a01b21b",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice.create_app.create_user--userservice.create_app.__validate_new_user",
+    "boa:e:tl-f-12-val",
+    "boa:e:tl-f-19-val"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:159": {
+   "digest": "ae0d4722e801ded6a5b9a28775a4226d158bb372fda875e2c4981bf0bdda0006",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice.create_app.create_user--db.UserDb.get_user",
+    "boa:thr:user-enumeration"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:167": {
+   "digest": "85a53bf2e4088dd926b85431838054d46db0ac250d74b37093a4013460c14dcf",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:ctl:bcrypt",
+    "boa:e:tl-f-12-pwd",
+    "boa:e:tl-f-19-pwd"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:169": {
+   "digest": "2f895834371e111fffb2b127a5609d3e8f890b0d8339ae04dd1f2933bae595db",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice.create_app.create_user--db.UserDb.generate_accountid"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:183": {
+   "digest": "c39f11b465fc5306e3b1411e968a1ad2a74c50d8eba2e3b01d564657942e3572",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:thr:pii-at-rest"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:187": {
+   "digest": "bc49f32f2156041c7d59e090e245b2d3ecf61e2d23c609c05922a96430196bf7",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice.create_app.create_user--db.UserDb.add_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:202": {
+   "digest": "50c4078f3ce85e38cc0b0e509bb49f2fbc81ea1a5628f6ab305c3777cea94b80",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:ctl:signup-validation",
+    "boa:e:contains:userservice.create_app--userservice.create_app.__validate_new_user",
+    "boa:fn:userservice:userservice.create_app.__validate_new_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:203": {
+   "digest": "d0b5558588b165150b49336d8ad4ea55f556b14dfcfa8577337b726cd95d7ebc",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:thr:pii-logs"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:220": {
+   "digest": "26761d2cdd78220e735fc48e91eecd19672ae69f894835f703c876065f64f250",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:thr:weak-password"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:230": {
+   "digest": "dc3a639250142f4f4e7ffd5d107ecce941a7e2127e08e1e6f6e64a87b6e519ed",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:exposes:userservice--POST-/login",
+    "boa:e:handled_by:POST-/login--userservice.create_app.login",
+    "boa:ep:userservice:POST:/login"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:231": {
+   "digest": "1c7b9521b2eb1260310b314620b25bff115524503805b304cef37766421e7374",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:userservice.create_app--userservice.create_app.login",
+    "boa:fn:userservice:userservice.create_app.login"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:250": {
+   "digest": "bfc15024788621b86f6779c5c75d4564648aebeaf0c1164c047ecca539f78c9f",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:ctl:login-ratelimit",
+    "boa:e:tl-f-10-lrl",
+    "boa:e:tl-f-18-lrl"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:251": {
+   "digest": "128666e9fb193f2a0a1b761db0445cca8415d5d854ae6db0a4c44db0bbf1bf58",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:thr:lockout"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:258": {
+   "digest": "6ffd08882a0a6d38205649f8923a3115acf0ee00aaf17a9aded8c57a80b766ac",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice.create_app.login--db.UserDb.get_user"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:266": {
+   "digest": "afa1d720184308ff04f3c768e077afac4c1aaecc4381f0486477131c863662e1",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:tl-f-10-pwd",
+    "boa:e:tl-f-18-pwd"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:272": {
+   "digest": "494befad4252031cc62c18e7ae5a991e4aed849142570ca72a15b849b44c709d",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:ctl:jwt-issue"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:281": {
+   "digest": "3ddaa64cea73adf44660c145e31c468c5dea2fc002a270389e180ee992fddadd",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:tl-d-09",
+    "boa:e:tl-d-10",
+    "boa:e:tl-f-18-iss"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:295": {
+   "digest": "b159b43cf7c0176d998d2da491460e031ac939e275b449872dc52f297ead7d23",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:userservice.create_app--userservice.create_app._shutdown",
+    "boa:fn:userservice:userservice.create_app._shutdown"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:320": {
+   "digest": "67d663ccac05156d9be9865e6d6689e81b5550bf6bf0f44f8c45d1797fb569fc",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:data:jwt-private-key"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:325": {
+   "digest": "d8fbf20ff8aa6e6a2bebc99ee05182bea74d7aef81809ee23b129718da0f7937",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:bnd:service-db"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:49": {
+   "digest": "5672c8423b0b70c4656c20b3304cd32f5e99dff9d0824f10b38db6abb73d8153",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._SlidingWindowLimiter.__init__",
+    "boa:fn:userservice:userservice._SlidingWindowLimiter.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:55": {
+   "digest": "e6e5b1655258ece0b504359bb62c9459295363e0e876618379bf895615831efa",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._SlidingWindowLimiter._prune",
+    "boa:fn:userservice:userservice._SlidingWindowLimiter._prune"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:61": {
+   "digest": "9896c7f81da0bece3564dc301e7b8bf52f136c334fc7638ca5cc3647b2b5bb86",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._SlidingWindowLimiter.is_limited",
+    "boa:fn:userservice:userservice._SlidingWindowLimiter.is_limited"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:65": {
+   "digest": "09ddcfc9d81066b6befaf55e5d7e0665d96a010bd0a4cb4a9e6ddae507106582",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice._SlidingWindowLimiter.is_limited--userservice._SlidingWindowLimiter._prune"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:72": {
+   "digest": "7a3a63f78ff4322a80932eeb2ed8e2830e2f1b3a1913372e9175e68fcd1d6c37",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._SlidingWindowLimiter.record",
+    "boa:fn:userservice:userservice._SlidingWindowLimiter.record"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:76": {
+   "digest": "350724618e311159b2ffff300e2afa7ccb6b6fe960e095e2834427fb8289375e",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:calls:userservice._SlidingWindowLimiter.record--userservice._SlidingWindowLimiter._prune"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:79": {
+   "digest": "00b983fec184adb1006a6b29608690931c23682fde3bd33057fc9562a1950b40",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._SlidingWindowLimiter.clear",
+    "boa:fn:userservice:userservice._SlidingWindowLimiter.clear"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:85": {
+   "digest": "4d0f82746cf27eb587a479677b02f51cce5128ceab9a3f01b8815ac78e8a6b2b",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice._get_client_ip",
+    "boa:fn:userservice:userservice._get_client_ip"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:87": {
+   "digest": "913d29c69053a2419b5ad6e44952170d23758c3c60af88960c5ec813c911d043",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:thr:direct-backend"
+   ],
+   "status": "OK"
+  },
+  "src/accounts/userservice/userservice.py:93": {
+   "digest": "0e3111cbe5381e8a16ae584c027e3d065ec444159a761c9e7c89b193752aaf8f",
+   "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+   "records": [
+    "boa:e:contains:src/accounts/userservice/userservice.py--userservice.create_app",
+    "boa:fn:userservice:userservice.create_app"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/__init__.py:1": {
+   "digest": "055a4f929639f7e164e7408782ce03d68ce071ebc5a71ce5d3a983506dedbd30",
+   "file_sha256": "aac01e438db7dfd2e143d7c3f7aa5383b5e09dee20bf3d3e67aa701bc68c1c17",
+   "records": [
+    "boa:file:src/frontend/__init__.py"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/api_call.py:1": {
+   "digest": "67362d9bbc79f7ba63c66d93f58b4cfe4c3113f98d285fb95d82a554323f1df6",
+   "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+   "records": [
+    "boa:file:src/frontend/api_call.py"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/api_call.py:24": {
+   "digest": "c4b6f4a451ace9c8306239ae657637179d377de7405d7e8832c7dfb26399e540",
+   "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+   "records": [
+    "boa:e:contains:src/frontend/api_call.py--api_call.ApiRequest.__init__",
+    "boa:fn:frontend:api_call.ApiRequest.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/api_call.py:34": {
+   "digest": "892424ea2bc82d42e11af556458ebda229041cdb9eb775e4c6bc2eff1362ee2f",
+   "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+   "records": [
+    "boa:e:contains:src/frontend/api_call.py--api_call.ApiCall.__init__",
+    "boa:fn:frontend:api_call.ApiCall.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/api_call.py:40": {
+   "digest": "9d9cb98f31d9ebbcdced9a1d70038d90461400874a6d44ad086e444c6a0b26f3",
+   "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+   "records": [
+    "boa:e:contains:src/frontend/api_call.py--api_call.ApiCall.make_call",
+    "boa:fn:frontend:api_call.ApiCall.make_call"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:1": {
+   "digest": "cbe51cb161cf61474930c2284fa71b647ba8d6e7115e01259d5a6fd5da4575fb",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:file:src/frontend/frontend.py"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:100": {
+   "digest": "39425f6ec98f43406fa75ead19cd388f7f16b2848954bc4e6ee8390b1f41cfeb",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.home",
+    "boa:fn:frontend:frontend.create_app.home"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:105": {
+   "digest": "79044eb3960bbf8451f11454ca61eaa1f8ed732c3b1e0eba5bebc9d5aa710325",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.home--frontend.create_app.verify_token",
+    "boa:e:tl-f-02-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:111": {
+   "digest": "881bd2d408269afcc4a0ddf10ac8af386da22f54a2474d632c81858b83ed333e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.home--frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:121": {
+   "digest": "6666bd5889a7f4e9de08389ca7c7ccc72466f03afc1e3f6b96683b348e152f66",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-13"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:127": {
+   "digest": "db13f88b4b6d82ebb5d91078939a575276c3365b57174e33657005acc557fb98",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-14"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:133": {
+   "digest": "530702e45d592c76a4893aa0b47c001756243df8757d07d467588d7c207c5513",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-16"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:157": {
+   "digest": "89a4836c22887e2f4b625940aeefa1af0c1f37c71dbee11a0cbcc7d1d7db79bd",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.home--frontend.create_app._populate_contact_labels"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:172": {
+   "digest": "c348f3a11aeddce747dbf7f6d5cfeeecb95e73898d91d8d6633e1bc43ae89b53",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.home--frontend.create_app._generate_csrf_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:175": {
+   "digest": "03a91e6784b5d2fc42e0d1b000dcf69b7a87d22a7afba7fd44123bdca089a3ea",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:thr:message-reflection"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:182": {
+   "digest": "2da6c95ef2f54d61f7319a85d58b38f0afd9f04b82fbd89ec3ca6ca3eb4a4491",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._populate_contact_labels",
+    "boa:fn:frontend:frontend.create_app._populate_contact_labels"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:212": {
+   "digest": "5bcfd0966b135c156e4c44c09d298b8b40e864b312f7c742a461c85e30d609c6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/payment",
+    "boa:e:handled_by:POST-/payment--frontend.create_app.payment",
+    "boa:e:tl-i-03",
+    "boa:e:tl-x-09",
+    "boa:ep:frontend:POST:/payment"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:213": {
+   "digest": "0bd43e3ae91e5dc3b8e22c4ddf8bafc478cf1f319b2573eed7798ac34bdaca5b",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.payment",
+    "boa:fn:frontend:frontend.create_app.payment"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:223": {
+   "digest": "a3864ad071f97809ba74074921553a7fd468b25abe359822725466e7ae7945fd",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.payment--frontend.create_app.verify_token",
+    "boa:e:tl-f-09-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:227": {
+   "digest": "295f54ed9d9941f00a75cbbcdc836ae2c6ba02c6f4e46db6baa6685eb0d12bd9",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.payment--frontend.create_app._verify_csrf",
+    "boa:e:tl-f-09-csr"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:231": {
+   "digest": "079a52389c8d4d3469347dbf83e897665f78365a817e8edfdac313bbae525c8b",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.payment--frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:238": {
+   "digest": "a497cb90e0bbec81519f5a20a70c981c6d64242a5e87cfb5f46c15b1226ee413",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.payment--frontend.create_app._add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:251": {
+   "digest": "acdcc631a493ed6a5b6840c22a5a352a802c3af1e06f1e14f0117efb3c028a84",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.payment--frontend.create_app._submit_transaction"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:280": {
+   "digest": "a485e2f75dc91ebfc26ff37864ff5db19ad3bfb88050d9f3e619e5a944525944",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/deposit",
+    "boa:e:handled_by:POST-/deposit--frontend.create_app.deposit",
+    "boa:e:tl-i-04",
+    "boa:e:tl-x-08",
+    "boa:ep:frontend:POST:/deposit"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:281": {
+   "digest": "bf4aabefcbe2eb7272cd9c37a1b8951065b36e5a5bf16ccecbee99465a235967",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.deposit",
+    "boa:fn:frontend:frontend.create_app.deposit"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:291": {
+   "digest": "7e84457172a78d4424ed3c9e719ca9d4272cb736a629d487450f5b2fca04c210",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.deposit--frontend.create_app.verify_token",
+    "boa:e:tl-f-08-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:295": {
+   "digest": "290a91bc4ba2aa2704aaa2718f6c09a127b758a96790b66fd4007e9ff36da3ae",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.deposit--frontend.create_app._verify_csrf",
+    "boa:e:tl-f-08-csr"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:300": {
+   "digest": "515f908a2880a842f4c5aaa8ff1e09c8ff25b730a6dcb302a3559c90e46ed539",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.deposit--frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:309": {
+   "digest": "5cc41fb58c331ea7e28be5423a07bead6685572778c713e2e0369d88d6411653",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.deposit--frontend.create_app._add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:324": {
+   "digest": "ca515ffa4b320d5604ba838534c1db5a8797aa647eee987142ad08ab83141d73",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.deposit--frontend.create_app._submit_transaction"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:350": {
+   "digest": "6d52d62a7dca67877f7465828e1ea94cd8967e9a0fee3bf5d4387b13806ac601",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._submit_transaction",
+    "boa:fn:frontend:frontend.create_app._submit_transaction"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:355": {
+   "digest": "a1d6be69060bd94badf035da6502ffd65e31ab56877e5238f0f7d3f7435c947c",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-15"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:367": {
+   "digest": "72d91a20946cb7715e06b612273ae004322392670c02dcab4493395dc489ff66",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._add_contact",
+    "boa:fn:frontend:frontend.create_app._add_contact"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:383": {
+   "digest": "c7e71210198d7224c44898fee5059b064278d087588bb02e5ee786a8ae474bf9",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app._add_contact--frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:385": {
+   "digest": "6b929fb2ef6cebb32a403a702b67c98decc3f04a85c84cce4f110a4c779b13c2",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-17"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:394": {
+   "digest": "61ee1b4e7357a313339fb27a91b5d8b254428071b8fe113ec5a5477ddbcf671e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/login",
+    "boa:e:handled_by:GET-/login--frontend.create_app.login_page",
+    "boa:e:tl-x-03",
+    "boa:ep:frontend:GET:/login"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:395": {
+   "digest": "6ef2d3c100d4f7e4daf667b11569acfbddde469c7cf653f6ac7ab881ba364027",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.login_page",
+    "boa:fn:frontend:frontend.create_app.login_page"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:410": {
+   "digest": "3cfa31de98c9ef37b0322398285cd41a058f2a0ccef0df6b34926b824f432e52",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:ctl:fe-oauth-client-id",
+    "boa:e:tl-f-03-cli"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:415": {
+   "digest": "b1f133093cdd4a2459680d9683c69c3fff2fa7d1cc10b36081f81b6b763cc2ff",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-f-03-red"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:420": {
+   "digest": "074802a8527754546b01c1b240fda44a7cfe537e17a764b1c9991b66ac08881e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.login_page--frontend.create_app.verify_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:452": {
+   "digest": "3f1c5ea2b5bf11e1f665395e68f1e2639217182ba47426ec627b9c416972214f",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/login",
+    "boa:e:handled_by:POST-/login--frontend.create_app.login",
+    "boa:e:tl-i-01",
+    "boa:e:tl-x-10",
+    "boa:ep:frontend:POST:/login",
+    "boa:thr:auth-csrf"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:453": {
+   "digest": "bf87dbcfb4c795ceff3c4bff4826dfdf5fce2eb341852cd3fba18c4056ed0cf8",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.login",
+    "boa:fn:frontend:frontend.create_app.login"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:459": {
+   "digest": "64b5f6b827525f39c7df607fe75703da4e8997367284c21e866364925210d451",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.login--frontend.create_app._login_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:463": {
+   "digest": "7a1d64295bae2d4ccfcd5cb21aa37d1dde9a710d10312be31606bf683324eba2",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._login_helper",
+    "boa:fn:frontend:frontend.create_app._login_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:469": {
+   "digest": "3b293170a6d6c7e8fdf7a77331b7968daed5159e5d01dcc75d1bbcb8e9bdbe5d",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-18"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:477": {
+   "digest": "22c6647b9a02c18cca29d231fa0e8dbffd13277aacd770ca81bf208c52bd5fa6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app._login_helper--frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:482": {
+   "digest": "e751919e707838afcef523058e1ea961c13dc9765510456a3178358db45b8f0a",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app._login_helper--frontend.create_app._is_valid_oauth_redirect_uri",
+    "boa:e:tl-f-10-red"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:503": {
+   "digest": "fd16cba0756265d008e555d975d78aeb2c3f7a44b3d50d63481f30fa78843f10",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:ctl:fe-cookie-flags",
+    "boa:data:session-token",
+    "boa:e:tl-f-10-cks"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:518": {
+   "digest": "0a204b57664d375e362892f0e6c80101c897071cdc06e18d3decc3412806f565",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/consent",
+    "boa:e:handled_by:GET-/consent--frontend.create_app.consent_page",
+    "boa:e:tl-x-05",
+    "boa:ep:frontend:GET:/consent"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:519": {
+   "digest": "b73b8fef376704127fc96fbf93575504d1717db4054273856e334adc8980cfd0",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.consent_page",
+    "boa:fn:frontend:frontend.create_app.consent_page"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:526": {
+   "digest": "2e2d02a0f787a7b7aa3965b5f2e06a4c498850175afb5f62ccb15d38abe7e726",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent_page--frontend.create_app._is_valid_oauth_redirect_uri",
+    "boa:e:tl-f-05-red"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:536": {
+   "digest": "091634188231d92df8697b87814a2faeeab4580f65929c2fdc5b2545bff365c0",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent_page--frontend.create_app.verify_token",
+    "boa:e:tl-f-05-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:539": {
+   "digest": "eaffe819c37ecd977f40a8c133bf06d6e213d03559ea371a56c58f9de8027546",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent_page--frontend.create_app._auth_callback_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:542": {
+   "digest": "ea6e7bd7ae5b8a18892a231f4d5014100323eb6f537045c74ea596ad28d283cd",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:thr:clickjacking"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:546": {
+   "digest": "95a07467a62e13390ca8496e00990583b60b135981f9dacd26c8f93a53cf072a",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent_page--frontend.create_app._generate_csrf_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:563": {
+   "digest": "7f9636a4bfc665f3389799cd045dd4cc9fb757ad74c752cf593d66fe78a2663e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/consent",
+    "boa:e:handled_by:POST-/consent--frontend.create_app.consent",
+    "boa:e:tl-i-06",
+    "boa:e:tl-x-06",
+    "boa:ep:frontend:POST:/consent"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:564": {
+   "digest": "c7b349017b488e5bafad1476b761881654af0cf21de0e618d75b75af28707b21",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.consent",
+    "boa:fn:frontend:frontend.create_app.consent"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:569": {
+   "digest": "d656303fa3c663034557d22f9001226d8470cd2e41e7c67d60d73d3da1b56644",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent--frontend.create_app.verify_token",
+    "boa:e:tl-f-06-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:572": {
+   "digest": "6d5071265f8c415811a5b6f6b6d7b71f2e169d385d4e42d3f6f563de16bb35d3",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent--frontend.create_app._verify_csrf",
+    "boa:e:tl-f-06-csr"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:579": {
+   "digest": "0992bd0b4d719048b185750f952eed18ce382932eb3f9a1d5193d93e2ec8298f",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent--frontend.create_app._is_valid_oauth_redirect_uri",
+    "boa:e:tl-f-06-red"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:58": {
+   "digest": "f18aa22db1294a87cd06f6578a30d35750fea21ae60d16f53791abc3141db1c1",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:src/frontend/frontend.py--frontend.create_app",
+    "boa:fn:frontend:frontend.create_app"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:591": {
+   "digest": "070f706c60ac301d186a360b0504233d34f19c5c08793f39665012c4076aa6a6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.consent--frontend.create_app._auth_callback_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:602": {
+   "digest": "25f8400930516fbc41e7b69b97f6cc98a1673d636361c03aa26e632e72240945",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._auth_callback_helper",
+    "boa:fn:frontend:frontend.create_app._auth_callback_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:603": {
+   "digest": "f80f2c829a921f4025566169f6aa354389ed81354d979df3f8eef006966fbfb4",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app._auth_callback_helper--frontend.create_app._is_valid_oauth_redirect_uri"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:612": {
+   "digest": "b135f3828994fae7e83a9577f158b33bb1c469eab38140f7143c659980744203",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:bnd:frontend-oauth-client",
+    "boa:e:tl-x-23"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:613": {
+   "digest": "c7749e176713ca8439def22d2984e2479898851c6d0ce6043c627efdc2e3cab8",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-d-12",
+    "boa:thr:oauth-full-token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:651": {
+   "digest": "c1405347f7475f8c344b0a4d2cb6155b86ff024b90d6efd7410e6fa91be223cb",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/signup",
+    "boa:e:handled_by:GET-/signup--frontend.create_app.signup_page",
+    "boa:e:tl-x-04",
+    "boa:ep:frontend:GET:/signup"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:652": {
+   "digest": "c527a7af6da12d3a95229c860e28795c3c4b666568cbab8ef24785c047233cf6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.signup_page",
+    "boa:fn:frontend:frontend.create_app.signup_page"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:657": {
+   "digest": "d9ceb50425487cb17b7cdc7cd8d317103e33d7986e4a5634a91be46168f9dc23",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.signup_page--frontend.create_app.verify_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:67": {
+   "digest": "ca51185b4d845a64807622b3d8583f37d6937f282321a9e5292923f12aad5796",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/version",
+    "boa:e:handled_by:GET-/version--frontend.create_app.version",
+    "boa:ep:frontend:GET:/version"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:672": {
+   "digest": "643a9c1a328a91f40215c230c72505658c2f312044573f643c3dbea86a2d818c",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/signup",
+    "boa:e:handled_by:POST-/signup--frontend.create_app.signup",
+    "boa:e:tl-i-02",
+    "boa:e:tl-x-12",
+    "boa:ep:frontend:POST:/signup"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:673": {
+   "digest": "63a4aae306b367e66fb5e0602d3a076d7c76516445e94d5661d05159cb0f57d6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.signup",
+    "boa:fn:frontend:frontend.create_app.signup"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:68": {
+   "digest": "b3630ea5c17bd1443a31f687af6d4536ab483512f4ba784c16e9c106f483a6c1",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.version",
+    "boa:fn:frontend:frontend.create_app.version"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:685": {
+   "digest": "be8e18c44ed77ddd492b1b2a58b623c1e2eaecdd515e2a3c3270422bbe4cea43",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-x-19"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:692": {
+   "digest": "b2c7ca3f1c702aed1992f8b9439aa840b0535417b6f6d6174be66ea30235c9ff",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.signup--frontend.create_app._login_helper"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:702": {
+   "digest": "de3de78509d0c99750a4b4b8a8957e3ea1b728bad54089969f3f75705014a6ed",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--POST-/logout",
+    "boa:e:handled_by:POST-/logout--frontend.create_app.logout",
+    "boa:e:tl-x-11",
+    "boa:ep:frontend:POST:/logout"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:703": {
+   "digest": "3cfb08b238f02e870a93b85b59cef25d8fe5eb25876387da3eb8c4f95569fad0",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.logout",
+    "boa:fn:frontend:frontend.create_app.logout"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:711": {
+   "digest": "6c4eb2acd37cd2d759de2445b6e89d22bd2e7f10cdba5767ba838e92a78c71e8",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:thr:no-revocation"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:715": {
+   "digest": "6775d991f23bf8e7d024a61891fcd401bf5c1d74567e33bf1e11e8455c2e3715",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:e:contains:frontend.create_app--frontend.create_app._is_valid_oauth_redirect_uri",
+    "boa:fn:frontend:frontend.create_app._is_valid_oauth_redirect_uri"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:722": {
+   "digest": "3e2f1f760c14477bcc90dce1a9d5cf8d4300ac56a86ce6c8bf7eca83606dfb60",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app._generate_csrf_token",
+    "boa:fn:frontend:frontend.create_app._generate_csrf_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:724": {
+   "digest": "86e5c727195936e9bbc427304550d01c9347cad43dfd5ee32446153db8773772",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:thr:csrf-key-fallback"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:727": {
+   "digest": "c2b1ee0c5a0d566eaddd6aef117ab3a11860a20dc625080d4448cf4421721263",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:ctl:fe-csrf",
+    "boa:e:contains:frontend.create_app--frontend.create_app._verify_csrf",
+    "boa:fn:frontend:frontend.create_app._verify_csrf"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:74": {
+   "digest": "d3d038b9e4eafc360ef53c2bb4ee2b1c5e25dcaf757f6934b98f210f8d075db6",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/ready",
+    "boa:e:handled_by:GET-/ready--frontend.create_app.readiness",
+    "boa:ep:frontend:GET:/ready"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:740": {
+   "digest": "a2244358e57f5bd206b68f144ae8fa365d783fca7578f0bedb218f21f86466b3",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app._verify_csrf--frontend.create_app._generate_csrf_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:746": {
+   "digest": "438ae46293ead703d8c7ab0c47061be08039aee1f90aac26e69823baa2406091",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.decode_token",
+    "boa:fn:frontend:frontend.create_app.decode_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:75": {
+   "digest": "7c3734f90d81b447e1a0941be57687b479206e954a970356658ee1b96364000e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.readiness",
+    "boa:fn:frontend:frontend.create_app.readiness"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:751": {
+   "digest": "4201869a6ab26919ee1265eccaf356a487167cd20521e8a4f34fe96074332e07",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:ctl:fe-jwt-verify",
+    "boa:e:contains:frontend.create_app--frontend.create_app.verify_token",
+    "boa:fn:frontend:frontend.create_app.verify_token"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:761": {
+   "digest": "7bb8d6c724a547e9f75c8f0e43647211d98c4c6109a34be98629622776b5b75b",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:tl-d-11"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:770": {
+   "digest": "e2de96869bc70be6dcc20bdfaf74c771970dcf1f52f49998db1c352e65bfff56",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.format_timestamp_day",
+    "boa:fn:frontend:frontend.create_app.format_timestamp_day"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:776": {
+   "digest": "5cb3e10f5af8c69c3fa010f619077e0c8392e91968fc9211c0aa6d8f77613fbb",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.format_timestamp_month",
+    "boa:fn:frontend:frontend.create_app.format_timestamp_month"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:782": {
+   "digest": "ad04b0c5d3f338c8993c323d1a504dcd267bfd2278d0515d937927dcfa6aef4f",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.format_currency",
+    "boa:fn:frontend:frontend.create_app.format_currency"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:792": {
+   "digest": "3cc375e38d6a91ebc34271935178cf9c81fde7ff372053a33b33e0cb4edccd3e",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:bnd:frontend-backend"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:804": {
+   "digest": "d451e8fbee01a4de113269fea4487a330a7958ce8f36cecc22e165a08d006ddf",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:data:jwt-public-key"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:81": {
+   "digest": "256a41c064c842c052a33eac217f3da9abb708e13a6275e58340c619101e9587",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/whereami",
+    "boa:e:handled_by:GET-/whereami--frontend.create_app.whereami",
+    "boa:e:tl-x-07",
+    "boa:ep:frontend:GET:/whereami"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:82": {
+   "digest": "ce6dfae4a0c7216726c8441e6c8bea7e8b79412f44e28de7db35a245d7523220",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.whereami",
+    "boa:fn:frontend:frontend.create_app.whereami"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:87": {
+   "digest": "01f5931952879057df406ef651ee656aa567a5a44b61c5f7a934ffa51b662aac",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:thr:diagnostics"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:89": {
+   "digest": "1eee9a0f2ca46bd58be7ec65cdaa2aad85c85a7d8e4a97f5357e7e6a00711d22",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/",
+    "boa:e:handled_by:GET-/--frontend.create_app.root",
+    "boa:e:tl-x-01",
+    "boa:ep:frontend:GET:/"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:90": {
+   "digest": "6558af4f5458aa4b706f73296024c330be6b450c9f8c70c5fd83d477238f7636",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:contains:frontend.create_app--frontend.create_app.root",
+    "boa:fn:frontend:frontend.create_app.root"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:95": {
+   "digest": "1226410d89cf81b383a25afb7c8671fb9b928a418045ebaf519bee0f79c07608",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.root--frontend.create_app.verify_token",
+    "boa:e:tl-f-01-ver"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:96": {
+   "digest": "d041ee6085624f9563d8cf06a7830778c4388eedc91d498afbc6b2e01cc0fc11",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.root--frontend.create_app.login_page"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:97": {
+   "digest": "86d7c198e06d94ae83059feaa198ec28aa4605a2d378311aec7c14432203fcb7",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:calls:frontend.create_app.root--frontend.create_app.home"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/frontend.py:99": {
+   "digest": "75eda2ba8e9746d8773f29dda9edba82f9a46089f909781e88be4ae949007a8c",
+   "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+   "records": [
+    "boa:e:exposes:frontend--GET-/home",
+    "boa:e:handled_by:GET-/home--frontend.create_app.home",
+    "boa:e:tl-i-05",
+    "boa:e:tl-x-02",
+    "boa:ep:frontend:GET:/home"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/traced_thread_pool_executor.py:1": {
+   "digest": "83940141e745591b5c952314a8c37073b67461392be1400da48ff7aa4dfe3e1d",
+   "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+   "records": [
+    "boa:file:src/frontend/traced_thread_pool_executor.py"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/traced_thread_pool_executor.py:23": {
+   "digest": "4fb2aea9c22aa205effe3b0920407c7373b314a9e649e2e54eaddfccf827449f",
+   "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+   "records": [
+    "boa:e:contains:src/frontend/traced_thread_pool_executor.py--traced_thread_pool_executor.TracedThreadPoolExecutor.__init__",
+    "boa:fn:frontend:traced_thread_pool_executor.TracedThreadPoolExecutor.__init__"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/traced_thread_pool_executor.py:28": {
+   "digest": "7c4056a54422b4d9f9cd27f18d706f5820b3aac18dba6aa2d2b35799b8f5dab2",
+   "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+   "records": [
+    "boa:e:contains:src/frontend/traced_thread_pool_executor.py--traced_thread_pool_executor.TracedThreadPoolExecutor.with_otel_context",
+    "boa:fn:frontend:traced_thread_pool_executor.TracedThreadPoolExecutor.with_otel_context"
+   ],
+   "status": "OK"
+  },
+  "src/frontend/traced_thread_pool_executor.py:34": {
+   "digest": "06ee5724bdb9e223d074df4f127f863ecd6dc50eb6c2a7d3d14c38ba0536e61b",
+   "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+   "records": [
+    "boa:e:contains:src/frontend/traced_thread_pool_executor.py--traced_thread_pool_executor.TracedThreadPoolExecutor.submit",
+    "boa:fn:frontend:traced_thread_pool_executor.TracedThreadPoolExecutor.submit"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java:1": {
+   "digest": "9d7c6df587b1fda596491dd2ca43ea6ff9dccd769e1dfe923f0cc3137949a03f",
+   "file_sha256": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java:52": {
+   "digest": "1c6c3bafb174ce8fad32c533bd319fa288c98f1d6698f3659f47fb0b6e264e94",
+   "file_sha256": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java--BalanceCache.initializeCache(Integer,String)",
+    "boa:fn:balancereader:BalanceCache.initializeCache(Integer,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java:62": {
+   "digest": "912efbb6305551c9775380238d6380d87f6f7fff38ccf6302b2b83862e77a588",
+   "file_sha256": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+   "records": [
+    "boa:e:calls:BalanceCache.initializeCache(Integer,String)--TransactionRepository.findBalance(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java:1": {
+   "digest": "80aeefd996a65e88351f81e264a7cb5d900bbc3736e972b5d2e27e985596bfea",
+   "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java:54": {
+   "digest": "9e2cb4f7a7b0995c021c3dd3bd1e8dcac4f7c0b9f9be607e73792b17301e8731",
+   "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java--BalanceReaderApplication.main(String[])",
+    "boa:fn:balancereader:BalanceReaderApplication.main(String[])"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java:71": {
+   "digest": "ee12a3cae8ae234c269b3e35f747d872d2ac36bce7a12bf989dc92a5f3e76734",
+   "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java--BalanceReaderApplication.destroy()",
+    "boa:fn:balancereader:BalanceReaderApplication.destroy()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java:81": {
+   "digest": "594c9573507b12374429550de1c3b3cf6c9c3854ba4dc8fe86749422b242ceff",
+   "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java--BalanceReaderApplication.stackdriver()",
+    "boa:fn:balancereader:BalanceReaderApplication.stackdriver()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:1": {
+   "digest": "c43ee3582acbb0e0f1076eda8f95288d73557931fa123e4a3a13259d878cbdad",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:106": {
+   "digest": "df3a0fb92e900f39e6641101bdf5023d0ca74d86320485ed3b8b3aba00f37cf9",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java--BalanceReaderController.version()",
+    "boa:e:exposes:balancereader--GET-/version",
+    "boa:e:handled_by:GET-/version--BalanceReaderController.version()",
+    "boa:ep:balancereader:GET:/version",
+    "boa:fn:balancereader:BalanceReaderController.version()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:116": {
+   "digest": "93280595cc46ccacf1ea058b2050fcd0cf4efefcddb6eb3454b824a20117231c",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java--BalanceReaderController.readiness()",
+    "boa:e:exposes:balancereader--GET-/ready",
+    "boa:e:handled_by:GET-/ready--BalanceReaderController.readiness()",
+    "boa:ep:balancereader:GET:/ready",
+    "boa:fn:balancereader:BalanceReaderController.readiness()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:127": {
+   "digest": "52612819674e91629e747fbabe673642ccb558368edea7944790ba09435de17d",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java--BalanceReaderController.liveness()",
+    "boa:e:exposes:balancereader--GET-/healthy",
+    "boa:e:handled_by:GET-/healthy--BalanceReaderController.liveness()",
+    "boa:ep:balancereader:GET:/healthy",
+    "boa:fn:balancereader:BalanceReaderController.liveness()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:147": {
+   "digest": "ce125639c5256dd1613ac1b28ff155429c054426128553ff0955e8ddd9bedcde",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java--BalanceReaderController.getBalance(String,String)",
+    "boa:e:exposes:balancereader--GET-/balances/{accountId}",
+    "boa:e:handled_by:GET-/balances/{accountId}--BalanceReaderController.getBalance(String,String)",
+    "boa:ep:balancereader:GET:/balances/{accountId}",
+    "boa:fn:balancereader:BalanceReaderController.getBalance(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:156": {
+   "digest": "9875c5a05bad2f92f470cb94b0bf3a46992b9e70755adbe163bd3931fd1ed8b2",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:e:tl-f-13-jwt"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:158": {
+   "digest": "d39ca34972ed3353c560ddeb6fd39cf5680bb5f9f5ae3484dc727b69a78be21f",
+   "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+   "records": [
+    "boa:ctl:account-claim-match",
+    "boa:e:tl-f-02-acc",
+    "boa:e:tl-f-13-acc"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java:1": {
+   "digest": "ff9c3cc82849de30b655ca71b5524b0f33f77a08ab39d3ebe63a7558dd6baf4b",
+   "file_sha256": "6f8cabe59a4f544b74b02695d3c8de1e0c6fb126537eee0e2d1908fcfbf5267e",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java:44": {
+   "digest": "24a29e6ffc65517995a0bc65c3244c1dd7a569dcd3173f1d2480ea4798131c11",
+   "file_sha256": "6f8cabe59a4f544b74b02695d3c8de1e0c6fb126537eee0e2d1908fcfbf5267e",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java--JWTVerifierGenerator.generateJWTVerifier(String)",
+    "boa:fn:balancereader:JWTVerifierGenerator.generateJWTVerifier(String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:1": {
+   "digest": "94a7a8da5a1cbcbec019dfcb39ee55ab276b060b85c3d7e96c621e574271933a",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:108": {
+   "digest": "3ac4cfd2dd05fe20771f14c50b3743d48f1b86c10998550ff22c6b6f5097bc58",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.pollTransactions(long)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:130": {
+   "digest": "fcd4bd048a6ba967601403e2c48d7a068ea46560ff3761c0c18ff9ef0c4e2eea",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java--LedgerReader.pollTransactions(long)",
+    "boa:fn:balancereader:LedgerReader.pollTransactions(long)",
+    "boa:thr:stale-balance"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:145": {
+   "digest": "a553d3ac1fac2ad354f7310d879b5b8cfd0a2fe6cdc837bdd379d1e1ece1901b",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java--LedgerReader.isAlive()",
+    "boa:fn:balancereader:LedgerReader.isAlive()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:154": {
+   "digest": "4cd21e3bbdcf2ebca47d8166bbaa8e0281cba520b1f9592e9f8a56e96d9ef025",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java--LedgerReader.getLatestTransactionId()",
+    "boa:fn:balancereader:LedgerReader.getLatestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:36": {
+   "digest": "6007e3ca67df34a9b9ffd3f2ac3b07524a2ee5e8219360fe059e45adbd36b6c1",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java--LedgerReaderCallback.processTransaction(Transaction)",
+    "boa:fn:balancereader:LedgerReaderCallback.processTransaction(Transaction)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:69": {
+   "digest": "288b7afd0b2e16d80a3a1e162c42c547e7f8da8044f3db2404d4ee14e04940e5",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java--LedgerReader.startWithCallback(LedgerReaderCallback)",
+    "boa:fn:balancereader:LedgerReader.startWithCallback(LedgerReaderCallback)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:78": {
+   "digest": "0f4f5ac0fd38d6a1f619055b4394b04a715aec675544def4c2b5227d005c991b",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.getLatestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java:99": {
+   "digest": "5093b20d6d9026b048bb1fdfb0ee24983c6fe6bce246374cc6b52cf012d2e12e",
+   "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.getLatestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:1": {
+   "digest": "2f70e5a9d25747b9a7ce5d62c7f9f9d949a6924dae13028673deee96d11b807b",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:66": {
+   "digest": "0315ba9195881fd635c1075f827aaa152d3b8adecf296837339e01ea3f1eafc0",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getTransactionId()",
+    "boa:fn:balancereader:Transaction.getTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:70": {
+   "digest": "2ba9f87d4406a5faa0a21c3cb0553bfb023f56ee8994d3bc6880af5e571b64d7",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getFromAccountNum()",
+    "boa:fn:balancereader:Transaction.getFromAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:74": {
+   "digest": "309c2c85979f810cf0b7ad9c057d4e8e55745c940e8c58ac170cb3f5e2ac12ba",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getFromRoutingNum()",
+    "boa:fn:balancereader:Transaction.getFromRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:78": {
+   "digest": "dc1f3008f6ba56039ece25a092b964fa5c861c669a2d0f6d536fa6aa9ab460a2",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getToAccountNum()",
+    "boa:fn:balancereader:Transaction.getToAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:82": {
+   "digest": "71a14825a56fb88e7a60689304d14d74324c6b02e51651cda85edd0f364ecfe7",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getToRoutingNum()",
+    "boa:fn:balancereader:Transaction.getToRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:86": {
+   "digest": "024e570b32c0c6193992e18016141a7b13a4fef99e21f57c5a882773f720bba4",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.getAmount()",
+    "boa:fn:balancereader:Transaction.getAmount()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java:94": {
+   "digest": "bc0526507e7ad659f233fbfc14a5eb884f117ddec95c48bbba88c8d6284775eb",
+   "file_sha256": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java--Transaction.toString()",
+    "boa:fn:balancereader:Transaction.toString()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java:1": {
+   "digest": "8f354477874b80e0e6f57b2f562ce2e7d9bf2d9b19dbb1121b626bf27b89b93f",
+   "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+   "records": [
+    "boa:file:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java:30": {
+   "digest": "0870ec311161aeccc8dfeac5c05ceb614e7b067d8bd791e9357dc1abd5e69f86",
+   "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java--TransactionRepository.findBalance(String,String)",
+    "boa:e:tl-d-06",
+    "boa:fn:balancereader:TransactionRepository.findBalance(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java:38": {
+   "digest": "972ea2fb3bc8aaf52e99d4246202a1af277b54c61502e1fe04cd81efddc0a688",
+   "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java--TransactionRepository.findLatest(long)",
+    "boa:e:tl-d-07",
+    "boa:fn:balancereader:TransactionRepository.findLatest(long)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java:46": {
+   "digest": "bc4c3f2f22cffeae12785b8b65dbc78da9f1fb3c1b641393d1248ab3a515f82a",
+   "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+   "records": [
+    "boa:e:contains:src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java--TransactionRepository.latestTransactionId()",
+    "boa:fn:balancereader:TransactionRepository.latestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledger-db/initdb/0_init_tables.sql:15": {
+   "digest": "b00e71acf46569a0e02bbc4536e4ac8c8a8f99c1543993dfd7746afa4901f611",
+   "file_sha256": "d1e57ef998c527afa65063128d4b988b59e8640e851ad14deb43d2b0f2c42589",
+   "records": [
+    "boa:data:ledger"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledger-db/initdb/0_init_tables.sql:28": {
+   "digest": "d65378ea806bacdd840e849404c4de65f7a4d597ca9bb31b071a9470a5463e9a",
+   "file_sha256": "d1e57ef998c527afa65063128d4b988b59e8640e851ad14deb43d2b0f2c42589",
+   "records": [
+    "boa:ctl:append-only-ledger",
+    "boa:e:tl-f-15-aol"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/ExceptionMessages.java:1": {
+   "digest": "c192f5d6b41e8f266993276368355432de852076f1a156a9f37b00e437856402",
+   "file_sha256": "0c7a3fbcc2a69e8366e1afe3cb9f81b4bd373be6e6a56b9b6eb8f29d5d4afb8f",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/ExceptionMessages.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java:1": {
+   "digest": "8cb5fe766405f1f0e8925febb4a2abbfe809c7298f253cc6e6b14683d10db872",
+   "file_sha256": "cad9e2082aacc5388d5a886b473b523ba05b3793b32b33ded353f7c460d2fdad",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java:44": {
+   "digest": "29459c6623219616f87b27a70648db483c90f338e633ba9dd7219aa0f46f3d14",
+   "file_sha256": "cad9e2082aacc5388d5a886b473b523ba05b3793b32b33ded353f7c460d2fdad",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java--JWTVerifierGenerator.generateJWTVerifier(String)",
+    "boa:fn:ledgerwriter:JWTVerifierGenerator.generateJWTVerifier(String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java:61": {
+   "digest": "363c95b81245a5f78babca3e9823a9e682e45a87e6ca64d3711bfc748419e097",
+   "file_sha256": "cad9e2082aacc5388d5a886b473b523ba05b3793b32b33ded353f7c460d2fdad",
+   "records": [
+    "boa:ctl:java-jwt-verify"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java:1": {
+   "digest": "444a62bb816e54079ae7ce79e3b1aa100aa4a02a40b32ca6e5e15895cd46cbce",
+   "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java:56": {
+   "digest": "902d15490b42a863b6714f5be2a0ae3532afb66e3f4f09a9a27b6e96ea709856",
+   "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java--LedgerWriterApplication.main(String[])",
+    "boa:fn:ledgerwriter:LedgerWriterApplication.main(String[])"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java:72": {
+   "digest": "225a6f4c7591ba90cb99e23c61b1292fc16a66ca6e49430b74f80594d4cc4468",
+   "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java--LedgerWriterApplication.restTemplate()",
+    "boa:fn:ledgerwriter:LedgerWriterApplication.restTemplate()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java:77": {
+   "digest": "206dfa87876cdbc48175b7a70cee0513aca4ee3873ea137ae26eeffcbfcd85c2",
+   "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java--LedgerWriterApplication.destroy()",
+    "boa:fn:ledgerwriter:LedgerWriterApplication.destroy()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java:87": {
+   "digest": "1360a597c63d271e3fe2c492f617f49d6aa4b66f7daaeb768a4db3f2e1103d73",
+   "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java--LedgerWriterApplication.stackdriver()",
+    "boa:fn:ledgerwriter:LedgerWriterApplication.stackdriver()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:1": {
+   "digest": "1b2ebd6c46b071ae101091fd109ace61eb814b30a1fb632c2c97ff4954fa7e85",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:109": {
+   "digest": "889d4e9f5da8851595f3f5ed05b7e5cd74c9340ec821193b6b24ffa666df1706",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java--LedgerWriterController.version()",
+    "boa:e:exposes:ledgerwriter--GET-/version",
+    "boa:e:handled_by:GET-/version--LedgerWriterController.version()",
+    "boa:ep:ledgerwriter:GET:/version",
+    "boa:fn:ledgerwriter:LedgerWriterController.version()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:119": {
+   "digest": "9fcc3d56f20ef0a444b4abeafa832b4e7d5146d09449130e5d75f364cb23a043",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java--LedgerWriterController.readiness()",
+    "boa:e:exposes:ledgerwriter--GET-/ready",
+    "boa:e:handled_by:GET-/ready--LedgerWriterController.readiness()",
+    "boa:ep:ledgerwriter:GET:/ready",
+    "boa:fn:ledgerwriter:LedgerWriterController.readiness()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:133": {
+   "digest": "ef6abf7ccb062d88dcc34520e0c80e234ca586f7a9e844430f55520140ace0db",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java--LedgerWriterController.addTransaction(String,Transaction)",
+    "boa:e:exposes:ledgerwriter--POST-/transactions",
+    "boa:e:handled_by:POST-/transactions--LedgerWriterController.addTransaction(String,Transaction)",
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:fn:ledgerwriter:LedgerWriterController.addTransaction(String,Transaction)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:148": {
+   "digest": "8dbffda67c717543ccc3640817ad3af093bd2494e921fc0e47226f444cb1fbd6",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:tl-f-15-jwt"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:155": {
+   "digest": "6c03f567af9776dca4ff64d0b3f5a504752337e4737054677429f44ab5240c8e",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:ctl:uuid-dedup",
+    "boa:e:tl-f-15-dup",
+    "boa:thr:replay"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:162": {
+   "digest": "260f07ad0b342f3cef2135690e4aedd7453d34167f75468bfe5168fc8921ed7f",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:calls:LedgerWriterController.addTransaction(String,Transaction)--TransactionValidator.validateTransaction(String,String,Transaction)",
+    "boa:e:tl-f-15-val"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:165": {
+   "digest": "434557a086c4078c896944463136d3ceffe68064e9358f728663ed82c8ca54c2",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:ctl:balance-check",
+    "boa:thr:overdraft-race"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:166": {
+   "digest": "0e410a63dcd7adc00aee8e04e8b77e5524fd78412191d469afe53f717c327429",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:calls:LedgerWriterController.addTransaction(String,Transaction)--LedgerWriterController.getAvailableBalance(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:168": {
+   "digest": "14babea7aed9581c149a39dfdf965e107a7d2fc72488e599eb3687f865f423ef",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:tl-f-09-bal",
+    "boa:e:tl-f-15-bal"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:177": {
+   "digest": "7b0e9385ccb5964e7ac8114db55571a0b33603fc9ceeb6ca3d06b98187fa6d91",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:tl-d-05",
+    "boa:e:tl-x-22"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:182": {
+   "digest": "c8bdde5d3c7021e94ee2bf0c42268e3733523cb76d439900329675277cd319d9",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:thr:no-audit"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:215": {
+   "digest": "c09e680c26c97b21a9aa5aee4259a70fe545daa28b970d23fb701571bd1a8cd3",
+   "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java--LedgerWriterController.getAvailableBalance(String,String)",
+    "boa:fn:ledgerwriter:LedgerWriterController.getAvailableBalance(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:1": {
+   "digest": "4755c8fece1d372bdb5f6e4396f55ea17390ddceeea07621b6acd78d231e4e78",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:109": {
+   "digest": "a45fd3e2669d1be081089c0c047707d7df795f1f40618bea40a940e3157ec7e1",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.toString()",
+    "boa:fn:ledgerwriter:Transaction.toString()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:44": {
+   "digest": "9fde35e9f9d002ebe5a3018ee5160a156087fbfbd076adcdf86b3ecfcdd59004",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:thr:client-txn-id"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:72": {
+   "digest": "58c91543e3a740f0d9ede2566d0699f81b2c40755ed93f2ced499d76c7be5624",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getTransactionId()",
+    "boa:fn:ledgerwriter:Transaction.getTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:76": {
+   "digest": "be119eed20aea54602f5dca6767026511443a26e891f65c8cbebed4f4829221e",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getFromAccountNum()",
+    "boa:fn:ledgerwriter:Transaction.getFromAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:80": {
+   "digest": "0a387f86ae75fd67a01707627f81a7396d9676bdea55decc8def5d1e695f647b",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getFromRoutingNum()",
+    "boa:fn:ledgerwriter:Transaction.getFromRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:84": {
+   "digest": "b40d7cf809e99eb20999c6c5e5d2a6bdd90df763b3b31b06db9a7cbf5e720251",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getToAccountNum()",
+    "boa:fn:ledgerwriter:Transaction.getToAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:88": {
+   "digest": "55a04874b9dc4c2fe6b2749c18bd3ed75d8e3cb439fc9ef653821164bee2091e",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getToRoutingNum()",
+    "boa:fn:ledgerwriter:Transaction.getToRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:92": {
+   "digest": "1d15465ee9beb8658bcf5fbeb7f2d5a84626cea8445dad0e0d553374f6ba9589",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getAmount()",
+    "boa:fn:ledgerwriter:Transaction.getAmount()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java:96": {
+   "digest": "942a623d00e8e68ab61eaea894816fdff2ef758da047987cd90313bc5f5703b3",
+   "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java--Transaction.getRequestUuid()",
+    "boa:fn:ledgerwriter:Transaction.getRequestUuid()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionRepository.java:1": {
+   "digest": "1c2fac465b9e7d79f9c2c94e09b12e378f1258ecc64e8e4bf348274b1a60fc14",
+   "file_sha256": "f0c02368fce62f369387f9ffd4450ee7887a812a93c9d2c15915a2b568a9cdd8",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionRepository.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java:1": {
+   "digest": "f1e65eb20f404d81db00b600138b92d9d2486828987ee22fa1e4e89344d93661",
+   "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+   "records": [
+    "boa:file:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java:63": {
+   "digest": "b879775cd365536b385455f9bff1131e86a73847254c379f7f52e1d490cf9061",
+   "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+   "records": [
+    "boa:e:contains:src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java--TransactionValidator.validateTransaction(String,String,Transaction)",
+    "boa:fn:ledgerwriter:TransactionValidator.validateTransaction(String,String,Transaction)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java:74": {
+   "digest": "c5ea041b70fc0fa18fb94f24e74950582f6d9b5d9a7c757e02656472a4a2cf37",
+   "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+   "records": [
+    "boa:ctl:txn-validation",
+    "boa:e:tl-f-08-val",
+    "boa:e:tl-f-09-val"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java:86": {
+   "digest": "2ca4cf3121b49bd35f742dd268c59be524aba56654d5daf2db7b980949d1d8d1",
+   "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+   "records": [
+    "boa:ctl:sender-authz",
+    "boa:e:tl-f-09-snd",
+    "boa:e:tl-f-15-snd",
+    "boa:thr:unbacked-credit"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java:1": {
+   "digest": "c1e9b8bc064b0f80618d9d151341ece17478208a679c5b9d12b3fe2889adb75d",
+   "file_sha256": "d86000206e01456d1f162c2dbfc0ca01055af0ecfbe7e7001f1ed81e526c7c96",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java:43": {
+   "digest": "27ef2ada971f3acaefdcabc0c038da007f434562cd75d821d4edbafafdcf0181",
+   "file_sha256": "d86000206e01456d1f162c2dbfc0ca01055af0ecfbe7e7001f1ed81e526c7c96",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java--JWTVerifierGenerator.generateJWTVerifier(String)",
+    "boa:fn:transactionhistory:JWTVerifierGenerator.generateJWTVerifier(String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:1": {
+   "digest": "4b8553c3887123733fbf85097db4972a5ed88d8e6f335c2b02252722fe6608bf",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:108": {
+   "digest": "5f1e94e3ad786a8e22349e76744c84a6195521155e7578d82dbaec26a655e6a0",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.pollTransactions(long)-2"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:130": {
+   "digest": "f7ee740598c112dec8b383204c25500189d0b1c5b48d090f3060283f2e3c06e3",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java--LedgerReader.pollTransactions(long)",
+    "boa:fn:transactionhistory:LedgerReader.pollTransactions(long)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:145": {
+   "digest": "9ed2a76cda632b591054e650f72506ab1cd6061a2249ac04d20b18fe523aa76c",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java--LedgerReader.isAlive()",
+    "boa:fn:transactionhistory:LedgerReader.isAlive()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:154": {
+   "digest": "06dce305246d846e2bb091afab1976058abda04aa1e582893d12914d927c4356",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java--LedgerReader.getLatestTransactionId()",
+    "boa:fn:transactionhistory:LedgerReader.getLatestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:35": {
+   "digest": "80d90051e89c5826e471db60e3f4d7fcc279d49d345c248de1596f9f54979d1c",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java--LedgerReaderCallback.processTransaction(Transaction)",
+    "boa:fn:transactionhistory:LedgerReaderCallback.processTransaction(Transaction)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:68": {
+   "digest": "877a9f02b5c52f45528160ea32142703ff96e9bf6829348a5520ece340369b8e",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java--LedgerReader.startWithCallback(LedgerReaderCallback)",
+    "boa:fn:transactionhistory:LedgerReader.startWithCallback(LedgerReaderCallback)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:78": {
+   "digest": "6007e9271a1ab24ebe76d4059eea6e9a7b9337f99fd338bb6b7fba24898c0cc8",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.getLatestTransactionId()-2"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java:99": {
+   "digest": "31851afbabd518a1be2eb2a17b983c11a099c76ca7a478375f02eb5fde2c12c0",
+   "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+   "records": [
+    "boa:e:calls:LedgerReader.startWithCallback(LedgerReaderCallback)--LedgerReader.getLatestTransactionId()-2"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:1": {
+   "digest": "763d6fe7d025dca65200b071ed41583a27f9b0f88788177c17d4bc5422b3c8d9",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:63": {
+   "digest": "a7a602a57cfd8ac63f55381f0a45a76fb157e16ad406a5d9d8631faae631db0c",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getTransactionId()",
+    "boa:fn:transactionhistory:Transaction.getTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:67": {
+   "digest": "001b9d5e239e51ac98f5f951f1c4e9505b10a0c93b8789b54e03d439ee6b147d",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getFromAccountNum()",
+    "boa:fn:transactionhistory:Transaction.getFromAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:71": {
+   "digest": "d46f2f44d55c0d24d73d2e7bb6a475b6a6b4ee5c2e9aad36aab8c054a1c9982a",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getFromRoutingNum()",
+    "boa:fn:transactionhistory:Transaction.getFromRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:75": {
+   "digest": "66829ecac53ba5d21f8faf9f98f39d6b79710a53ec19583e034da75294c4be4f",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getToAccountNum()",
+    "boa:fn:transactionhistory:Transaction.getToAccountNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:79": {
+   "digest": "70ae3d6b77c4ee3a4a163366c38f6eb2a6ff8a7d0a7676ce407a2722af905b32",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getToRoutingNum()",
+    "boa:fn:transactionhistory:Transaction.getToRoutingNum()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:83": {
+   "digest": "73c82bc18aa8dc0ccaa385f802ca74bdfcb6d5e0fa1b6d48f62aa92ed624f1ce",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.getAmount()",
+    "boa:fn:transactionhistory:Transaction.getAmount()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java:91": {
+   "digest": "37684dbef39cd63405d41759cae7d0d1941fc5638234c69c137c1cc9f4744db1",
+   "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java--Transaction.toString()",
+    "boa:fn:transactionhistory:Transaction.toString()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java:1": {
+   "digest": "b25c8f8eead3fbc8099be681272b38ca1e78dceee6abe0fb1cf3307b56b81b40",
+   "file_sha256": "e6d1121b36526b776f0410f3a8518ad10720c6f950df53cc2b6632b92dfdc2f5",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java:57": {
+   "digest": "31a5d2b0e3d58f16fc784f3f4e2cf239521fdb8f9423e928bc031c9147e17372",
+   "file_sha256": "e6d1121b36526b776f0410f3a8518ad10720c6f950df53cc2b6632b92dfdc2f5",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java--TransactionCache.initializeCache(Integer,Integer,String,Integer)",
+    "boa:fn:transactionhistory:TransactionCache.initializeCache(Integer,Integer,String,Integer)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java:70": {
+   "digest": "417eace52aa9be7e33964a8d68d3d5ade550f7ff3e6bb94c19e0b834e7b7060a",
+   "file_sha256": "e6d1121b36526b776f0410f3a8518ad10720c6f950df53cc2b6632b92dfdc2f5",
+   "records": [
+    "boa:e:calls:TransactionCache.initializeCache(Integer,Integer,String,Integer)--TransactionRepository.findForAccount(String,String,Pageable)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java:1": {
+   "digest": "78d6dedaf605b3d9e3bc839993eef7def59814e7b65aafc3cb79c4e3e5f4ea9e",
+   "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java:54": {
+   "digest": "32bca12c8ae14cc2e65f25c4ab4be2f7dd607cec1711f39b0e0a65bf9271345c",
+   "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java--TransactionHistoryApplication.main(String[])",
+    "boa:fn:transactionhistory:TransactionHistoryApplication.main(String[])"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java:70": {
+   "digest": "6f140135fe94851990e65c8e43f9e6ef36acf45be7627cd119fd35aef86ef4df",
+   "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java--TransactionHistoryApplication.destroy()",
+    "boa:fn:transactionhistory:TransactionHistoryApplication.destroy()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java:80": {
+   "digest": "732d74684e6392c5ee5001e38d86e9c8369e7223201f558005cf61ad26ddac82",
+   "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java--TransactionHistoryApplication.stackdriver()",
+    "boa:fn:transactionhistory:TransactionHistoryApplication.stackdriver()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:1": {
+   "digest": "ba63b8a7b13943d3fa11b2447a082c18ae527681768ec2bd0d4020a7583059e9",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:110": {
+   "digest": "033f1501d2699cc64791250b5fb38fd795dbd723798ad5aa415ab8dcf2f0e797",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java--TransactionHistoryController.processTransaction(String,Transaction)",
+    "boa:fn:transactionhistory:TransactionHistoryController.processTransaction(String,Transaction)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:126": {
+   "digest": "8fecf84fd11ffa14b4c71cc35bb51427ca8ea3a727fc0cf7c472c02db36651c8",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java--TransactionHistoryController.version()",
+    "boa:e:exposes:transactionhistory--GET-/version",
+    "boa:e:handled_by:GET-/version--TransactionHistoryController.version()",
+    "boa:ep:transactionhistory:GET:/version",
+    "boa:fn:transactionhistory:TransactionHistoryController.version()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:136": {
+   "digest": "82fd8e9b4a6939712abb25b33151d44eab561e4fd6d163035c4a1ac0768aeec0",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java--TransactionHistoryController.readiness()",
+    "boa:e:exposes:transactionhistory--GET-/ready",
+    "boa:e:handled_by:GET-/ready--TransactionHistoryController.readiness()",
+    "boa:ep:transactionhistory:GET:/ready",
+    "boa:fn:transactionhistory:TransactionHistoryController.readiness()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:147": {
+   "digest": "2f1723e86068ed5cf5f0f8c10bf46d5da850b35ffd369d387ec70acf3d872663",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java--TransactionHistoryController.liveness()",
+    "boa:e:exposes:transactionhistory--GET-/healthy",
+    "boa:e:handled_by:GET-/healthy--TransactionHistoryController.liveness()",
+    "boa:ep:transactionhistory:GET:/healthy",
+    "boa:fn:transactionhistory:TransactionHistoryController.liveness()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:166": {
+   "digest": "9a2cc61071e0ac3521d6fce31af85f56cc34491386995973cebaa1ec79195f03",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java--TransactionHistoryController.getTransactions(String,String)",
+    "boa:e:exposes:transactionhistory--GET-/transactions/{accountId}",
+    "boa:e:handled_by:GET-/transactions/{accountId}--TransactionHistoryController.getTransactions(String,String)",
+    "boa:ep:transactionhistory:GET:/transactions/{accountId}",
+    "boa:fn:transactionhistory:TransactionHistoryController.getTransactions(String,String)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:175": {
+   "digest": "f2a5ebbafe6a76894de3841e6a9598c5a8a0e0a9918bf8c58e778ae09a34af00",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:tl-f-14-jwt"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:177": {
+   "digest": "15c6538d3bba788aa810db5774bb96847a749546c6ba761db40e9517f63c2e30",
+   "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+   "records": [
+    "boa:e:tl-f-14-acc"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java:1": {
+   "digest": "32ff24aaa4338cd069e367eba884ba38b126ec50b3cf6482ae0e1687393c7491",
+   "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+   "records": [
+    "boa:file:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java:35": {
+   "digest": "2ae64f0960f1ab6bff0d22892a9132552e83417053ac5d4e86fcbd98c2780847",
+   "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java--TransactionRepository.latestTransactionId()",
+    "boa:fn:transactionhistory:TransactionRepository.latestTransactionId()"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java:38": {
+   "digest": "8a1b9a9d76d9afa1490ba8b358f19ba6df3c9f099fbbc257cf023bf711aa56f4",
+   "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java--TransactionRepository.findForAccount(String,String,Pageable)",
+    "boa:e:tl-d-08",
+    "boa:fn:transactionhistory:TransactionRepository.findForAccount(String,String,Pageable)"
+   ],
+   "status": "OK"
+  },
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java:46": {
+   "digest": "c2f65fcf65c30c0b8ea8ddaec3978c3bc1b7c427edc9ce7d82fdd63c8b67b609",
+   "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+   "records": [
+    "boa:e:contains:src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java--TransactionRepository.findLatest(long)",
+    "boa:fn:transactionhistory:TransactionRepository.findLatest(long)"
+   ],
+   "status": "OK"
+  }
+ },
+ "revision": "boa-f86183a-c2",
+ "summary": {
+  "missing": 0,
+  "refs": 305,
+  "withheld_excerpts": 4
+ }
+}

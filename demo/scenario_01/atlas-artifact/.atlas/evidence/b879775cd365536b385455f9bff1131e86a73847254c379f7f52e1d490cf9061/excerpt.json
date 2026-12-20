@@ -1,0 +1,20 @@
+{
+ "cited": [
+  63,
+  63
+ ],
+ "excerpt": [
+  "     * @throws IllegalArgumentException  on validation error",
+  "     */",
+  "    public void validateTransaction(String localRoutingNum, String authedAcct,",
+  "                                     Transaction transaction)",
+  "            throws IllegalArgumentException {"
+ ],
+ "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+ "lines": [
+  61,
+  65
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java",
+ "withheld": null
+}

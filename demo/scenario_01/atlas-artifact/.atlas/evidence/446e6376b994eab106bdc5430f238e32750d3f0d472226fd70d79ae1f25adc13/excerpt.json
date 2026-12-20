@@ -1,0 +1,20 @@
+{
+ "cited": [
+  65,
+  65
+ ],
+ "excerpt": [
+  "        self.logger.debug('QUERY: %s', str(statement))",
+  "        with self.engine.connect() as conn:",
+  "            conn.execute(statement)",
+  "",
+  "    def generate_accountid(self):"
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  63,
+  67
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

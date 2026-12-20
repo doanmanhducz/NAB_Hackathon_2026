@@ -1,0 +1,14 @@
+{
+ "cited": [
+  40,
+  40
+ ],
+ "excerpt": null,
+ "file_sha256": "df31b1604d1318f33554d70befe3835c30a3011e21a7d6ff47ac5d0a26f9e921",
+ "lines": [
+  38,
+  42
+ ],
+ "path": "kubernetes-manifests/config.yaml",
+ "withheld": "secret-bearing file or line"
+}

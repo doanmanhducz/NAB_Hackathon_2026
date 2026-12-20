@@ -3,8 +3,8 @@
 # usage: run.sh RUNID      (env: SRC = read-only Bank of Anthos copy, W = scratch workspace)
 set -u
 H="$(cd "$(dirname "$0")" && pwd)"
-SRC="${SRC:-/private/tmp/claude-501/s/057895357315/scratchpad/pilot/src}"
-W="${W:-/private/tmp/claude-501/s/057895357315/scratchpad/hybrid}"
+SRC="${SRC:?set SRC to a read-only Bank of Anthos f86183a checkout}"
+W="${W:-${TMPDIR:-/tmp}/atlas-hybrid}"
 RUNID=$1; D=$W/runs/$RUNID; mkdir -p $D $W/streams
 cp $H/requirement-T1.md $D/requirement.md
 cp -R $H/kit/.atlas $D/.atlas; cp -R $H/kit/knowledge $D/knowledge

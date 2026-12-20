@@ -1,0 +1,42 @@
+{
+ "derived": true,
+ "revision": "boa-f86183a-c1",
+ "services": {
+  "balancereader": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 4,
+   "threats": []
+  },
+  "contacts": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 4,
+   "threats": []
+  },
+  "frontend": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 14,
+   "threats": []
+  },
+  "ledgerwriter": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 3,
+   "threats": []
+  },
+  "transactionhistory": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 4,
+   "threats": []
+  },
+  "userservice": {
+   "control_gaps": 0,
+   "controls_enforced": [],
+   "endpoints": 4,
+   "threats": []
+  }
+ }
+}

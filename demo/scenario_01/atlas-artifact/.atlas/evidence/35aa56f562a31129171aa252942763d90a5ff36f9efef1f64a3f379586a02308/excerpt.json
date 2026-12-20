@@ -1,0 +1,20 @@
+{
+ "cited": [
+  121,
+  121
+ ],
+ "excerpt": [
+  "        return app.config['VERSION'], 200",
+  "",
+  "    @app.route('/ready', methods=['GET'])",
+  "    def readiness():",
+  "        \"\"\""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  119,
+  123
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

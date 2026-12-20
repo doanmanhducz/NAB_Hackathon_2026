@@ -1,0 +1,20 @@
+{
+ "cited": [
+  87,
+  87
+ ],
+ "excerpt": [
+  "        return accountid",
+  "",
+  "    def get_user(self, username):",
+  "        \"\"\"Get user data for the specified username.",
+  ""
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  85,
+  89
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

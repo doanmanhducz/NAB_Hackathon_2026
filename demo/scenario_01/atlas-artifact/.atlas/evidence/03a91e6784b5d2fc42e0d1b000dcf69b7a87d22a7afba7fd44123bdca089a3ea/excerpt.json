@@ -1,0 +1,20 @@
+{
+ "cited": [
+  175,
+  175
+ ],
+ "excerpt": [
+  "                               cymbal_logo=os.getenv('CYMBAL_LOGO', 'false'),",
+  "                               history=api_response[TRANSACTION_LIST_NAME],",
+  "                               message=request.args.get('msg', None),",
+  "                               name=display_name,",
+  "                               platform=platform,"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  173,
+  177
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

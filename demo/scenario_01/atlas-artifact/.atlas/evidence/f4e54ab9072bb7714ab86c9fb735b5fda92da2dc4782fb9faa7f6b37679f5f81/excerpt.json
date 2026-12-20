@@ -1,0 +1,20 @@
+{
+ "cited": [
+  96,
+  96
+ ],
+ "excerpt": [
+  "        Raises: SQLAlchemyError if there was an issue with the database",
+  "        \"\"\"",
+  "        statement = self.users_table.select().where(self.users_table.c.username == username)",
+  "        self.logger.debug('QUERY: %s', str(statement))",
+  "        with self.engine.connect() as conn:"
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  94,
+  98
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

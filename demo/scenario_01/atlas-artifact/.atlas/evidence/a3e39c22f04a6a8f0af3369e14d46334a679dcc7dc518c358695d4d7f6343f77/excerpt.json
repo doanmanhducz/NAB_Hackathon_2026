@@ -1,0 +1,20 @@
+{
+ "cited": [
+  173,
+  173
+ ],
+ "excerpt": [
+  "            raise UserWarning(\"invalid account label\")",
+  "",
+  "    def _check_contact_allowed(username, accountid, req):",
+  "        \"\"\"Check that this contact is allowed to be created\"\"\"",
+  "        app.logger.debug(\"checking that this contact is allowed to be created: %s\", str(req))"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  171,
+  175
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

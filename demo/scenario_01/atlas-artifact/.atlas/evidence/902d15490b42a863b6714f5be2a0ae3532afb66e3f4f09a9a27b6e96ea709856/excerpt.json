@@ -1,0 +1,20 @@
+{
+ "cited": [
+  56,
+  56
+ ],
+ "excerpt": [
+  "    };",
+  "",
+  "    public static void main(String[] args) {",
+  "        // Check that all required environment variables are set.",
+  "        for (String v : EXPECTED_ENV_VARS) {"
+ ],
+ "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+ "lines": [
+  54,
+  58
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java",
+ "withheld": null
+}

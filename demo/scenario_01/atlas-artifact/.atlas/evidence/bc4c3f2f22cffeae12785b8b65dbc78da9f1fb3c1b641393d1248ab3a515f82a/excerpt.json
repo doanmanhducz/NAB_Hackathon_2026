@@ -1,0 +1,20 @@
+{
+ "cited": [
+  46,
+  46
+ ],
+ "excerpt": [
+  "     * Returns the id of the latest transaction, or NULL if none exist.",
+  "     */",
+  "    @Query(\"SELECT MAX(transactionId) FROM Transaction\")",
+  "    Long latestTransactionId();",
+  "}"
+ ],
+ "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+ "lines": [
+  44,
+  48
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java",
+ "withheld": null
+}

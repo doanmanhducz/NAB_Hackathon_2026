@@ -1,0 +1,20 @@
+{
+ "cited": [
+  83,
+  83
+ ],
+ "excerpt": [
+  "                raise PermissionError",
+  "",
+  "            contacts_list = contacts_db.get_contacts(username)",
+  "            app.logger.debug(\"Successfully retrieved contacts.\")",
+  "            return jsonify(contacts_list), 200"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  81,
+  85
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

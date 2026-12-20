@@ -1,0 +1,20 @@
+{
+ "cited": [
+  40,
+  40
+ ],
+ "excerpt": [
+  "        self.logger = logger",
+  "",
+  "    def make_call(self):",
+  "        \"\"\"Making an API call\"\"\"",
+  "        response = None"
+ ],
+ "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+ "lines": [
+  38,
+  42
+ ],
+ "path": "src/frontend/api_call.py",
+ "withheld": null
+}

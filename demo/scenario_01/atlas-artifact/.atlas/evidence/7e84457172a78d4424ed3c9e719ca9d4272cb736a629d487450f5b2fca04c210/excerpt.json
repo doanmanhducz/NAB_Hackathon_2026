@@ -1,0 +1,20 @@
+{
+ "cited": [
+  291,
+  291
+ ],
+ "excerpt": [
+  "        \"\"\"",
+  "        token = request.cookies.get(app.config['TOKEN_NAME'])",
+  "        if not verify_token(token):",
+  "            # user isn't authenticated",
+  "            app.logger.error('Error submitting deposit: user is not authenticated.')"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  289,
+  293
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

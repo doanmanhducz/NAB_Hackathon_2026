@@ -1,0 +1,14 @@
+{
+ "cited": [
+  23,
+  23
+ ],
+ "excerpt": null,
+ "file_sha256": "ae3a35f912d7de75b8922dac02131cdd6752e241f56b392eb99d3514f4092bd6",
+ "lines": [
+  21,
+  24
+ ],
+ "path": "extras/jwt/jwt-secret.yaml",
+ "withheld": "secret-bearing file or line"
+}

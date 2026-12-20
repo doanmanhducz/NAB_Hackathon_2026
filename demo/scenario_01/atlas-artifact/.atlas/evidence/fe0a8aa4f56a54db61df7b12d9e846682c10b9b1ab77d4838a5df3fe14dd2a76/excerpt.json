@@ -1,0 +1,20 @@
+{
+ "cited": [
+  55,
+  55
+ ],
+ "excerpt": [
+  "        )",
+  "",
+  "    def add_user(self, user):",
+  "        \"\"\"Add a user to the database.",
+  ""
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  53,
+  57
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

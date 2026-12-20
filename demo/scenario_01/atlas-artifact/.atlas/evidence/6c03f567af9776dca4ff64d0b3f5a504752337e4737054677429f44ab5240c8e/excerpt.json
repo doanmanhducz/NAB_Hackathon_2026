@@ -1,0 +1,20 @@
+{
+ "cited": [
+  155,
+  155
+ ],
+ "excerpt": [
+  "",
+  "            // Check against cache for duplicate transactions",
+  "            if (!Strings.isNullOrEmpty(requestUuid)",
+  "                    && this.cache.asMap().containsKey(requestUuid)) {",
+  "                throw new IllegalStateException("
+ ],
+ "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+ "lines": [
+  153,
+  157
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java",
+ "withheld": null
+}

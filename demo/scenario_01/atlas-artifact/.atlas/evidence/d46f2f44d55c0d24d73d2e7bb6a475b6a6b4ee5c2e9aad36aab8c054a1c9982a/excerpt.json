@@ -1,0 +1,20 @@
+{
+ "cited": [
+  71,
+  71
+ ],
+ "excerpt": [
+  "    }",
+  "",
+  "    public String getFromRoutingNum() {",
+  "        return fromRoutingNum;",
+  "    }"
+ ],
+ "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+ "lines": [
+  69,
+  73
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java",
+ "withheld": null
+}

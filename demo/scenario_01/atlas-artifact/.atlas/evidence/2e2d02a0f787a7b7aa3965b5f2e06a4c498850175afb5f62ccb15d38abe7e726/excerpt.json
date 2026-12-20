@@ -1,0 +1,20 @@
+{
+ "cited": [
+  526,
+  526
+ ],
+ "excerpt": [
+  "        \"\"\"",
+  "        redirect_uri = request.args.get('redirect_uri')",
+  "        if not _is_valid_oauth_redirect_uri(redirect_uri):",
+  "            app.logger.error('Invalid OAuth redirect_uri on GET /consent.')",
+  "            return redirect(url_for('login',"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  524,
+  528
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

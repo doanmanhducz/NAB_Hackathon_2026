@@ -1,0 +1,20 @@
+{
+ "cited": [
+  61,
+  61
+ ],
+ "excerpt": [
+  "            conn.execute(statement)",
+  "",
+  "    def get_contacts(self, username):",
+  "        \"\"\"Get a list of contacts for the specified username.",
+  ""
+ ],
+ "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+ "lines": [
+  59,
+  63
+ ],
+ "path": "src/accounts/contacts/db.py",
+ "withheld": null
+}

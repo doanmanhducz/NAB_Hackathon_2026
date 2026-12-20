@@ -1,0 +1,20 @@
+{
+ "cited": [
+  106,
+  106
+ ],
+ "excerpt": [
+  "     * @return  service version string",
+  "     */",
+  "    @GetMapping(\"/version\")",
+  "    public ResponseEntity version() {",
+  "        return new ResponseEntity<>(version, HttpStatus.OK);"
+ ],
+ "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+ "lines": [
+  104,
+  108
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java",
+ "withheld": null
+}

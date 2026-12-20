@@ -1,0 +1,20 @@
+{
+ "cited": [
+  30,
+  30
+ ],
+ "excerpt": [
+  "    extends CrudRepository<Transaction, Long> {",
+  "",
+  "    @Query(value = \"SELECT \"",
+  "    + \"(SELECT SUM(AMOUNT) FROM TRANSACTIONS t \"",
+  "    + \"     WHERE (TO_ACCT = ?1 AND TO_ROUTE = ?2)) - \""
+ ],
+ "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+ "lines": [
+  28,
+  32
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java",
+ "withheld": null
+}

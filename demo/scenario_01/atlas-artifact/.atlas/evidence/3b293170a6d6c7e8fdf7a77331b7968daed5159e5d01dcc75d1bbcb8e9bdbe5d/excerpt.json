@@ -1,0 +1,20 @@
+{
+ "cited": [
+  469,
+  469
+ ],
+ "excerpt": [
+  "            if request.remote_addr:",
+  "                fwd_headers['X-Forwarded-For'] = request.remote_addr",
+  "            req = requests.post(url=app.config[\"LOGIN_URI\"],",
+  "                                data={'username': username, 'password': password},",
+  "                                headers=fwd_headers,"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  467,
+  471
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

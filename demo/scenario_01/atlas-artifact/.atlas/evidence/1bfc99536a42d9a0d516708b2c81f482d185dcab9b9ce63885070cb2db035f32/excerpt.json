@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "# Copyright 2020 Google LLC",
+  "#",
+  "# Licensed under the Apache License, Version 2.0 (the \"License\");"
+ ],
+ "file_sha256": "aac01e438db7dfd2e143d7c3f7aa5383b5e09dee20bf3d3e67aa701bc68c1c17",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/accounts/contacts/__init__.py",
+ "withheld": null
+}

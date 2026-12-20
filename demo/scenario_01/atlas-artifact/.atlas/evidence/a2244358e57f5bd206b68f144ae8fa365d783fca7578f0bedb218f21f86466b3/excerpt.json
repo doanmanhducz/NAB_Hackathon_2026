@@ -1,0 +1,20 @@
+{
+ "cited": [
+  740,
+  740
+ ],
+ "excerpt": [
+  "            app.logger.error('CSRF check failed: missing CSRF token.')",
+  "            return False",
+  "        expected = _generate_csrf_token(token)",
+  "        if not hmac.compare_digest(submitted, expected):",
+  "            app.logger.error('CSRF check failed: invalid CSRF token.')"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  738,
+  742
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

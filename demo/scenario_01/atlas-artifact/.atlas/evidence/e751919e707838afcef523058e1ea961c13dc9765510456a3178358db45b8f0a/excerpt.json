@@ -1,0 +1,20 @@
+{
+ "cited": [
+  482,
+  482
+ ],
+ "excerpt": [
+  "            if request_args.get('response_type') == 'code':",
+  "                redirect_uri = request_args.get('redirect_uri')",
+  "                if not _is_valid_oauth_redirect_uri(redirect_uri):",
+  "                    app.logger.error('Invalid OAuth redirect_uri in login flow.')",
+  "                    return redirect(url_for('login',"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  480,
+  484
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

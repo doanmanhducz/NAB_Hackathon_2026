@@ -1,0 +1,20 @@
+{
+ "cited": [
+  36,
+  36
+ ],
+ "excerpt": [
+  " */",
+  "interface LedgerReaderCallback {",
+  "    void processTransaction(Transaction transaction);",
+  "}",
+  ""
+ ],
+ "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+ "lines": [
+  34,
+  38
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java",
+ "withheld": null
+}

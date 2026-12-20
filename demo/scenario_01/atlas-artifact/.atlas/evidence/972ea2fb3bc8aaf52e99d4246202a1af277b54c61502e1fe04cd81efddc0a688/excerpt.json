@@ -1,0 +1,20 @@
+{
+ "cited": [
+  38,
+  38
+ ],
+ "excerpt": [
+  "    Long findBalance(String accountNum, String routeNum);",
+  "",
+  "    @Query(\"SELECT t FROM Transaction t \"",
+  "        + \"WHERE t.transactionId > ?1 \"",
+  "        + \"ORDER BY t.transactionId ASC\")"
+ ],
+ "file_sha256": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+ "lines": [
+  36,
+  40
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java",
+ "withheld": null
+}

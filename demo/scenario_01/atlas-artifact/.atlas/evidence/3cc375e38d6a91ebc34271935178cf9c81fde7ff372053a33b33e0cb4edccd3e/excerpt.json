@@ -1,0 +1,20 @@
+{
+ "cited": [
+  792,
+  792
+ ],
+ "excerpt": [
+  "",
+  "    # set up global variables",
+  "    app.config[\"TRANSACTIONS_URI\"] = 'http://{}/transactions'.format(",
+  "        os.environ.get('TRANSACTIONS_API_ADDR'))",
+  "    app.config[\"USERSERVICE_URI\"] = 'http://{}/users'.format("
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  790,
+  794
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

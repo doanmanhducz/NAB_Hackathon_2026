@@ -1,0 +1,3 @@
+/atlas Threat model the whole application. The application's source code is in the directory SRC_DIR (read-only). Run the ATLAS command below, then give the threat landscape summary as your final message.
+
+COMMAND_TEXT

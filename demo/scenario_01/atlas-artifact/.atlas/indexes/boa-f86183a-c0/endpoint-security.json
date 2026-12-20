@@ -1,0 +1,149 @@
+{
+ "derived": true,
+ "endpoints": [
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/balances/{accountId}",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.getBalance(String,String)"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/healthy",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.liveness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:127"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/ready",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.readiness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:116"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/version",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.version()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:106"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/ready",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.readiness()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:119"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/version",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.version()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:109"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:POST:/transactions",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.addTransaction(String,Transaction)"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:133"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/healthy",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.liveness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/ready",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.readiness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:136"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/transactions/{accountId}",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.getTransactions(String,String)"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:166"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/version",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.version()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:126"
+  }
+ ],
+ "revision": "boa-f86183a-c0"
+}

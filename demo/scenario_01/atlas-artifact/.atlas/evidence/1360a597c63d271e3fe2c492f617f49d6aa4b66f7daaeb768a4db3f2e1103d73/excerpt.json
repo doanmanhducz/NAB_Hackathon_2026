@@ -1,0 +1,20 @@
+{
+ "cited": [
+  87,
+  87
+ ],
+ "excerpt": [
+  "     * @return the StackdriverMeterRegistry with configuration",
+  "     */",
+  "    @Bean",
+  "    public static StackdriverMeterRegistry stackdriver() {",
+  ""
+ ],
+ "file_sha256": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+ "lines": [
+  85,
+  89
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java",
+ "withheld": null
+}

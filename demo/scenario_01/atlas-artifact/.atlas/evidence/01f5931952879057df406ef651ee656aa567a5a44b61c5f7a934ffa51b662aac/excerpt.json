@@ -1,0 +1,20 @@
+{
+ "cited": [
+  87,
+  87
+ ],
+ "excerpt": [
+  "",
+  "        \"\"\"",
+  "        return \"Cluster: \" + cluster_name + \", Pod: \" + pod_name + \", Zone: \" + pod_zone, 200",
+  "",
+  "    @app.route(\"/\")"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  85,
+  89
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

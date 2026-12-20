@@ -1,0 +1,20 @@
+{
+ "cited": [
+  130,
+  130
+ ],
+ "excerpt": [
+  "     * @return long id of latest transaction processed",
+  "     */",
+  "    private long pollTransactions(long startingId) {",
+  "        long latestId = startingId;",
+  "        Iterable<Transaction> transactionList = dbRepo.findLatest(startingId);"
+ ],
+ "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+ "lines": [
+  128,
+  132
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java",
+ "withheld": null
+}

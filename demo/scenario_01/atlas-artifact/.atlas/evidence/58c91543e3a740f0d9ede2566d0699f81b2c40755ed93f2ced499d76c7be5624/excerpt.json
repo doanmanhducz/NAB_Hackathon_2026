@@ -1,0 +1,20 @@
+{
+ "cited": [
+  72,
+  72
+ ],
+ "excerpt": [
+  "    private static final double CENTS_PER_DOLLAR = 100.0;",
+  "",
+  "    public long getTransactionId() {",
+  "        return transactionId;",
+  "    }"
+ ],
+ "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+ "lines": [
+  70,
+  74
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java",
+ "withheld": null
+}

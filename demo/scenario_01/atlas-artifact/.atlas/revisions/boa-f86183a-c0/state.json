@@ -1,0 +1,28 @@
+{
+ "counts": {
+  "candidate_records": 0,
+  "control_gaps": 0,
+  "controls": 0,
+  "controls_extracted": 0,
+  "edges": 152,
+  "endpoints": 11,
+  "inferred_records": 45,
+  "nodes": 137,
+  "threat_candidates": 0,
+  "verified_records": 0
+ },
+ "evidence": {
+  "missing": 0,
+  "refs": 132,
+  "withheld": 0
+ },
+ "execution": "NOT_RUN",
+ "open_questions": [],
+ "owner_approval": "UNAPPROVED",
+ "parent": null,
+ "release": "NOT_ASSESSED",
+ "revision": "boa-f86183a-c0",
+ "status": "DRAFT",
+ "threats_by_severity": {},
+ "view": "baseline"
+}

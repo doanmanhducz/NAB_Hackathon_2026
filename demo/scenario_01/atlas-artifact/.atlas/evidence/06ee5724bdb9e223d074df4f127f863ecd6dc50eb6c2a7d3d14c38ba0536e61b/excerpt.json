@@ -1,0 +1,20 @@
+{
+ "cited": [
+  34,
+  34
+ ],
+ "excerpt": [
+  "",
+  "    # pylint: disable-msg=arguments-differ",
+  "    def submit(self, function, *args, **kwargs):",
+  "        \"\"\"Submit a new task to the thread pool.\"\"\"",
+  ""
+ ],
+ "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+ "lines": [
+  32,
+  36
+ ],
+ "path": "src/frontend/traced_thread_pool_executor.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  23,
+  23
+ ],
+ "excerpt": [
+  "    \"\"\"Implementation of :class:`ThreadPoolExecutor` that will pass context into sub tasks.\"\"\"",
+  "",
+  "    def __init__(self, tracer, *args, **kwargs):",
+  "        \"\"\"Initialize TracedThreadPoolExecutor\"\"\"",
+  "        self.tracer = tracer"
+ ],
+ "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+ "lines": [
+  21,
+  25
+ ],
+ "path": "src/frontend/traced_thread_pool_executor.py",
+ "withheld": null
+}

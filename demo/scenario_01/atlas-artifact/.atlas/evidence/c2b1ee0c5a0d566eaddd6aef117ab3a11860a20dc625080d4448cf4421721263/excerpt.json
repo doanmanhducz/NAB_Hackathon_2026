@@ -1,0 +1,20 @@
+{
+ "cited": [
+  727,
+  727
+ ],
+ "excerpt": [
+  "        return hmac.new(csrf_key, token.encode('utf-8'), hashlib.sha256).hexdigest()",
+  "",
+  "    def _verify_csrf(token):",
+  "        \"\"\"Verify Origin header (if present) and session-bound CSRF token.\"\"\"",
+  "        origin = request.headers.get('Origin')"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  725,
+  729
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

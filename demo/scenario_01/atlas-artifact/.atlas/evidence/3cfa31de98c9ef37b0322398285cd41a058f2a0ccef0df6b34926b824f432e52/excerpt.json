@@ -1,0 +1,20 @@
+{
+ "cited": [
+  410,
+  410
+ ],
+ "excerpt": [
+  "                response_type == 'code'):",
+  "            app.logger.debug('Login with response_type=code')",
+  "            if client_id != os.environ['REGISTERED_OAUTH_CLIENT_ID']:",
+  "                return redirect(url_for('login',",
+  "                                        msg='Error: Invalid client_id',"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  408,
+  412
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

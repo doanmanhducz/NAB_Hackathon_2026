@@ -1,0 +1,20 @@
+{
+ "cited": [
+  35,
+  35
+ ],
+ "excerpt": [
+  "    team: frontend",
+  "    tier: web",
+  "  type: LoadBalancer",
+  "---",
+  "apiVersion: apps/v1"
+ ],
+ "file_sha256": "91f1dcbf92274e1093ba9f83b4e8f5502758e9dfef97025d874f342e257a94a3",
+ "lines": [
+  33,
+  37
+ ],
+ "path": "kubernetes-manifests/frontend.yaml",
+ "withheld": null
+}

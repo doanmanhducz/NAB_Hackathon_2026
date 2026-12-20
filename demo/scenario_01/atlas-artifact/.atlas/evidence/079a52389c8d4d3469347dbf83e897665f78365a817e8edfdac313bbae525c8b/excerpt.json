@@ -1,0 +1,20 @@
+{
+ "cited": [
+  231,
+  231
+ ],
+ "excerpt": [
+  "            return abort(403)",
+  "        try:",
+  "            account_id = decode_token(token)['acct']",
+  "            recipient = request.form['account_num']",
+  "            if recipient == 'add':"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  229,
+  233
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

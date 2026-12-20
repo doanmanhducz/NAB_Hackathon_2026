@@ -1,0 +1,20 @@
+{
+ "cited": [
+  114,
+  114
+ ],
+ "excerpt": [
+  "    dummy_password_hash = bcrypt.hashpw(b'dummy-password', bcrypt.gensalt())",
+  "",
+  "    @app.route('/version', methods=['GET'])",
+  "    def version():",
+  "        \"\"\""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  112,
+  116
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

@@ -1,0 +1,130 @@
+{
+ "derived": true,
+ "revision": "boa-f86183a-c2",
+ "services": {
+  "balancereader": {
+   "control_gaps": 1,
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify"
+   ],
+   "endpoints": 4,
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:no-audit",
+    "boa:thr:stale-balance"
+   ]
+  },
+  "contacts": {
+   "control_gaps": 2,
+   "controls_enforced": [
+    "boa:ctl:contact-validation",
+    "boa:ctl:py-jwt-verify",
+    "boa:ctl:username-claim-match"
+   ],
+   "endpoints": 4,
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:default-db-creds",
+    "boa:thr:malformed-input",
+    "boa:thr:pii-logs"
+   ]
+  },
+  "frontend": {
+   "control_gaps": 22,
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:balance-check",
+    "boa:ctl:bcrypt",
+    "boa:ctl:fe-cookie-flags",
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:fe-oauth-client-id",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:login-ratelimit",
+    "boa:ctl:sender-authz",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation",
+    "boa:ctl:txn-validation",
+    "boa:ctl:username-claim-match"
+   ],
+   "endpoints": 14,
+   "threats": [
+    "boa:thr:auth-csrf",
+    "boa:thr:clickjacking",
+    "boa:thr:committed-jwt-key",
+    "boa:thr:csrf-key-fallback",
+    "boa:thr:demo-creds",
+    "boa:thr:diagnostics",
+    "boa:thr:lockout",
+    "boa:thr:malformed-input",
+    "boa:thr:message-reflection",
+    "boa:thr:no-revocation",
+    "boa:thr:oauth-full-token",
+    "boa:thr:overdraft-race",
+    "boa:thr:plaintext-http",
+    "boa:thr:replay",
+    "boa:thr:unbacked-credit",
+    "boa:thr:weak-password"
+   ]
+  },
+  "ledgerwriter": {
+   "control_gaps": 3,
+   "controls_enforced": [
+    "boa:ctl:append-only-ledger",
+    "boa:ctl:balance-check",
+    "boa:ctl:java-jwt-verify",
+    "boa:ctl:sender-authz",
+    "boa:ctl:txn-validation",
+    "boa:ctl:uuid-dedup"
+   ],
+   "endpoints": 3,
+   "threats": [
+    "boa:thr:client-txn-id",
+    "boa:thr:committed-jwt-key",
+    "boa:thr:default-db-creds",
+    "boa:thr:direct-backend",
+    "boa:thr:malformed-input",
+    "boa:thr:message-reflection",
+    "boa:thr:no-audit",
+    "boa:thr:no-revocation",
+    "boa:thr:overdraft-race",
+    "boa:thr:replay",
+    "boa:thr:stale-balance",
+    "boa:thr:unbacked-credit"
+   ]
+  },
+  "transactionhistory": {
+   "control_gaps": 1,
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify"
+   ],
+   "endpoints": 4,
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:no-audit"
+   ]
+  },
+  "userservice": {
+   "control_gaps": 2,
+   "controls_enforced": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:jwt-issue",
+    "boa:ctl:login-ratelimit",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation"
+   ],
+   "endpoints": 4,
+   "threats": [
+    "boa:thr:default-db-creds",
+    "boa:thr:direct-backend",
+    "boa:thr:lockout",
+    "boa:thr:pii-at-rest",
+    "boa:thr:pii-logs",
+    "boa:thr:user-enumeration",
+    "boa:thr:weak-password"
+   ]
+  }
+ }
+}

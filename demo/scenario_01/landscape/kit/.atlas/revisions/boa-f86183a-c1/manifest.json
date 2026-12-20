@@ -1,0 +1,59 @@
+{
+ "schema_version": "atlas-manifest/0.1",
+ "revision": "boa-f86183a-c1",
+ "parent": "boa-f86183a-c0",
+ "view": "baseline",
+ "status": "demo baseline built by code; treated as accepted for the demo; no DEV-A publication (D07 open)",
+ "source_fingerprint": {
+  "repo": "GoogleCloudPlatform/bank-of-anthos",
+  "commit": "f86183a9952882d77c8ed30f8e48f051ec585c51"
+ },
+ "tool_versions": {
+  "map": "atlas.py at 8639238 (Python ast, Java via SpringMap.java), then code_to_revision.py",
+  "flask": "add_flask_routes.py (Python ast, deterministic)"
+ },
+ "coverage": "code structure only: Java controller routes (literal path and verb), top-level functions, simple calls; Python functions and calls. Flask @app.route routes and functions nested in create_app. Not covered: library calls such as JWT verification, configuration, controls, threats. Services: balancereader, contacts, frontend, ledgerwriter, transactionhistory, userservice. Test files excluded.",
+ "omitted_for_demo": [
+  "state.json",
+  "ledger.jsonl",
+  "events.jsonl",
+  "evidence-index.json"
+ ],
+ "file_hashes": {
+  "src/accounts/contacts/__init__.py": "aac01e438db7dfd2e143d7c3f7aa5383b5e09dee20bf3d3e67aa701bc68c1c17",
+  "src/accounts/contacts/contacts.py": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+  "src/accounts/contacts/db.py": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+  "src/accounts/userservice/__init__.py": "8e77e832eb099b23a9d02cffb651eab1b70dd80da64ecf41d23b146756135548",
+  "src/accounts/userservice/db.py": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+  "src/accounts/userservice/userservice.py": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+  "src/frontend/__init__.py": "aac01e438db7dfd2e143d7c3f7aa5383b5e09dee20bf3d3e67aa701bc68c1c17",
+  "src/frontend/api_call.py": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+  "src/frontend/frontend.py": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+  "src/frontend/traced_thread_pool_executor.py": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java": "6f8cabe59a4f544b74b02695d3c8de1e0c6fb126537eee0e2d1908fcfbf5267e",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/Transaction.java": "3e594c30e612cb325911557d74149d80b73a4bed408f12753cb5254ce932d1a8",
+  "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/TransactionRepository.java": "228600967f189c19b5e019ad789827e86e60e643b3c7a2d24e1e1f8334546072",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/ExceptionMessages.java": "0c7a3fbcc2a69e8366e1afe3cb9f81b4bd373be6e6a56b9b6eb8f29d5d4afb8f",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java": "cad9e2082aacc5388d5a886b473b523ba05b3793b32b33ded353f7c460d2fdad",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterApplication.java": "eacd8afcc5e9acf9d4579bd3232907521e6ed06ad2d256a162b97a7105c28d18",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionRepository.java": "f0c02368fce62f369387f9ffd4450ee7887a812a93c9d2c15915a2b568a9cdd8",
+  "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/JWTVerifierGenerator.java": "d86000206e01456d1f162c2dbfc0ca01055af0ecfbe7e7001f1ed81e526c7c96",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionCache.java": "e6d1121b36526b776f0410f3a8518ad10720c6f950df53cc2b6632b92dfdc2f5",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+  "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0"
+ },
+ "counts": {
+  "nodes": 199,
+  "edges": 280
+ }
+}

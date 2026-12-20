@@ -1,0 +1,20 @@
+{
+ "cited": [
+  54,
+  54
+ ],
+ "excerpt": [
+  "    };",
+  "",
+  "    public static void main(String[] args) {",
+  "        // Check that all required environment variables are set.",
+  "        for (String v : EXPECTED_ENV_VARS) {"
+ ],
+ "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+ "lines": [
+  52,
+  56
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java",
+ "withheld": null
+}

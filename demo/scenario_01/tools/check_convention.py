@@ -80,19 +80,27 @@ def main():
         mer = re.search(r"```mermaid(.*?)```", md, re.S)
         add("C17", bool(mer), "projection contains a Mermaid flowchart", "" if mer else "no Mermaid block (plain text list only)")
         if mer:
-            m = mer.group(1)
-            add("C18", "--&gt;" not in m and not re.search(r"<br|&[a-z]+;", m), "Mermaid uses literal --> and no HTML", "")
-            al = set(re.findall(r"^\s+(n\d+)\[", m, re.M))
-            kd = set(re.findall(r"^(?:- `|\| ?`?)(n\d+)`? \|", md, re.M))
-            add("C19", bool(al) and al == kd, "node key `alias | stable ID | type` covers every alias", f"{len(al)} aliases, {len(kd)} keyed")
-            eids = set(re.findall(r"^(?:- `|\| ?`?)([\w:.\-/(),{}]+)`? \| `?[\w:.\-/{}(),]+`? \| `?[A-Z_]+`? \|", md, re.M))
-            drawn = len(re.findall(r"^\s+n\d+ -[.-]*->", m, re.M))   # edges actually drawn in the flowchart
-            add("C20", len(eids) >= drawn * 0.9 if drawn else True, "edge key `edge ID | source | relation | target` covers the drawn edges", f"{len(eids)} keyed, {drawn} drawn ({len(E)} in graph)")
+            # Several diagrams may share one document; each is checked against the keys that follow it (up to the next diagram).
+            parts = re.split(r"```mermaid", md)[1:]
+            blocks = [(pp.split("```", 1)[0], pp.split("```", 1)[1] if "```" in pp else "") for pp in parts]
+            m = "".join(b for b, _ in blocks)
+            add("C18", "--&gt;" not in m and not re.search(r"<br|&[a-z]+;", m), "Mermaid uses literal --> and no HTML", f"{len(blocks)} diagram(s)")
+            bad19, na, nk, keyed_e, drawn = [], 0, 0, 0, 0
+            for i, (b, after) in enumerate(blocks):
+                al = set(re.findall(r"^\s+(n\d+)\[", b, re.M))
+                kd = set(re.findall(r"^(?:- `|\| ?`?)(n\d+)`? \|", after, re.M))
+                na += len(al); nk += len(kd & al)
+                if not al or al != kd: bad19.append(i + 1)
+                keyed_e += len(set(re.findall(r"^(?:- `|\| ?`?)([\w:.\-/(),{}]+)`? \| `?[\w:.\-/{}(),]+`? \| `?[A-Z_]+`? \|", after, re.M)))
+                drawn += len(re.findall(r"^\s+n\d+ -[.-]*->", b, re.M))   # edges actually drawn
+            add("C19", not bad19, "node key `alias | stable ID | type` covers every alias", f"{na} aliases, {nk} keyed" + (f"; diagrams failing: {bad19}" if bad19 else ""))
+            add("C20", keyed_e >= drawn * 0.9 if drawn else True, "edge key `edge ID | source | relation | target` covers the drawn edges", f"{keyed_e} keyed, {drawn} drawn ({len(E)} in graph)")
         else:
             add("C19", False, "node key `alias | stable ID | type`", "no Mermaid, so no aliases")
             add("C20", False, "edge key", "no Mermaid")
-        if mer:
-            dn, de = len(re.findall(r"^\s+n\d+\[", mer.group(1), re.M)), len(re.findall(r"^\s+n\d+ -[.-]*->", mer.group(1), re.M))
+        if mer:   # size of the largest single diagram
+            sizes = [(len(re.findall(r"^\s+n\d+\[", b, re.M)), len(re.findall(r"^\s+n\d+ -[.-]*->", b, re.M))) for b, _ in blocks]
+            dn, de = max(sizes, key=lambda t: t[0] + t[1])
         else:
             dn, de = len(N), len(E)
         add("C21", dn + de <= 120, "projection is small enough to read (SKILL: a small flowchart per view)", f"{dn} nodes + {de} edges drawn ({len(N)} + {len(E)} in graph)")

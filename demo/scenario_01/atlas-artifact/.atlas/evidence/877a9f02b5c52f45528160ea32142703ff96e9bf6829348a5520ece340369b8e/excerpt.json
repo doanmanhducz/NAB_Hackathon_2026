@@ -1,0 +1,20 @@
+{
+ "cited": [
+  68,
+  68
+ ],
+ "excerpt": [
+  "     * @throws IllegalStateException if callback is null",
+  "     */",
+  "    public void startWithCallback(LedgerReaderCallback callback)",
+  "            throws IllegalStateException {",
+  "        if (callback == null) {"
+ ],
+ "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+ "lines": [
+  66,
+  70
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java",
+ "withheld": null
+}

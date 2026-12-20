@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "/*",
+  " * Copyright 2020, Google LLC.",
+  " *"
+ ],
+ "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java",
+ "withheld": null
+}

@@ -1,0 +1,2 @@
+{"detail": {"added": "22 Flask endpoints, 40 nested functions, 128 edges", "model": "none", "tool": "add_flask_routes.py (Python ast)"}, "event_id": "b2947ff1bd85f6084f294c97", "parent_hash": "5804ead5db14ab05683f1c83c2d077912732fb81dd337e127d5ce2e40f63bdcd", "revision": "boa-f86183a-c1", "seq": 1, "type": "source_scanned"}
+{"detail": {"from": "boa-f86183a-c0", "to": "boa-f86183a-c1"}, "event_id": "136e22f6e744997ba23ce085", "parent_hash": "b471a1933f2bd902f15521159a1115be5da2f6206cbc8c9e52376f2c5d7c7955", "revision": "boa-f86183a-c1", "seq": 2, "type": "revision_published"}

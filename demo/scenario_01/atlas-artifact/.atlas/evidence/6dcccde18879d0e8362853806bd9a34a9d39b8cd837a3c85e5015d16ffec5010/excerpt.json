@@ -1,0 +1,20 @@
+{
+ "cited": [
+  33,
+  33
+ ],
+ "excerpt": [
+  "        self.engine = create_engine(uri)",
+  "        self.logger = logger",
+  "        self.users_table = Table(",
+  "            'users',",
+  "            MetaData(self.engine),"
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  31,
+  35
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

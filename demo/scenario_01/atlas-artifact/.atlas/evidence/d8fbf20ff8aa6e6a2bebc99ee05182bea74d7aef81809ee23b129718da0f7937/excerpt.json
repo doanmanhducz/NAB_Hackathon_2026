@@ -1,0 +1,20 @@
+{
+ "cited": [
+  325,
+  325
+ ],
+ "excerpt": [
+  "    # Configure database connection",
+  "    try:",
+  "        users_db = UserDb(os.environ.get(\"ACCOUNTS_DB_URI\"), app.logger)",
+  "    except OperationalError:",
+  "        app.logger.critical(\"users_db database connection failed\")"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  323,
+  327
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

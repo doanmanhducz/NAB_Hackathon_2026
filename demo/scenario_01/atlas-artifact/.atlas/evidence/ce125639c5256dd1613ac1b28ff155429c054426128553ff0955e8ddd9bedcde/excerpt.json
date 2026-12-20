@@ -1,0 +1,20 @@
+{
+ "cited": [
+  147,
+  147
+ ],
+ "excerpt": [
+  "     * @return             the balance of the account",
+  "     */",
+  "    @GetMapping(\"/balances/{accountId}\")",
+  "    public ResponseEntity<?> getBalance(",
+  "        @RequestHeader(\"Authorization\") String bearerToken,"
+ ],
+ "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+ "lines": [
+  145,
+  149
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java",
+ "withheld": null
+}

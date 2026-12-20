@@ -1,0 +1,20 @@
+{
+ "cited": [
+  127,
+  127
+ ],
+ "excerpt": [
+  "     * @return HTTP Status 200 if server is healthy and serving requests.",
+  "     */",
+  "    @GetMapping(\"/healthy\")",
+  "    public ResponseEntity liveness() {",
+  "        if (!ledgerReader.isAlive()) {"
+ ],
+ "file_sha256": "5a4d6110b6ac3f6e214c24340615e7c111d9a06c966697e1bc3665740a64da94",
+ "lines": [
+  125,
+  129
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  44,
+  44
+ ],
+ "excerpt": [
+  "    @Column(name = \"TRANSACTION_ID\", nullable = false, updatable = false)",
+  "    @GeneratedValue(strategy = GenerationType.IDENTITY)",
+  "    private long transactionId;",
+  "    @Column(name = \"FROM_ACCT\", nullable = false, updatable = false)",
+  "    @JsonProperty(\"fromAccountNum\")"
+ ],
+ "file_sha256": "8f19222c42a84635ae444da5a965840caff8b7a6d5fa99af9fa13e50961fc3d7",
+ "lines": [
+  42,
+  46
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/Transaction.java",
+ "withheld": null
+}

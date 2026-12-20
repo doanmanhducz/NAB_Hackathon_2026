@@ -1,0 +1,20 @@
+{
+ "cited": [
+  78,
+  78
+ ],
+ "excerpt": [
+  "        // get the latest transaction id in ledger",
+  "        try {",
+  "            latestTransactionId = getLatestTransactionId();",
+  "            LOGGER.debug(String.format(\"Transaction starting id: %d\",",
+  "                latestTransactionId));"
+ ],
+ "file_sha256": "298796419bea083ee6da2dd415f8daaae4a6ddca69bc2da5df6c5813c85ef544",
+ "lines": [
+  76,
+  80
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/LedgerReader.java",
+ "withheld": null
+}

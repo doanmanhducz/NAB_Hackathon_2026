@@ -1,0 +1,20 @@
+{
+ "cited": [
+  59,
+  59
+ ],
+ "excerpt": [
+  "        self.logger.debug(\"QUERY: %s\", str(statement))",
+  "        with self.engine.connect() as conn:",
+  "            conn.execute(statement)",
+  "",
+  "    def get_contacts(self, username):"
+ ],
+ "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+ "lines": [
+  57,
+  61
+ ],
+ "path": "src/accounts/contacts/db.py",
+ "withheld": null
+}

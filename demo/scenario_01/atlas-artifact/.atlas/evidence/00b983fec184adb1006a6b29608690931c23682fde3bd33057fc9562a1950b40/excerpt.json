@@ -1,0 +1,20 @@
+{
+ "cited": [
+  79,
+  79
+ ],
+ "excerpt": [
+  "            timestamps.append(now)",
+  "",
+  "    def clear(self, key):",
+  "        \"\"\"Clear recorded events for key.\"\"\"",
+  "        with self._lock:"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  77,
+  81
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

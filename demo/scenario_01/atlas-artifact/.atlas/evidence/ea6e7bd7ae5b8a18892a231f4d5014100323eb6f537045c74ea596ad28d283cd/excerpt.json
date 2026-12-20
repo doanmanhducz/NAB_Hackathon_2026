@@ -1,0 +1,20 @@
+{
+ "cited": [
+  542,
+  542
+ ],
+ "excerpt": [
+  "                return resp",
+  "",
+  "            return render_template('consent.html',",
+  "                                   app_name=app_name,",
+  "                                   bank_name=os.getenv('BANK_NAME', 'Bank of Anthos'),"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  540,
+  544
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

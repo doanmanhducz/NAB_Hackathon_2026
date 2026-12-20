@@ -1,0 +1,20 @@
+{
+ "cited": [
+  150,
+  150
+ ],
+ "excerpt": [
+  "        \"\"\"",
+  "        client_ip = _get_client_ip()",
+  "        if signup_limiter.is_limited(client_ip, record=True):",
+  "            app.logger.warning(\"Rate limit exceeded on /users for IP %s.\", client_ip)",
+  "            return 'too many requests', 429"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  148,
+  152
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

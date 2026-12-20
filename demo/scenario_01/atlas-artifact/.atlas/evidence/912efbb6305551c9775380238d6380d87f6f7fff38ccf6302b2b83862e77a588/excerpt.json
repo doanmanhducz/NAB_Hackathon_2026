@@ -1,0 +1,20 @@
+{
+ "cited": [
+  62,
+  62
+ ],
+ "excerpt": [
+  "                DataAccessResourceFailureException {",
+  "                LOGGER.debug(\"Cache loaded from db\");",
+  "                Long balance = dbRepo.findBalance(accountId, localRoutingNum);",
+  "                if (balance == null) {",
+  "                    balance = 0L;"
+ ],
+ "file_sha256": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+ "lines": [
+  60,
+  64
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java",
+ "withheld": null
+}

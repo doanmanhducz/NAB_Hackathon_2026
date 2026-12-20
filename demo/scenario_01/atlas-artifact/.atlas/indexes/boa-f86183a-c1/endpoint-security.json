@@ -1,0 +1,435 @@
+{
+ "derived": true,
+ "endpoints": [
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/balances/{accountId}",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.getBalance(String,String)"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/healthy",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.liveness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:127"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/ready",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.readiness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:116"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/version",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.version()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:106"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:GET:/contacts/{username}",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.get_contacts"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:64"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:GET:/ready",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.ready"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:59"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:GET:/version",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.version"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:52"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:POST:/contacts/{username}",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.add_contact"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:93"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.root"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:89"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/consent",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.consent_page"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:518"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/home",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.home"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:99"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/login",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.login_page"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:394"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/ready",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.readiness"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:74"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/signup",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.signup_page"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:651"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/version",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.version"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:67"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/whereami",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.whereami"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:81"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/consent",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.consent"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:563"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/deposit",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.deposit"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:280"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/login",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.login"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:452"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/logout",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.logout"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:702"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/payment",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.payment"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:212"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:POST:/signup",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.signup"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:672"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/ready",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.readiness()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:119"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/version",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.version()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:109"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:POST:/transactions",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.addTransaction(String,Transaction)"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:133"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/healthy",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.liveness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/ready",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.readiness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:136"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/transactions/{accountId}",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.getTransactions(String,String)"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:166"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/version",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.version()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:126"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:GET:/ready",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.readiness"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:121"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:GET:/version",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.version"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:114"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:POST:/login",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.login"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:230"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:POST:/users",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.create_user"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:128"
+  }
+ ],
+ "revision": "boa-f86183a-c1"
+}

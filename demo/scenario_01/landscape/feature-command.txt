@@ -1,0 +1,9 @@
+Feature: the export feature in requirement.md
+
+1. Follow `skills/atlas/SKILL.md` and `skills/atlas/OUTPUT-CONTRACT.md`.
+2. Read `.atlas/CURRENT.json` and load that revision. It already holds the whole application's threat model: actors, boundaries, data assets, controls (with ENFORCES from the endpoints that apply them), threats and control gaps. `.atlas/indexes/<revision>/endpoint-security.json` and `threats.json` summarise it per endpoint; `THREAT-MODEL.md` is the human view.
+3. Reuse what the revision has. Point new edges at existing Control, Threat, DataAsset, Boundary and Actor IDs exactly; add a new node only for something the revision does not have. Read source only to confirm what the map cannot show, and cite `path:line`.
+4. Read the domain pack under `knowledge/static/`. Its rules are mandatory for this feature; undecided policy becomes an UNKNOWN question.
+5. Threat model the delta on the graph: new routes and nodes, REQUIRES from each new route to the controls it needs (gaps are REQUIRES with no ENFORCES from the same route), new ThreatCandidates with MITIGATED_BY or VIOLATES edges, and existing threats the feature makes worse.
+6. Write exactly one file, `.atlas/proposals/atlas/<proposal_id>.json`, in the contract shape. Write nothing else.
+7. Final message: the review (threats with severity and CWE, action in this PR, evidence a reviewer should see, existing controls to reuse with path:line, UNKNOWN questions), then the proposal path, then the footer line.

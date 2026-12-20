@@ -1,0 +1,20 @@
+{
+ "cited": [
+  24,
+  24
+ ],
+ "excerpt": [
+  "    \"\"\"Class for defining an API request\"\"\"",
+  "",
+  "    def __init__(self, url, headers, timeout):",
+  "        \"\"\"Initialize an API request\"\"\"",
+  "        self.url = url"
+ ],
+ "file_sha256": "06988a3abac225a7ee29e9f3ffeed55c8bf508ec86688bfbfd8fd73892ef65df",
+ "lines": [
+  22,
+  26
+ ],
+ "path": "src/frontend/api_call.py",
+ "withheld": null
+}

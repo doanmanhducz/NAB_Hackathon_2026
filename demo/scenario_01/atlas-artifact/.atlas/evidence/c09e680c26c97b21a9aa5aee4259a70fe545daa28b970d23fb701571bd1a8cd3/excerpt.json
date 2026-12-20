@@ -1,0 +1,20 @@
+{
+ "cited": [
+  215,
+  215
+ ],
+ "excerpt": [
+  "     * @throws HttpServerErrorException  if balance service returns 500",
+  "     */",
+  "    protected int getAvailableBalance(String token, String fromAcct)",
+  "            throws HttpServerErrorException {",
+  "        LOGGER.debug(\"Retrieving balance for transaction sender\");"
+ ],
+ "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+ "lines": [
+  213,
+  217
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java",
+ "withheld": null
+}

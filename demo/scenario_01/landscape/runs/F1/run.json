@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-5",
+ "tools": [
+  "Glob",
+  "Grep",
+  "Read",
+  "Write"
+ ],
+ "cost_usd": 0.7828,
+ "seconds": 161,
+ "turns": 30,
+ "is_error": false,
+ "writes": [
+  "F1/.atlas/proposals/atlas/transaction-history-export-p1.json"
+ ]
+}

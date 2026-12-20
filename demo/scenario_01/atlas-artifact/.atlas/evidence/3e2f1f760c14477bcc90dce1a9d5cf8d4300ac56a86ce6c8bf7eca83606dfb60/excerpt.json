@@ -1,0 +1,20 @@
+{
+ "cited": [
+  722,
+  722
+ ],
+ "excerpt": [
+  "        return hmac.compare_digest(redirect_uri, allowed_uri)",
+  "",
+  "    def _generate_csrf_token(token):",
+  "        \"\"\"Generate a session-bound CSRF token using HMAC-SHA256.\"\"\"",
+  "        csrf_key = os.environ.get('CSRF_SECRET', app.config['PUBLIC_KEY']).encode('utf-8')"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  720,
+  724
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

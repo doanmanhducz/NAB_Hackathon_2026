@@ -1,0 +1,20 @@
+{
+ "cited": [
+  38,
+  38
+ ],
+ "excerpt": [
+  "    Long latestTransactionId();",
+  "",
+  "    @Query(\"SELECT t FROM Transaction t \"",
+  "        + \" WHERE (t.fromAccountNum=?1 AND t.fromRoutingNum=?2) \"",
+  "        + \"   OR (t.toAccountNum=?1 AND t.toRoutingNum=?2) \""
+ ],
+ "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+ "lines": [
+  36,
+  40
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java",
+ "withheld": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-5",
+ "tools": [
+  "Glob",
+  "Grep",
+  "Read",
+  "Write"
+ ],
+ "cost_usd": 1.1458,
+ "seconds": 249,
+ "turns": 34,
+ "ended": "account usage limit reached after the proposal was written; no final summary message",
+ "writes": [
+  "L1/.atlas/proposals/atlas/boa-threat-landscape-p1.json"
+ ]
+}

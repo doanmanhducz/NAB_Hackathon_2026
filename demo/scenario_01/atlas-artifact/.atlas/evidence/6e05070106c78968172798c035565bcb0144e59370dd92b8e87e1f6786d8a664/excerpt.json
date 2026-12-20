@@ -1,0 +1,20 @@
+{
+ "cited": [
+  56,
+  56
+ ],
+ "excerpt": [
+  "        Raises: SQLAlchemyError if there was an issue with the database",
+  "        \"\"\"",
+  "        statement = self.contacts_table.insert().values(contact)",
+  "        self.logger.debug(\"QUERY: %s\", str(statement))",
+  "        with self.engine.connect() as conn:"
+ ],
+ "file_sha256": "e96dd88b1a07db82cba1914b11e45dfcd40d14316feb45a885b2d6b65b053fef",
+ "lines": [
+  54,
+  58
+ ],
+ "path": "src/accounts/contacts/db.py",
+ "withheld": null
+}

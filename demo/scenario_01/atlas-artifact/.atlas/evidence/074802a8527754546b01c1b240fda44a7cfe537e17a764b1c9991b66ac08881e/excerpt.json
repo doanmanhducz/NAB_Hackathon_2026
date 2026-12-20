@@ -1,0 +1,20 @@
+{
+ "cited": [
+  420,
+  420
+ ],
+ "excerpt": [
+  "                                        _external=True,",
+  "                                        _scheme=app.config['SCHEME']))",
+  "            if verify_token(token):",
+  "                app.logger.debug('User already authenticated. Redirecting to /consent')",
+  "                return make_response(redirect(url_for('consent',"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  418,
+  422
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

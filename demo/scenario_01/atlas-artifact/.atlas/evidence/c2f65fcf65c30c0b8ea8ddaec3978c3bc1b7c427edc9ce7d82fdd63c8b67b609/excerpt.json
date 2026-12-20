@@ -1,0 +1,20 @@
+{
+ "cited": [
+  46,
+  46
+ ],
+ "excerpt": [
+  "                                           Pageable pager);",
+  "",
+  "    @Query(\"SELECT t FROM Transaction t \"",
+  "        + \" WHERE t.transactionId > ?1 ORDER BY t.transactionId ASC\")",
+  "    List<Transaction> findLatest(long latestTransaction);"
+ ],
+ "file_sha256": "ebdd5dadb725bb5a09a85f66a9e0f701bbde9b175dd988b83b30f687808bbba0",
+ "lines": [
+  44,
+  48
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionRepository.java",
+ "withheld": null
+}

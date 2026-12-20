@@ -1,0 +1,20 @@
+{
+ "cited": [
+  157,
+  157
+ ],
+ "excerpt": [
+  "            app.logger.debug('Sanitizing input.')",
+  "            req = {k: bleach.clean(v) for k, v in request.form.items()}",
+  "            __validate_new_user(req)",
+  "            # Check if user already exists",
+  "            if users_db.get_user(req['username']) is not None:"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  155,
+  159
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

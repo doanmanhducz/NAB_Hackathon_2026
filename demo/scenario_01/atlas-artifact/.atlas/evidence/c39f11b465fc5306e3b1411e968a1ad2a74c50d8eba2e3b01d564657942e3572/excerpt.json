@@ -1,0 +1,20 @@
+{
+ "cited": [
+  183,
+  183
+ ],
+ "excerpt": [
+  "                'state': req['state'],",
+  "                'zip': req['zip'],",
+  "                'ssn': req['ssn'],",
+  "            }",
+  "            # Add user_data to database"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  181,
+  185
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

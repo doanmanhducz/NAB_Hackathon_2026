@@ -1,0 +1,89 @@
+{
+ "counts": {
+  "candidate_records": 72,
+  "control_gaps": 31,
+  "controls": 28,
+  "controls_extracted": 20,
+  "edges": 466,
+  "endpoints": 33,
+  "inferred_records": 167,
+  "nodes": 271,
+  "threat_candidates": 24,
+  "verified_records": 0
+ },
+ "evidence": {
+  "missing": 0,
+  "refs": 305,
+  "withheld": 4
+ },
+ "execution": "NOT_RUN",
+ "open_questions": [
+  {
+   "id": "Q1",
+   "owner": "domain owner",
+   "question": "Are customer-initiated external deposits, with no proof from the source bank, intended?",
+   "reason": "No bank policy supplied for existing routes",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q2",
+   "owner": "platform owner",
+   "question": "Which deployment is in scope (demo only or production-like), and does it use the committed JWT secret, http and demo data?",
+   "reason": "Manifests show defaults, not what runs",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q3",
+   "owner": "security owner",
+   "question": "What session lifetime and revocation are required?",
+   "reason": "Undecided policy",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q4",
+   "owner": "security owner",
+   "question": "What password and lockout policy applies?",
+   "reason": "Undecided policy",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q5",
+   "owner": "compliance owner",
+   "question": "What must be audited and retained, and may SSN be stored?",
+   "reason": "Undecided policy",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q6",
+   "owner": "platform owner",
+   "question": "May diagnostic routes be public?",
+   "reason": "Undecided policy",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q7",
+   "owner": "platform owner",
+   "question": "Is service-to-service traffic restricted or encrypted by a mesh or network policy, including database connections?",
+   "reason": "iac mesh configuration not read",
+   "status": "UNKNOWN"
+  },
+  {
+   "id": "Q8",
+   "owner": "domain owner",
+   "question": "Are transfer limits or payment rate limits required?",
+   "reason": "Undecided policy; no control or gap added",
+   "status": "UNKNOWN"
+  }
+ ],
+ "owner_approval": "UNAPPROVED",
+ "parent": "boa-f86183a-c1",
+ "release": "NOT_ASSESSED",
+ "revision": "boa-f86183a-c2",
+ "status": "DRAFT",
+ "threats_by_severity": {
+  "HIGH": 6,
+  "LOW": 7,
+  "MEDIUM": 11
+ },
+ "view": "baseline"
+}

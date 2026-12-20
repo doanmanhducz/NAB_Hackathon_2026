@@ -1,0 +1,20 @@
+{
+ "cited": [
+  52,
+  52
+ ],
+ "excerpt": [
+  "     * @return the LoadingCache storing accountIds and their balances",
+  "     */",
+  "    @Bean (name = \"cache\")",
+  "    public LoadingCache<String, Long> initializeCache(",
+  "        @Value(\"${CACHE_SIZE:1000000}\") final Integer expireSize,"
+ ],
+ "file_sha256": "0dc80dd08bdc34a4e2631eed4c794aa50cf51c2a254eea865718616aaea64cf5",
+ "lines": [
+  50,
+  54
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceCache.java",
+ "withheld": null
+}

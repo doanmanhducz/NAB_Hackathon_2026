@@ -1,0 +1,20 @@
+{
+ "cited": [
+  28,
+  28
+ ],
+ "excerpt": [
+  "        super().__init__(*args, **kwargs)",
+  "",
+  "    def with_otel_context(self, context, function):",
+  "        \"\"\"Attach context\"\"\"",
+  "        otel_context.attach(context)"
+ ],
+ "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+ "lines": [
+  26,
+  30
+ ],
+ "path": "src/frontend/traced_thread_pool_executor.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  129,
+  129
+ ],
+ "excerpt": [
+  "",
+  "    @app.route('/users', methods=['POST'])",
+  "    def create_user():",
+  "        \"\"\"Create a user record.",
+  ""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  127,
+  131
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

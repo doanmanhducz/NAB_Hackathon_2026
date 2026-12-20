@@ -1,0 +1,20 @@
+{
+ "cited": [
+  108,
+  108
+ ],
+ "excerpt": [
+  "                    if (remoteLatest > latestTransactionId) {",
+  "                        latestTransactionId =",
+  "                                pollTransactions(latestTransactionId);",
+  "                    } else if (remoteLatest < latestTransactionId) {",
+  "                        // remote database out of sync"
+ ],
+ "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+ "lines": [
+  106,
+  110
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java",
+ "withheld": null
+}

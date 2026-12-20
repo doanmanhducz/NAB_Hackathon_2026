@@ -1,0 +1,20 @@
+{
+ "cited": [
+  539,
+  539
+ ],
+ "excerpt": [
+  "            if consented == \"true\":",
+  "                app.logger.debug('User consent already granted.')",
+  "                resp = _auth_callback_helper(state, redirect_uri, token)",
+  "                return resp",
+  ""
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  537,
+  541
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

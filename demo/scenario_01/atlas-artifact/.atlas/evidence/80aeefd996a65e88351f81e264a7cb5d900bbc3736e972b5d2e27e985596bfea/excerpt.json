@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "/*",
+  " * Copyright 2020, Google LLC.",
+  " *"
+ ],
+ "file_sha256": "2faf49d8faa5be3641d84832cd70e323e0e47a1b76079abd1577d05b96cf6a95",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderApplication.java",
+ "withheld": null
+}

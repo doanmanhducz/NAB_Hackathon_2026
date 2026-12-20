@@ -1,0 +1,759 @@
+{
+ "derived": true,
+ "endpoints": [
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify"
+   ],
+   "controls_required": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify",
+    "boa:ctl:required:service-authn"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:balancereader:GET:/balances/{accountId}",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.getBalance(String,String)"
+   ],
+   "service": "balancereader",
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:no-audit",
+    "boa:thr:stale-balance"
+   ],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/healthy",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.liveness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:127"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/ready",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.readiness()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:116"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:balancereader:GET:/version",
+   "handler": [
+    "boa:fn:balancereader:BalanceReaderController.version()"
+   ],
+   "service": "balancereader",
+   "threats": [],
+   "where": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/BalanceReaderController.java:106"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:py-jwt-verify",
+    "boa:ctl:username-claim-match"
+   ],
+   "controls_required": [
+    "boa:ctl:py-jwt-verify",
+    "boa:ctl:required:service-authn",
+    "boa:ctl:username-claim-match"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:contacts:GET:/contacts/{username}",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.get_contacts"
+   ],
+   "service": "contacts",
+   "threats": [
+    "boa:thr:committed-jwt-key"
+   ],
+   "where": "src/accounts/contacts/contacts.py:64"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:GET:/ready",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.ready"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:59"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:contacts:GET:/version",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.version"
+   ],
+   "service": "contacts",
+   "threats": [],
+   "where": "src/accounts/contacts/contacts.py:52"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:contact-validation",
+    "boa:ctl:py-jwt-verify",
+    "boa:ctl:username-claim-match"
+   ],
+   "controls_required": [
+    "boa:ctl:contact-validation",
+    "boa:ctl:py-jwt-verify",
+    "boa:ctl:required:service-authn",
+    "boa:ctl:username-claim-match"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:contacts:POST:/contacts/{username}",
+   "handler": [
+    "boa:fn:contacts:contacts.create_app.add_contact"
+   ],
+   "service": "contacts",
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:default-db-creds",
+    "boa:thr:malformed-input",
+    "boa:thr:pii-logs"
+   ],
+   "where": "src/accounts/contacts/contacts.py:93"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:fe-jwt-verify"
+   ],
+   "controls_required": [
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.root"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:89"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:frame-protection",
+    "boa:ctl:required:scoped-consent",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:fe-redirect-allowlist"
+   ],
+   "controls_required": [
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:required:frame-protection",
+    "boa:ctl:required:scoped-consent",
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/consent",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.consent_page"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:clickjacking",
+    "boa:thr:oauth-full-token"
+   ],
+   "where": "src/frontend/frontend.py:518"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:username-claim-match"
+   ],
+   "controls_required": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:required:tls",
+    "boa:ctl:username-claim-match"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/home",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.home"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:message-reflection",
+    "boa:thr:plaintext-http"
+   ],
+   "where": "src/frontend/frontend.py:99"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:fe-oauth-client-id",
+    "boa:ctl:fe-redirect-allowlist"
+   ],
+   "controls_required": [
+    "boa:ctl:fe-oauth-client-id",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/login",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.login_page"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:demo-creds",
+    "boa:thr:message-reflection",
+    "boa:thr:oauth-full-token"
+   ],
+   "where": "src/frontend/frontend.py:394"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/ready",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.readiness"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:74"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [],
+   "controls_required": [
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/signup",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.signup_page"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:651"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:frontend:GET:/version",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.version"
+   ],
+   "service": "frontend",
+   "threats": [],
+   "where": "src/frontend/frontend.py:67"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:diagnostic-restriction"
+   ],
+   "controls_enforced": [],
+   "controls_required": [
+    "boa:ctl:required:diagnostic-restriction"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:GET:/whereami",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.whereami"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:diagnostics"
+   ],
+   "where": "src/frontend/frontend.py:81"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:scoped-consent",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:fe-redirect-allowlist"
+   ],
+   "controls_required": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:required:scoped-consent",
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/consent",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.consent"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:csrf-key-fallback",
+    "boa:thr:oauth-full-token"
+   ],
+   "where": "src/frontend/frontend.py:563"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:external-funding-authz",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:txn-validation"
+   ],
+   "controls_required": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:external-funding-authz",
+    "boa:ctl:required:tls",
+    "boa:ctl:txn-validation"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/deposit",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.deposit"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:csrf-key-fallback",
+    "boa:thr:replay",
+    "boa:thr:unbacked-credit"
+   ],
+   "where": "src/frontend/frontend.py:280"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:fe-cookie-flags",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:login-ratelimit"
+   ],
+   "controls_required": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:fe-cookie-flags",
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-redirect-allowlist",
+    "boa:ctl:login-ratelimit",
+    "boa:ctl:required:tls"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/login",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.login"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:auth-csrf",
+    "boa:thr:demo-creds",
+    "boa:thr:lockout",
+    "boa:thr:plaintext-http"
+   ],
+   "where": "src/frontend/frontend.py:452"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:required:tls",
+    "boa:ctl:required:token-revocation"
+   ],
+   "controls_enforced": [],
+   "controls_required": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:required:tls",
+    "boa:ctl:required:token-revocation"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/logout",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.logout"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:auth-csrf",
+    "boa:thr:no-revocation"
+   ],
+   "where": "src/frontend/frontend.py:702"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:balance-check",
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:sender-authz",
+    "boa:ctl:txn-validation"
+   ],
+   "controls_required": [
+    "boa:ctl:balance-check",
+    "boa:ctl:fe-csrf",
+    "boa:ctl:fe-jwt-verify",
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:tls",
+    "boa:ctl:sender-authz",
+    "boa:ctl:txn-validation"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/payment",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.payment"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:csrf-key-fallback",
+    "boa:thr:malformed-input",
+    "boa:thr:overdraft-race",
+    "boa:thr:plaintext-http",
+    "boa:thr:replay"
+   ],
+   "where": "src/frontend/frontend.py:212"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:fe-csrf",
+    "boa:ctl:required:tls"
+   ],
+   "controls_enforced": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation"
+   ],
+   "controls_required": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:fe-csrf",
+    "boa:ctl:required:tls",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation"
+   ],
+   "crosses": [
+    "boa:bnd:browser-frontend"
+   ],
+   "endpoint": "boa:ep:frontend:POST:/signup",
+   "handler": [
+    "boa:fn:frontend:frontend.create_app.signup"
+   ],
+   "service": "frontend",
+   "threats": [
+    "boa:thr:auth-csrf",
+    "boa:thr:plaintext-http",
+    "boa:thr:weak-password"
+   ],
+   "where": "src/frontend/frontend.py:672"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/ready",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.readiness()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:119"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:ledgerwriter:GET:/version",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.version()"
+   ],
+   "service": "ledgerwriter",
+   "threats": [],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:109"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:external-funding-authz",
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:append-only-ledger",
+    "boa:ctl:balance-check",
+    "boa:ctl:java-jwt-verify",
+    "boa:ctl:sender-authz",
+    "boa:ctl:txn-validation",
+    "boa:ctl:uuid-dedup"
+   ],
+   "controls_required": [
+    "boa:ctl:append-only-ledger",
+    "boa:ctl:balance-check",
+    "boa:ctl:java-jwt-verify",
+    "boa:ctl:required:atomic-funds",
+    "boa:ctl:required:external-funding-authz",
+    "boa:ctl:required:service-authn",
+    "boa:ctl:sender-authz",
+    "boa:ctl:txn-validation",
+    "boa:ctl:uuid-dedup"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:ledgerwriter:POST:/transactions",
+   "handler": [
+    "boa:fn:ledgerwriter:LedgerWriterController.addTransaction(String,Transaction)"
+   ],
+   "service": "ledgerwriter",
+   "threats": [
+    "boa:thr:client-txn-id",
+    "boa:thr:committed-jwt-key",
+    "boa:thr:default-db-creds",
+    "boa:thr:direct-backend",
+    "boa:thr:malformed-input",
+    "boa:thr:message-reflection",
+    "boa:thr:no-audit",
+    "boa:thr:no-revocation",
+    "boa:thr:overdraft-race",
+    "boa:thr:replay",
+    "boa:thr:stale-balance",
+    "boa:thr:unbacked-credit"
+   ],
+   "where": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java:133"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/healthy",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.liveness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:147"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/ready",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.readiness()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:136"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify"
+   ],
+   "controls_required": [
+    "boa:ctl:account-claim-match",
+    "boa:ctl:java-jwt-verify",
+    "boa:ctl:required:service-authn"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:transactionhistory:GET:/transactions/{accountId}",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.getTransactions(String,String)"
+   ],
+   "service": "transactionhistory",
+   "threats": [
+    "boa:thr:committed-jwt-key",
+    "boa:thr:no-audit"
+   ],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:166"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:transactionhistory:GET:/version",
+   "handler": [
+    "boa:fn:transactionhistory:TransactionHistoryController.version()"
+   ],
+   "service": "transactionhistory",
+   "threats": [],
+   "where": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java:126"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:GET:/ready",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.readiness"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:121"
+  },
+  {
+   "control_gaps": [],
+   "controls_enforced": [],
+   "controls_required": [],
+   "crosses": [],
+   "endpoint": "boa:ep:userservice:GET:/version",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.version"
+   ],
+   "service": "userservice",
+   "threats": [],
+   "where": "src/accounts/userservice/userservice.py:114"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:jwt-issue",
+    "boa:ctl:login-ratelimit"
+   ],
+   "controls_required": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:jwt-issue",
+    "boa:ctl:login-ratelimit",
+    "boa:ctl:required:service-authn"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:userservice:POST:/login",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.login"
+   ],
+   "service": "userservice",
+   "threats": [
+    "boa:thr:direct-backend",
+    "boa:thr:lockout"
+   ],
+   "where": "src/accounts/userservice/userservice.py:230"
+  },
+  {
+   "control_gaps": [
+    "boa:ctl:required:service-authn"
+   ],
+   "controls_enforced": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation"
+   ],
+   "controls_required": [
+    "boa:ctl:bcrypt",
+    "boa:ctl:required:service-authn",
+    "boa:ctl:signup-ratelimit",
+    "boa:ctl:signup-validation"
+   ],
+   "crosses": [
+    "boa:bnd:frontend-backend"
+   ],
+   "endpoint": "boa:ep:userservice:POST:/users",
+   "handler": [
+    "boa:fn:userservice:userservice.create_app.create_user"
+   ],
+   "service": "userservice",
+   "threats": [
+    "boa:thr:default-db-creds",
+    "boa:thr:direct-backend",
+    "boa:thr:pii-at-rest",
+    "boa:thr:pii-logs",
+    "boa:thr:user-enumeration",
+    "boa:thr:weak-password"
+   ],
+   "where": "src/accounts/userservice/userservice.py:128"
+  }
+ ],
+ "revision": "boa-f86183a-c2"
+}

@@ -1,0 +1,4 @@
+{"change": "Flask routes and functions nested in create_app, extracted deterministically",
+ "approved_by": "UNAPPROVED (demo single writer; owner decision D07 open)",
+ "events": [{"type": "source_scanned", "detail": {"tool": "add_flask_routes.py (Python ast)", "added": "22 Flask endpoints, 40 nested functions, 128 edges", "model": "none"}},
+            {"type": "revision_published", "detail": {"from": "boa-f86183a-c0", "to": "boa-f86183a-c1"}}]}

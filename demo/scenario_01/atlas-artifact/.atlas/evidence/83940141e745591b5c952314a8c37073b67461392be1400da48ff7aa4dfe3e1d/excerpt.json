@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "# Copyright 2023 Google LLC",
+  "#",
+  "# Licensed under the Apache License, Version 2.0 (the \"License\");"
+ ],
+ "file_sha256": "8c8911ae72640b38de459a07e7f1f62e8918cdadbca05b16e55ad6327a73f0fc",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/frontend/traced_thread_pool_executor.py",
+ "withheld": null
+}

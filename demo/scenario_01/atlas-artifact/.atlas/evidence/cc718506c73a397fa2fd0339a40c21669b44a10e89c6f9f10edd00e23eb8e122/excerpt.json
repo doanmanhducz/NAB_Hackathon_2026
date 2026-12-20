@@ -1,0 +1,20 @@
+{
+ "cited": [
+  64,
+  64
+ ],
+ "excerpt": [
+  "        return \"ok\", 200",
+  "",
+  "    @app.route(\"/contacts/<username>\", methods=[\"GET\"])",
+  "    def get_contacts(username):",
+  "        \"\"\"Retrieve the contacts list for the authenticated user."
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  62,
+  66
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

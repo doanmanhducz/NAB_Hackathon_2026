@@ -1,0 +1,14 @@
+Scope: the whole application at the pinned revision. This is not a feature change; the delta is the security layer of the existing system.
+
+1. Follow `skills/atlas/SKILL.md` and `skills/atlas/OUTPUT-CONTRACT.md`.
+2. Read `.atlas/CURRENT.json` and load that revision. It was built by deterministic code: services, files, functions, 33 HTTP routes (Java and Flask), handlers and calls. It has no actors, boundaries, data assets, controls, invariants or threats. Start from the map; read source only to confirm what the map cannot show, and cite `path:line` from the source root.
+3. The domain pack under `knowledge/static/` covers only the history export feature, which does not exist yet. Do not apply its rules to existing routes; where bank policy for an existing route is undecided, write an UNKNOWN question.
+4. Build the security layer on the map. Reuse map IDs exactly; never rename them.
+   - Actor nodes (for example anonymous visitor, signed-in customer, internal service) and Boundary nodes (browser to frontend, frontend to backend services, services to databases), with CROSSES edges from the map nodes that cross them.
+   - DataAsset nodes (databases, tokens, signing keys, personal and financial data), with READS or WRITES edges from map functions where you read the code.
+   - A Control node for every security control you read in source (token signing and verification, authorization checks, CSRF, input validation, rate limiting, password hashing, and so on). Put an ENFORCES edge from the Endpoint node whose request path applies it, certainty `extracted`, citing the line in the handler or helper. Never add a control you did not read.
+   - For every endpoint that is not a health, readiness or version probe: REQUIRES edges from the Endpoint to each control it needs. REQUIRES and ENFORCES use the same subject, the Endpoint, so a REQUIRES with no ENFORCES is a real control gap; list every gap in `control_gaps`.
+   - ThreatCandidate nodes per element (think STRIDE), each in `threats` with severity, CWE, the endpoints it affects, the action, the evidence a reviewer should expect, and a hint for later stages. Link threats with MITIGATED_BY to the control that would stop them or VIOLATES to an Invariant. Weaknesses that exist today are threats too; start their title with "Pre-existing:".
+   - List probe endpoints you judged low risk in `coverage.limits`.
+5. Write exactly one file, `.atlas/proposals/atlas/boa-threat-landscape-p1.json`, in the contract shape, with `feature.title` = "Threat landscape, whole application". Write nothing else.
+6. Final message: the landscape summary (threats by severity, control gaps per service, coverage: which endpoints were assessed, UNKNOWN questions), then the proposal path, then the footer line.

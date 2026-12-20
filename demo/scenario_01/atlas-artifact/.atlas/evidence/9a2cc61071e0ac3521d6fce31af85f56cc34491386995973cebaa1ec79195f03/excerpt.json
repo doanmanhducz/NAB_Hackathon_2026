@@ -1,0 +1,20 @@
+{
+ "cited": [
+  166,
+  166
+ ],
+ "excerpt": [
+  "     * @return             a list of transactions for this account.",
+  "     */",
+  "    @GetMapping(\"/transactions/{accountId}\")",
+  "    public ResponseEntity<?> getTransactions(",
+  "            @RequestHeader(\"Authorization\") String bearerToken,"
+ ],
+ "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+ "lines": [
+  164,
+  168
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java",
+ "withheld": null
+}

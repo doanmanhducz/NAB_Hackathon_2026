@@ -1,0 +1,14 @@
+{
+ "cited": [
+  18,
+  18
+ ],
+ "excerpt": null,
+ "file_sha256": "a53a2fc13e3e1117998eccffa98ebf593f73fdf13eb6f66641e8b4d9c430eb29",
+ "lines": [
+  16,
+  20
+ ],
+ "path": "kubernetes-manifests/ledger-db.yaml",
+ "withheld": "secret-bearing file or line"
+}

@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "/*",
+  " * Copyright 2020, Google LLC.",
+  " *"
+ ],
+ "file_sha256": "0a2416c3f4a0d220004733b0aa594d258920bd927365eac30fea9c18f34a8820",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/TransactionValidator.java",
+ "withheld": null
+}

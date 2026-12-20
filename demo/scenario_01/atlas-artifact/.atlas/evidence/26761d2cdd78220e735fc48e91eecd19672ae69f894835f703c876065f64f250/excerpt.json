@@ -1,0 +1,20 @@
+{
+ "cited": [
+  220,
+  220
+ ],
+ "excerpt": [
+  "        if any(f not in req for f in fields):",
+  "            raise UserWarning('missing required field(s)')",
+  "        if any(not bool(req[f] or req[f].strip()) for f in fields):",
+  "            raise UserWarning('missing value for input field(s)')",
+  ""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  218,
+  222
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

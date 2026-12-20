@@ -1,0 +1,20 @@
+{
+ "cited": [
+  61,
+  61
+ ],
+ "excerpt": [
+  "                    (RSAPublicKey) kf.generatePublic(keySpecX509);",
+  "            // Initialize JWT verifier.",
+  "            Algorithm algorithm = Algorithm.RSA256(publicKey, null);",
+  "            return JWT.require(algorithm).build();",
+  "        } catch (IOException"
+ ],
+ "file_sha256": "cad9e2082aacc5388d5a886b473b523ba05b3793b32b33ded353f7c460d2fdad",
+ "lines": [
+  59,
+  63
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/JWTVerifierGenerator.java",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  94,
+  94
+ ],
+ "excerpt": [
+  "",
+  "    @app.route(\"/contacts/<username>\", methods=[\"POST\"])",
+  "    def add_contact(username):",
+  "        \"\"\"Add a new favorite account to user's contacts list",
+  ""
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  92,
+  96
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  133,
+  133
+ ],
+ "excerpt": [
+  "            # get contacts",
+  "            ApiCall(display_name=CONTACTS_NAME,",
+  "                    api_request=ApiRequest(url=f'{app.config[\"CONTACTS_URI\"]}/{username}',",
+  "                                           headers=hed,",
+  "                                           timeout=app.config['BACKEND_TIMEOUT']),"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  131,
+  135
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

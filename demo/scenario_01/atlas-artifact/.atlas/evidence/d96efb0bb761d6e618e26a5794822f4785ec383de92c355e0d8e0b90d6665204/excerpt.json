@@ -1,0 +1,20 @@
+{
+ "cited": [
+  134,
+  134
+ ],
+ "excerpt": [
+  "            # Add contact_data to database",
+  "            app.logger.debug(\"Adding new contact to the database.\")",
+  "            contacts_db.add_contact(contact_data)",
+  "            app.logger.info(\"Successfully added new contact.\")",
+  "            return jsonify({}), 201"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  132,
+  136
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

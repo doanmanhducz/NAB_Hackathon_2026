@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "# Copyright 2019 Google LLC",
+  "#",
+  "# Licensed under the Apache License, Version 2.0 (the \"License\");"
+ ],
+ "file_sha256": "8e77e832eb099b23a9d02cffb651eab1b70dd80da64ecf41d23b146756135548",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/accounts/userservice/__init__.py",
+ "withheld": null
+}

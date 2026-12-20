@@ -1,0 +1,20 @@
+{
+ "cited": [
+  151,
+  151
+ ],
+ "excerpt": [
+  "            return \"failed to add contact\", 500",
+  "",
+  "    def _validate_new_contact(req):",
+  "        \"\"\"Check that this new contact request has valid fields\"\"\"",
+  "        app.logger.debug(\"validating add contact request: %s\", str(req))"
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  149,
+  153
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

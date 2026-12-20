@@ -1,0 +1,45 @@
+{
+ "change": "security layer (threat landscape, whole application) from proposal boa-threat-landscape-p1",
+ "worker": "atlas (/atlas command, Claude Code 2.1.353, claude-sonnet-5-5, effort medium)",
+ "run": {
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.981,
+  "seconds": 258,
+  "turns": 37,
+  "note": "proposal written; the session then hit the account usage limit before its final summary message"
+ },
+ "checks": {
+  "evidence": {
+   "extracted": 136,
+   "citations_ok": 136,
+   "bad": []
+  },
+  "coverage": {
+   "non_probe_endpoints": 18,
+   "non_probe_assessed": 18,
+   "non_probe_with_requires": 18,
+   "non_probe_in_a_threat": 16,
+   "probes": 15,
+   "probes_assessed_or_listed": 15,
+   "services_reached": [
+    "balancereader",
+    "contacts",
+    "frontend",
+    "ledgerwriter",
+    "transactionhistory",
+    "userservice"
+   ],
+   "threats_unlinked": [
+    "boa:thr:client-txn-id",
+    "boa:thr:csrf-key-fallback",
+    "boa:thr:malformed-input",
+    "boa:thr:message-reflection",
+    "boa:thr:no-audit",
+    "boa:thr:pii-at-rest",
+    "boa:thr:pii-logs",
+    "boa:thr:user-enumeration",
+    "boa:thr:weak-password"
+   ]
+  }
+ }
+}

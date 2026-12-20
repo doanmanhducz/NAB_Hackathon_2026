@@ -1,0 +1,20 @@
+{
+ "cited": [
+  59,
+  59
+ ],
+ "excerpt": [
+  "        return app.config[\"VERSION\"], 200",
+  "",
+  "    @app.route(\"/ready\", methods=[\"GET\"])",
+  "    def ready():",
+  "        \"\"\"Readiness probe.\"\"\""
+ ],
+ "file_sha256": "d8db9fcd04efb5c10fa05d52bd5a8cd19a091fff28eb6c647ac338d9ea1a169c",
+ "lines": [
+  57,
+  61
+ ],
+ "path": "src/accounts/contacts/contacts.py",
+ "withheld": null
+}

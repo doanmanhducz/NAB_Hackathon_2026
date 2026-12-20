@@ -1,0 +1,20 @@
+{
+ "cited": [
+  154,
+  154
+ ],
+ "excerpt": [
+  "     * @return the transaction id as a long or -1 if no transactions exist",
+  "     */",
+  "    private long getLatestTransactionId() {",
+  "        Long latestId = dbRepo.latestTransactionId();",
+  "        if (latestId == null) {"
+ ],
+ "file_sha256": "d1a2141d3e9d10d3a4d575cbc4278cbefbd4566a088066ec034f523acf38198b",
+ "lines": [
+  152,
+  156
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/LedgerReader.java",
+ "withheld": null
+}

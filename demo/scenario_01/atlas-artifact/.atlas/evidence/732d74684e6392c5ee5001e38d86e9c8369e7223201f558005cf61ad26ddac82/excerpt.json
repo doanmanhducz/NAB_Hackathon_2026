@@ -1,0 +1,20 @@
+{
+ "cited": [
+  80,
+  80
+ ],
+ "excerpt": [
+  "     * @return the StackdriverMeterRegistry with configuration",
+  "     */",
+  "    @Bean",
+  "    public static StackdriverMeterRegistry stackdriver() {",
+  ""
+ ],
+ "file_sha256": "64b1ed0dcf15bc6ff12b90e5325a89adc429a08292821bf8e83d9a971722169a",
+ "lines": [
+  78,
+  82
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryApplication.java",
+ "withheld": null
+}

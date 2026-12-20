@@ -1,0 +1,20 @@
+{
+ "cited": [
+  652,
+  652
+ ],
+ "excerpt": [
+  "",
+  "    @app.route(\"/signup\", methods=['GET'])",
+  "    def signup_page():",
+  "        \"\"\"",
+  "        Renders signup page. Redirects to /login if token is not valid"
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  650,
+  654
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

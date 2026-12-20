@@ -1,0 +1,461 @@
+{
+ "derived": true,
+ "revision": "boa-f86183a-c2",
+ "threats": [
+  {
+   "action": "Remove the key pair from the repo (extras/jwt/jwt-secret.yaml, and check the iac and cloudsql copies), generate per deployment, rotate anything deployed with it",
+   "affects": [
+    "boa:ep:balancereader:GET:/balances/{accountId}",
+    "boa:ep:transactionhistory:GET:/transactions/{accountId}",
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:contacts:GET:/contacts/{username}",
+    "boa:ep:contacts:POST:/contacts/{username}",
+    "boa:ep:frontend:GET:/home",
+    "boa:ep:frontend:POST:/payment"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-321",
+   "evidence_expected": "Secret scan is clean; a token signed with the old key gets 401",
+   "id": "boa:thr:committed-jwt-key",
+   "later_stage_hint": "Add secret scanning to CI",
+   "mitigated_by": [],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: committed JWT signing key lets anyone forge any customer",
+   "violates": [
+    "boa:inv:authentic-identity"
+   ]
+  },
+  {
+   "action": "Use a secret manager and unique passwords (ledger-db.yaml:18, accounts-db.yaml:19); restrict DB reachability",
+   "affects": [
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:userservice:POST:/users",
+    "boa:ep:contacts:POST:/contacts/{username}"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-798",
+   "evidence_expected": "No literal password in manifests; other pods cannot connect",
+   "id": "boa:thr:default-db-creds",
+   "later_stage_hint": "Manifest scan",
+   "mitigated_by": [],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: weak database passwords committed in manifests",
+   "violates": [
+    "boa:inv:owner-only"
+   ]
+  },
+  {
+   "action": "Issue a code exchanged for a scoped, audience-bound token; record consent per user and client; check client_id on /consent",
+   "affects": [
+    "boa:ep:frontend:GET:/consent",
+    "boa:ep:frontend:POST:/consent",
+    "boa:ep:frontend:GET:/login"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-522",
+   "evidence_expected": "Client token is rejected by ledgerwriter; consent of one user is not reused",
+   "id": "boa:thr:oauth-full-token",
+   "later_stage_hint": "OAuth flow tests",
+   "mitigated_by": [
+    "boa:ctl:required:scoped-consent"
+   ],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: OAuth client receives the full session JWT; consent is an unbound cookie",
+   "violates": []
+  },
+  {
+   "action": "Check and write atomically in the ledger database",
+   "affects": [
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:frontend:POST:/payment"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-367",
+   "evidence_expected": "Parallel payments exceeding the balance yield only covered successes",
+   "id": "boa:thr:overdraft-race",
+   "later_stage_hint": "Concurrency test with several writer replicas",
+   "mitigated_by": [
+    "boa:ctl:required:atomic-funds"
+   ],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: concurrent payments can pass the same balance check",
+   "violates": [
+    "boa:inv:funds-covered"
+   ]
+  },
+  {
+   "action": "Terminate TLS at the edge, set SCHEME=https, add HSTS",
+   "affects": [
+    "boa:ep:frontend:POST:/login",
+    "boa:ep:frontend:POST:/signup",
+    "boa:ep:frontend:GET:/home",
+    "boa:ep:frontend:POST:/payment"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-319",
+   "evidence_expected": "HTTP redirects to HTTPS; token cookie has Secure",
+   "id": "boa:thr:plaintext-http",
+   "later_stage_hint": "Deployment check",
+   "mitigated_by": [
+    "boa:ctl:required:tls"
+   ],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: public frontend serves credentials, SSN and session over HTTP",
+   "violates": []
+  },
+  {
+   "action": "Require a trusted funding source or restrict deposits; require the local recipient to be the caller for external-source credits",
+   "affects": [
+    "boa:ep:frontend:POST:/deposit",
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-345",
+   "evidence_expected": "External-source credit to another account is rejected",
+   "id": "boa:thr:unbacked-credit",
+   "later_stage_hint": "See question Q1",
+   "mitigated_by": [
+    "boa:ctl:required:external-funding-authz"
+   ],
+   "severity": "HIGH",
+   "status": "candidate",
+   "title": "Pre-existing: a signed-in customer can credit accounts from an unverified external source",
+   "violates": [
+    "boa:inv:money-backed"
+   ]
+  },
+  {
+   "action": "Add pre-session CSRF tokens and Origin checks",
+   "affects": [
+    "boa:ep:frontend:POST:/login",
+    "boa:ep:frontend:POST:/signup",
+    "boa:ep:frontend:POST:/logout"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-352",
+   "evidence_expected": "Cross-origin form post is rejected",
+   "id": "boa:thr:auth-csrf",
+   "later_stage_hint": "DAST",
+   "mitigated_by": [
+    "boa:ctl:fe-csrf"
+   ],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: login, signup and logout have no CSRF check",
+   "violates": []
+  },
+  {
+   "action": "Disable demo data and prefill outside demos (config.yaml:39-42, login.html:73)",
+   "affects": [
+    "boa:ep:frontend:GET:/login",
+    "boa:ep:frontend:POST:/login"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-798",
+   "evidence_expected": "Production render has an empty password field and no seed users",
+   "id": "boa:thr:demo-creds",
+   "later_stage_hint": "Release gate",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: demo account credentials are configured and prefilled on the login page",
+   "violates": [
+    "boa:inv:owner-only"
+   ]
+  },
+  {
+   "action": "Restrict callers by network policy or mesh identity; trust XFF only from the frontend",
+   "affects": [
+    "boa:ep:userservice:POST:/login",
+    "boa:ep:userservice:POST:/users",
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-348",
+   "evidence_expected": "Foreign pod is refused",
+   "id": "boa:thr:direct-backend",
+   "later_stage_hint": "Check the iac mesh settings",
+   "mitigated_by": [
+    "boa:ctl:required:service-authn"
+   ],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: backends accept any reachable caller; X-Forwarded-For is trusted for rate limits",
+   "violates": []
+  },
+  {
+   "action": "Combine username and source for throttling, use shared state, verify the real client IP",
+   "affects": [
+    "boa:ep:userservice:POST:/login",
+    "boa:ep:frontend:POST:/login"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-645",
+   "evidence_expected": "Victim can still sign in from another source during an attack",
+   "id": "boa:thr:lockout",
+   "later_stage_hint": "Load balancer test",
+   "mitigated_by": [
+    "boa:ctl:login-ratelimit"
+   ],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: anyone can lock a known username; limiter state is per process and the IP may be shared",
+   "violates": []
+  },
+  {
+   "action": "Add structured security events with opaque actor and request references",
+   "affects": [
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:balancereader:GET:/balances/{accountId}",
+    "boa:ep:transactionhistory:GET:/transactions/{accountId}"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-778",
+   "evidence_expected": "Denied request produces an attributable event without secrets",
+   "id": "boa:thr:no-audit",
+   "later_stage_hint": "Policy question Q5",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: success and denial logs do not identify actor or account",
+   "violates": []
+  },
+  {
+   "action": "Add revocation or short lifetimes with renewal",
+   "affects": [
+    "boa:ep:frontend:POST:/logout",
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-613",
+   "evidence_expected": "Replayed token after logout is rejected",
+   "id": "boa:thr:no-revocation",
+   "later_stage_hint": "Policy question Q3",
+   "mitigated_by": [
+    "boa:ctl:required:token-revocation"
+   ],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: a copied token stays valid for up to an hour after logout",
+   "violates": []
+  },
+  {
+   "action": "Decide need for SSN; encrypt or tokenise",
+   "affects": [
+    "boa:ep:userservice:POST:/users"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-312",
+   "evidence_expected": "Stored column is not readable",
+   "id": "boa:thr:pii-at-rest",
+   "later_stage_hint": "Storage encryption was not inspected",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: SSN and PII written without application-level protection",
+   "violates": []
+  },
+  {
+   "action": "Never log request bodies (userservice.py:203, contacts.py:153, 175)",
+   "affects": [
+    "boa:ep:userservice:POST:/users",
+    "boa:ep:contacts:POST:/contacts/{username}"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-532",
+   "evidence_expected": "Debug-level test log has no password or SSN",
+   "id": "boa:thr:pii-logs",
+   "later_stage_hint": "Log lint",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: debug logging writes the whole signup form, including password and SSN",
+   "violates": []
+  },
+  {
+   "action": "Require an idempotency key, scope it to the account, enforce by a database unique constraint",
+   "affects": [
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:frontend:POST:/payment",
+    "boa:ep:frontend:POST:/deposit"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-837",
+   "evidence_expected": "Parallel same-key requests give one row",
+   "id": "boa:thr:replay",
+   "later_stage_hint": "Also scope: a global key lets one user block another",
+   "mitigated_by": [
+    "boa:ctl:required:atomic-funds"
+   ],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: duplicate transactions when uuid is absent, concurrent, after restart or on another replica",
+   "violates": [
+    "boa:inv:one-effect"
+   ]
+  },
+  {
+   "action": "Do not authorise spending from the cache; use an ordered change feed",
+   "affects": [
+    "boa:ep:balancereader:GET:/balances/{accountId}",
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-362",
+   "evidence_expected": "Out-of-order commit test keeps the balance correct",
+   "id": "boa:thr:stale-balance",
+   "later_stage_hint": "Inferred, needs a reproducing test",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: id-order polling may skip late commits, leaving a cached balance wrong",
+   "violates": [
+    "boa:inv:funds-covered"
+   ]
+  },
+  {
+   "action": "Apply a length and breached-password rule",
+   "affects": [
+    "boa:ep:userservice:POST:/users",
+    "boa:ep:frontend:POST:/signup"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-521",
+   "evidence_expected": "One-character password is rejected",
+   "id": "boa:thr:weak-password",
+   "later_stage_hint": "Policy question Q4",
+   "mitigated_by": [],
+   "severity": "MEDIUM",
+   "status": "candidate",
+   "title": "Pre-existing: any non-empty password is accepted",
+   "violates": []
+  },
+  {
+   "action": "Set frame-ancestors",
+   "affects": [
+    "boa:ep:frontend:GET:/consent"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-1021",
+   "evidence_expected": "Response header test",
+   "id": "boa:thr:clickjacking",
+   "later_stage_hint": "An ingress could already add it",
+   "mitigated_by": [
+    "boa:ctl:required:frame-protection"
+   ],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: no anti-framing header seen on consent",
+   "violates": []
+  },
+  {
+   "action": "Use a request DTO without id or timestamp",
+   "affects": [
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-915",
+   "evidence_expected": "Supplied id is ignored or rejected",
+   "id": "boa:thr:client-txn-id",
+   "later_stage_hint": "Inferred from JPA and Jackson behaviour, needs a test",
+   "mitigated_by": [],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: request may set transactionId and get success without a new row",
+   "violates": []
+  },
+  {
+   "action": "Require a random CSRF_SECRET",
+   "affects": [
+    "boa:ep:frontend:POST:/payment",
+    "boa:ep:frontend:POST:/deposit",
+    "boa:ep:frontend:POST:/consent"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-321",
+   "evidence_expected": "Startup fails without it",
+   "id": "boa:thr:csrf-key-fallback",
+   "later_stage_hint": "Exploit also needs the victim token",
+   "mitigated_by": [],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: CSRF HMAC key falls back to the public key",
+   "violates": []
+  },
+  {
+   "action": "Remove or restrict",
+   "affects": [
+    "boa:ep:frontend:GET:/whereami"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-200",
+   "evidence_expected": "Public request is denied",
+   "id": "boa:thr:diagnostics",
+   "later_stage_hint": "Question Q6",
+   "mitigated_by": [
+    "boa:ctl:required:diagnostic-restriction"
+   ],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: /whereami discloses cluster, pod and zone without authentication",
+   "violates": []
+  },
+  {
+   "action": "Validate types and nulls before use, including is_external",
+   "affects": [
+    "boa:ep:contacts:POST:/contacts/{username}",
+    "boa:ep:ledgerwriter:POST:/transactions",
+    "boa:ep:frontend:POST:/payment"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-20",
+   "evidence_expected": "Malformed requests return 400 and write nothing",
+   "id": "boa:thr:malformed-input",
+   "later_stage_hint": "Fuzz tests",
+   "mitigated_by": [],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: missing or wrongly typed fields can raise unhandled errors",
+   "violates": []
+  },
+  {
+   "action": "Use fixed message codes; return generic 500 bodies (LedgerWriterController.java:200)",
+   "affects": [
+    "boa:ep:frontend:GET:/home",
+    "boa:ep:frontend:GET:/login",
+    "boa:ep:ledgerwriter:POST:/transactions"
+   ],
+   "certainty": "extracted",
+   "cwe": "CWE-209",
+   "evidence_expected": "Arbitrary msg is not rendered",
+   "id": "boa:thr:message-reflection",
+   "later_stage_hint": "Jinja escaping assumed on by default",
+   "mitigated_by": [],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: backend error text and any msg query value are shown to users",
+   "violates": []
+  },
+  {
+   "action": "Accept the risk explicitly or make responses uniform",
+   "affects": [
+    "boa:ep:userservice:POST:/users"
+   ],
+   "certainty": "inferred",
+   "cwe": "CWE-204",
+   "evidence_expected": "Recorded decision",
+   "id": "boa:thr:user-enumeration",
+   "later_stage_hint": "Frontend shows a generic message; direct API does not",
+   "mitigated_by": [],
+   "severity": "LOW",
+   "status": "candidate",
+   "title": "Pre-existing: signup response differs for an existing username",
+   "violates": []
+  }
+ ]
+}

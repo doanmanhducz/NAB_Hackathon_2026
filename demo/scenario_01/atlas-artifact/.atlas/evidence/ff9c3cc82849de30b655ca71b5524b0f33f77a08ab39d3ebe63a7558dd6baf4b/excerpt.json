@@ -1,0 +1,18 @@
+{
+ "cited": [
+  1,
+  1
+ ],
+ "excerpt": [
+  "/*",
+  " * Copyright 2020, Google LLC.",
+  " *"
+ ],
+ "file_sha256": "6f8cabe59a4f544b74b02695d3c8de1e0c6fb126537eee0e2d1908fcfbf5267e",
+ "lines": [
+  1,
+  3
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java",
+ "withheld": null
+}

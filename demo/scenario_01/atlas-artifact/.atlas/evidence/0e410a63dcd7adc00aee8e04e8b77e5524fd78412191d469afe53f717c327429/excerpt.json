@@ -1,0 +1,20 @@
+{
+ "cited": [
+  166,
+  166
+ ],
+ "excerpt": [
+  "            // Ensure sender balance can cover transaction.",
+  "            if (transaction.getFromRoutingNum().equals(localRoutingNum)) {",
+  "                int balance = getAvailableBalance(",
+  "                        bearerToken, transaction.getFromAccountNum());",
+  "                if (balance < transaction.getAmount()) {"
+ ],
+ "file_sha256": "4195ba1b4a864df43f564e23c76a71765e7b139ab31a27700fd9bf1d62c83bb6",
+ "lines": [
+  164,
+  168
+ ],
+ "path": "src/ledger/ledgerwriter/src/main/java/anthos/samples/bankofanthos/ledgerwriter/LedgerWriterController.java",
+ "withheld": null
+}

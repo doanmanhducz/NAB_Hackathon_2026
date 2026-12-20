@@ -1,0 +1,20 @@
+{
+ "cited": [
+  28,
+  28
+ ],
+ "excerpt": [
+  "CREATE INDEX ON TRANSACTIONS (TO_ACCT, TO_ROUTE, TIMESTAMP);",
+  "-- append only ledger; prevent updates or deletes",
+  "CREATE RULE PREVENT_UPDATE AS",
+  "  ON UPDATE TO TRANSACTIONS",
+  "  DO INSTEAD NOTHING;"
+ ],
+ "file_sha256": "d1e57ef998c527afa65063128d4b988b59e8640e851ad14deb43d2b0f2c42589",
+ "lines": [
+  26,
+  30
+ ],
+ "path": "src/ledger/ledger-db/initdb/0_init_tables.sql",
+ "withheld": null
+}

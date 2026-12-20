@@ -1,0 +1,20 @@
+{
+ "cited": [
+  175,
+  175
+ ],
+ "excerpt": [
+  "        }",
+  "        try {",
+  "            DecodedJWT jwt = verifier.verify(bearerToken);",
+  "            // Check that the authenticated user can access this account.",
+  "            if (!accountId.equals(jwt.getClaim(\"acct\").asString())) {"
+ ],
+ "file_sha256": "61e11339b3ac9a086ab9afb788873aa05bfc14002c3105f0719c876340ac87f2",
+ "lines": [
+  173,
+  177
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/TransactionHistoryController.java",
+ "withheld": null
+}

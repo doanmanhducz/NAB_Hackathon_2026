@@ -1,0 +1,20 @@
+{
+ "cited": [
+  30,
+  30
+ ],
+ "excerpt": [
+  "    \"\"\"",
+  "",
+  "    def __init__(self, uri, logger=logging):",
+  "        self.engine = create_engine(uri)",
+  "        self.logger = logger"
+ ],
+ "file_sha256": "a494a37e2f8f59331ff0284d9bfdd5bac69de9e2d21e0e02bcac59364ef67f58",
+ "lines": [
+  28,
+  32
+ ],
+ "path": "src/accounts/userservice/db.py",
+ "withheld": null
+}

@@ -1,0 +1,20 @@
+{
+ "cited": [
+  266,
+  266
+ ],
+ "excerpt": [
+  "            # Validate the password",
+  "            app.logger.debug('Validating the password.')",
+  "            if not bcrypt.checkpw(password.encode('utf-8'), user['passhash']):",
+  "                raise PermissionError('invalid username or password')",
+  ""
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  264,
+  268
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

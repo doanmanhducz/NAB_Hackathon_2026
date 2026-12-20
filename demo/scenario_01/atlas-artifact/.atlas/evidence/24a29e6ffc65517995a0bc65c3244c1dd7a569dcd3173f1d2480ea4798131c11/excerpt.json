@@ -1,0 +1,20 @@
+{
+ "cited": [
+  44,
+  44
+ ],
+ "excerpt": [
+  "        LogManager.getLogger(JWTVerifierGenerator.class);",
+  "",
+  "    @Bean (name = \"verifier\")",
+  "    public JWTVerifier generateJWTVerifier(",
+  "            @Value(\"${PUB_KEY_PATH}\") final String publicKeyPath) {"
+ ],
+ "file_sha256": "6f8cabe59a4f544b74b02695d3c8de1e0c6fb126537eee0e2d1908fcfbf5267e",
+ "lines": [
+  42,
+  46
+ ],
+ "path": "src/ledger/balancereader/src/main/java/anthos/samples/bankofanthos/balancereader/JWTVerifierGenerator.java",
+ "withheld": null
+}

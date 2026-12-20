@@ -1,0 +1,20 @@
+{
+ "cited": [
+  452,
+  452
+ ],
+ "excerpt": [
+  "                               state=state)",
+  "",
+  "    @app.route('/login', methods=['POST'])",
+  "    def login():",
+  "        \"\"\""
+ ],
+ "file_sha256": "002e2c70339ab56bbf1369edf499c2265561f1f1bcad962bb5ead1ae9ed081ae",
+ "lines": [
+  450,
+  454
+ ],
+ "path": "src/frontend/frontend.py",
+ "withheld": null
+}

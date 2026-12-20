@@ -1,0 +1,20 @@
+{
+ "cited": [
+  63,
+  63
+ ],
+ "excerpt": [
+  "    private static final double CENTS_PER_DOLLAR = 100.0;",
+  "",
+  "    public long getTransactionId() {",
+  "        return transactionId;",
+  "    }"
+ ],
+ "file_sha256": "d514615c5447ce718ee6d0c2aba7dcc3154b562c8bbd07d0466e25df44a2996b",
+ "lines": [
+  61,
+  65
+ ],
+ "path": "src/ledger/transactionhistory/src/main/java/anthos/samples/bankofanthos/transactionhistory/Transaction.java",
+ "withheld": null
+}

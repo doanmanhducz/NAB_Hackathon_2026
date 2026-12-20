@@ -1,0 +1,20 @@
+{
+ "cited": [
+  258,
+  258
+ ],
+ "excerpt": [
+  "        try:",
+  "            app.logger.debug('Getting the user data.')",
+  "            user = users_db.get_user(username)",
+  "            if user is None:",
+  "                # Run bcrypt against a dummy hash to avoid timing-based enumeration"
+ ],
+ "file_sha256": "d3dec16437bb8764f1ec12ebb78b49eec7dfe4fdb986fa5937111881f61a7c52",
+ "lines": [
+  256,
+  260
+ ],
+ "path": "src/accounts/userservice/userservice.py",
+ "withheld": null
+}

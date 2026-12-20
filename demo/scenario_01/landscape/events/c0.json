@@ -1,0 +1,5 @@
+{"change": "code baseline: structure extracted by atlas.py (teammate mapper, commit 8639238) and converted to repository conventions",
+ "approved_by": "UNAPPROVED (demo single writer; owner decision D07 open)",
+ "events": [{"type": "source_scanned", "detail": {"tool": "atlas.py 8639238 (Python ast, SpringMap.java on OpenJDK 26)", "scope": "src/ledger, src/accounts, src/frontend; 3 .js files removed (no React parser)", "model": "none"}},
+            {"type": "converted", "detail": {"tool": "code_to_revision.py", "changes": "namespace boa, IDs without whitespace, readable edge IDs, test files dropped, Service nodes from layout"}},
+            {"type": "revision_published", "detail": {"from": null, "to": "boa-f86183a-c0"}}]}
