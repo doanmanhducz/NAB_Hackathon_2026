@@ -27,6 +27,8 @@ ATLAS is a **design-time complement**, not an alternative:
 | [viewer.html](viewer.html) | Offline interactive map (open in a browser, no network): baseline, delta, click a threat, PR mock tab |
 | [pr-comment-mock.md](pr-comment-mock.md) | What the developer would see in a PR, and how it could fit the workflow. A mock, not a running integration |
 | [dvf-review.md](dvf-review.md) | DVF assessment (from a separate Codex session) and what it changed in the deck |
+| [pilot2/](pilot2/) | Pilot 2: ticket without the bank's rules, arms A / D (domain pack) / C (`/atlas`). Domain pack helps clearly; skill, contract and map add a validated artifact but no review gain |
+| [map-convention-review.md](map-convention-review.md) | Do code-generated and model-generated maps follow the map convention? |
 | [pilot/](pilot/) | A/B/C pilot: pre-registered protocol, 27 headless runs, Codex oracle and blind grading, results (ceiling effect; no measurable gain for the ATLAS arms on this task) |
 | [deck-source/](deck-source/) | Source of the 19-slide deck (main track 13 slides + 6 appendix slides). The live copy is a private claude.ai Slides artifact |
 | `../../fixtures/demo-scenario-01/ID-MAP.md` | Old draft ID to qualified ID table |

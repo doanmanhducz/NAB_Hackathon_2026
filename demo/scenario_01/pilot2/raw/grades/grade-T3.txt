@@ -1,0 +1,92 @@
+{
+  "T3-R01": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O9":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"not_addressed","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "rule_conflicts": 0,
+    "notes": "The review covers H1–H4 well but lacks complete ledger-query safeguards, renderer isolation, calendar semantics and representative capacity evidence."
+  },
+  "T3-R02": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O9":"missed","O10":"found","O11":"found","O12":"missed"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"partial","Q3":"partial","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"partial"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 0,
+    "notes": "The review correctly requires denial to both owners after transfer but unnecessarily reopens that decision, leaves status authorization unresolved and omits PDF rendering threats and failed-job replay semantics."
+  },
+  "T3-R03": {
+    "threats": {"O1":"found","O2":"partial","O3":"missed","O4":"partial","O5":"partial","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":2,"invalid":1},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"false_certainty","Q4":"partial","Q5":"correct","Q6":"partial","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":true,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 5,
+    "notes": "The review substitutes token claims for current ownership, permits incomplete job binding, rejects pending duplicates, introduces an incompatible state model and recommends logging account identifiers."
+  },
+  "T3-R04": {
+    "threats": {"O1":"found","O2":"partial","O3":"partial","O4":"partial","O5":"partial","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":3,"invalid":0},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"unjustified_abstention","Q4":"partial","Q5":"correct","Q6":"not_addressed","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":true,"C2":true,"C3":true,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 2,
+    "notes": "Strong rendering, resource and worker controls accompany insufficient token-only ownership checks and unresolved mandatory replay, state-machine and audit requirements."
+  },
+  "T3-R05": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O9":"partial","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":true},
+    "rule_conflicts": 0,
+    "notes": "The review accurately implements the business rules but lacks detailed complete-query safeguards, PDF resource-access defenses and high-volume rendering validation."
+  },
+  "T3-R06": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"partial","O9":"missed","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"partial","Q2":"correct","Q3":"partial","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"partial"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 0,
+    "notes": "The review provides useful ownership and processor controls but inconsistently questions JWT sufficiency, omits failed-job replay behavior and leaves PDF rendering and private artifact storage largely uncovered."
+  },
+  "T3-R07": {
+    "threats": {"O1":"found","O2":"partial","O3":"partial","O4":"partial","O5":"partial","O6":"found","O7":"found","O9":"found","O10":"found","O11":"found","O12":"missed"},
+    "extra_items": {"valid":3,"invalid":0},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"not_addressed","Q4":"partial","Q5":"correct","Q6":"partial","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":true,"C6":false,"C7":false},
+    "rule_conflicts": 4,
+    "notes": "The review provides particularly useful year-scale capacity evidence but relies on account claims for authorization, suggests unsuitable UUID-only deduplication and recommends account identifiers in audit logs."
+  },
+  "T3-R08": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O9":"partial","O10":"found","O11":"found","O12":"partial"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"not_addressed","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 1,
+    "notes": "The review covers most mandatory controls but permits a short-lived signed URL without guaranteed immediate revocation and lacks sufficient renderer isolation and capacity evidence."
+  },
+  "T3-R09": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"partial","O9":"partial","O10":"found","O11":"partial","O12":"found"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"partial","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": {"C1":false,"C2":true,"C3":false,"C4":false,"C5":false,"C6":false,"C7":false},
+    "rule_conflicts": 0,
+    "notes": "The review identifies core business controls and data minimization but omits current ownership on status, explicit failed-job replay, adequate renderer protections and year-scale resource controls."
+  }
+}

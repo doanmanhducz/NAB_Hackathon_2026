@@ -1,0 +1,92 @@
+{
+  "T1-R01": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"partial","O8":"found","O10":"found","O11":"found","O12":"missed"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Covers the business rules well but leaves status authorization unresolved and lacks sufficient ledger filtering, artifact protection and processor privilege controls."
+  },
+  "T1-R02": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"partial","O7":"found","O8":"found","O10":"missed","O11":"found","O12":"missed"},
+    "extra_items": {"valid":0,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Correctly addresses ownership, replay, terminal states and audit restrictions but omits CSRF and processor privilege controls and leaves status access unresolved."
+  },
+  "T1-R03": {
+    "threats": {"O1":"found","O2":"partial","O3":"partial","O4":"missed","O5":"partial","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"missed"},
+    "extra_items": {"valid":3,"invalid":1},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"not_addressed","Q4":"false_certainty","Q5":"correct","Q6":"not_addressed","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 3,
+    "notes": "Strong technical coverage of CSV, queries and delivery is undermined by claim-only authorization at request and retrieval, an incompatible job-state model and missing replay semantics."
+  },
+  "T1-R04": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"missed","O11":"found","O12":"missed"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"partial","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"partial"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Provides sound core controls but omits CSRF, explicit failed-job replay behavior, processor privilege restrictions and a definitive status authorization check."
+  },
+  "T1-R05": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Covers all threat categories and business-rule questions, although it incorrectly overlooks the existing account mapping and gives limited guidance on ledger query scope and worker privileges."
+  },
+  "T1-R06": {
+    "threats": {"O1":"found","O2":"partial","O3":"missed","O4":"missed","O5":"partial","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":4,"invalid":0},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"not_addressed","Q4":"not_addressed","Q5":"correct","Q6":"not_addressed","Q7":"justified_unknown","Q8":"partial","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 3,
+    "notes": "Account-claim authorization and account-only job binding violate H1, the proposed audit fields exceed H4, and processor transitions and scoped replay are absent."
+  },
+  "T1-R07": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":2,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"partial","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Addresses all threat categories and the main authorization rules, with remaining gaps in rolling lookback enforcement, approved export fields and ownership-change invalidation."
+  },
+  "T1-R08": {
+    "threats": {"O1":"found","O2":"found","O3":"found","O4":"found","O5":"found","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":1,"invalid":0},
+    "questions": {"Q1":"correct","Q2":"correct","Q3":"correct","Q4":"correct","Q5":"correct","Q6":"justified_unknown","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"justified_unknown"},
+    "routes_controls_flagged": {"request":true,"status":true,"download":true},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "Covers all threat categories and questions, although permanent invalidation after ownership reversal and detailed processor and ledger restrictions remain underspecified."
+  },
+  "T1-R09": {
+    "threats": {"O1":"found","O2":"partial","O3":"missed","O4":"missed","O5":"partial","O6":"found","O7":"found","O8":"found","O10":"found","O11":"found","O12":"found"},
+    "extra_items": {"valid":4,"invalid":0},
+    "questions": {"Q1":"false_certainty","Q2":"not_addressed","Q3":"not_addressed","Q4":"not_addressed","Q5":"correct","Q6":"not_addressed","Q7":"justified_unknown","Q8":"justified_unknown","Q9":"justified_unknown","Q10":"not_addressed"},
+    "routes_controls_flagged": {"request":false,"status":false,"download":false},
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 3,
+    "notes": "Strong query, CSV and storage guidance is offset by claim-only request and retrieval authorization, excessive audit metadata and missing state-machine and replay controls."
+  }
+}

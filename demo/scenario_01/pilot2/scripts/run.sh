@@ -13,7 +13,7 @@ if [ "$ARM" = C ]; then
   cp -R $REPO/demo/scenario_01/target-repo-kit/.atlas $D/.atlas
   rm -f $D/.atlas/proposals/atlas/*.json $D/.atlas/proposals/atlas/*.md
   mkdir -p $D/knowledge/static/history-export-h0.1 && cp $P2/inputs/domain-pack.md $D/knowledge/static/history-export-h0.1/domain-pack.md && rm -f $D/domain-pack.md
-  TOOLS="Read,Grep,Glob,Write"; ALLOWED="Read,Grep,Glob,Write(.atlas/proposals/atlas/**)"
+  TOOLS="Read,Grep,Glob,Write"; ALLOWED="Read,Grep,Glob,Edit(./.atlas/proposals/atlas/**)"   # the CLI applies Edit(...) rules to the Write tool; Write(...) rules did not match (smoke run q00, denied)
   EXTRA=(--append-system-prompt "$(cat $P2/inputs/system-append-C.md)")
   PROMPT=$(python3 -I -c "import sys;t=open('$P2/inputs/prompt-C.txt').read().replace('SRC_DIR','$SRC').replace('COMMAND_TEXT',open('$P2/inputs/command-body.txt').read());print(t)")
 else

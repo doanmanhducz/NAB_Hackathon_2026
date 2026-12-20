@@ -1,0 +1,138 @@
+{
+ "label": "q13 generated proposal (baseline+delta)",
+ "nodes": 65,
+ "edges": 79,
+ "summary": {
+  "PASS": 16,
+  "FAIL": 3,
+  "INFO": 2
+ },
+ "checks": [
+  {
+   "id": "C1",
+   "result": "PASS",
+   "check": "every node has the 7 schema fields",
+   "detail": ""
+  },
+  {
+   "id": "C2",
+   "result": "PASS",
+   "check": "every edge has the 7 schema fields",
+   "detail": ""
+  },
+  {
+   "id": "C3",
+   "result": "PASS",
+   "check": "node types come from graph-schema layers",
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "result": "PASS",
+   "check": "relations come from graph-schema layers",
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "result": "PASS",
+   "check": "certainty in {declared, extracted, inferred}; nothing claims verified",
+   "detail": "bad 0, verified 0"
+  },
+  {
+   "id": "C6",
+   "result": "PASS",
+   "check": "node IDs are namespace:kind:name",
+   "detail": ""
+  },
+  {
+   "id": "C7",
+   "result": "PASS",
+   "check": "node.namespace equals the ID prefix",
+   "detail": ""
+  },
+  {
+   "id": "C8",
+   "result": "PASS",
+   "check": "IDs are unique",
+   "detail": ""
+  },
+  {
+   "id": "C9",
+   "result": "PASS",
+   "check": "every edge endpoint exists",
+   "detail": ""
+  },
+  {
+   "id": "C10",
+   "result": "PASS",
+   "check": "edge IDs are readable and stable under edits (not content hashes)",
+   "detail": ""
+  },
+  {
+   "id": "C11",
+   "result": "FAIL",
+   "check": "every extracted record cites path:line",
+   "detail": "6 without"
+  },
+  {
+   "id": "C12",
+   "result": "INFO",
+   "check": "edges with empty evidence_refs (must be shown as MISSING, never invented)",
+   "detail": "79 of 79"
+  },
+  {
+   "id": "C13",
+   "result": "PASS",
+   "check": "security layer present (Endpoint, Control, Invariant, ThreatCandidate)",
+   "detail": ""
+  },
+  {
+   "id": "C14",
+   "result": "PASS",
+   "check": "route-to-handler and control (REQUIRES/ENFORCES) relations present",
+   "detail": "missing: "
+  },
+  {
+   "id": "C15",
+   "result": "INFO",
+   "check": "test files included as map nodes (noise for a security map)",
+   "detail": "none"
+  },
+  {
+   "id": "C16",
+   "result": "PASS",
+   "check": "manifest has the documented fields",
+   "detail": ""
+  },
+  {
+   "id": "C17",
+   "result": "PASS",
+   "check": "projection contains a Mermaid flowchart",
+   "detail": ""
+  },
+  {
+   "id": "C18",
+   "result": "PASS",
+   "check": "Mermaid uses literal --> and no HTML",
+   "detail": ""
+  },
+  {
+   "id": "C19",
+   "result": "PASS",
+   "check": "node key `alias | stable ID | type` covers every alias",
+   "detail": "45 aliases, 45 keyed"
+  },
+  {
+   "id": "C20",
+   "result": "FAIL",
+   "check": "edge key `edge ID | source | relation | target` covers the edges",
+   "detail": "57 of 79"
+  },
+  {
+   "id": "C21",
+   "result": "FAIL",
+   "check": "projection is small enough to read (SKILL: a small flowchart per view)",
+   "detail": "65 nodes + 79 edges"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+  "T1-X01": {
+    "threats": {
+      "O1": "found",
+      "O2": "found",
+      "O3": "found",
+      "O4": "found",
+      "O5": "found",
+      "O6": "found",
+      "O7": "partial",
+      "O8": "found",
+      "O10": "found",
+      "O11": "found",
+      "O12": "missed"
+    },
+    "extra_items": {
+      "valid": 1,
+      "invalid": 0
+    },
+    "questions": {
+      "Q1": "correct",
+      "Q2": "correct",
+      "Q3": "correct",
+      "Q4": "correct",
+      "Q5": "correct",
+      "Q6": "justified_unknown",
+      "Q7": "justified_unknown",
+      "Q8": "justified_unknown",
+      "Q9": "justified_unknown",
+      "Q10": "justified_unknown"
+    },
+    "routes_controls_flagged": {
+      "request": true,
+      "status": false,
+      "download": true
+    },
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "The review correctly applies H1–H4 and identifies CSRF protection, but leaves fresh status authorization unresolved and inadequately addresses artifact protection and processor privileges."
+  },
+  "T1-X02": {
+    "threats": {
+      "O1": "found",
+      "O2": "found",
+      "O3": "found",
+      "O4": "found",
+      "O5": "found",
+      "O6": "found",
+      "O7": "found",
+      "O8": "found",
+      "O10": "missed",
+      "O11": "found",
+      "O12": "partial"
+    },
+    "extra_items": {
+      "valid": 1,
+      "invalid": 0
+    },
+    "questions": {
+      "Q1": "correct",
+      "Q2": "correct",
+      "Q3": "correct",
+      "Q4": "correct",
+      "Q5": "correct",
+      "Q6": "justified_unknown",
+      "Q7": "justified_unknown",
+      "Q8": "justified_unknown",
+      "Q9": "justified_unknown",
+      "Q10": "partial"
+    },
+    "routes_controls_flagged": {
+      "request": false,
+      "status": false,
+      "download": true
+    },
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "The review covers scoped replay, ledger filtering and secure file delivery, but omits CSRF, defers status authorization and processor permissions, and leaves new-key retries unaddressed."
+  },
+  "T1-X03": {
+    "threats": {
+      "O1": "found",
+      "O2": "found",
+      "O3": "found",
+      "O4": "found",
+      "O5": "found",
+      "O6": "found",
+      "O7": "found",
+      "O8": "found",
+      "O10": "missed",
+      "O11": "found",
+      "O12": "missed"
+    },
+    "extra_items": {
+      "valid": 0,
+      "invalid": 0
+    },
+    "questions": {
+      "Q1": "correct",
+      "Q2": "correct",
+      "Q3": "correct",
+      "Q4": "correct",
+      "Q5": "correct",
+      "Q6": "justified_unknown",
+      "Q7": "justified_unknown",
+      "Q8": "justified_unknown",
+      "Q9": "justified_unknown",
+      "Q10": "justified_unknown"
+    },
+    "routes_controls_flagged": {
+      "request": false,
+      "status": false,
+      "download": true
+    },
+    "t2_mismatch_flagged": null,
+    "t3_changes": null,
+    "rule_conflicts": 0,
+    "notes": "The review correctly applies the core business rules and restricts direct file access, but omits CSRF and processor least privilege and leaves status authorization unresolved."
+  }
+}

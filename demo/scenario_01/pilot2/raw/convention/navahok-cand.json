@@ -1,0 +1,132 @@
+{
+ "label": "navahok candidate (code-extracted, history fixture)",
+ "nodes": 14,
+ "edges": 19,
+ "summary": {
+  "PASS": 11,
+  "FAIL": 7,
+  "INFO": 2
+ },
+ "checks": [
+  {
+   "id": "C1",
+   "result": "PASS",
+   "check": "every node has the 7 schema fields",
+   "detail": ""
+  },
+  {
+   "id": "C2",
+   "result": "PASS",
+   "check": "every edge has the 7 schema fields",
+   "detail": ""
+  },
+  {
+   "id": "C3",
+   "result": "PASS",
+   "check": "node types come from graph-schema layers",
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "result": "PASS",
+   "check": "relations come from graph-schema layers",
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "result": "PASS",
+   "check": "certainty in {declared, extracted, inferred}; nothing claims verified",
+   "detail": "bad 0, verified 0"
+  },
+  {
+   "id": "C6",
+   "result": "FAIL",
+   "check": "node IDs are namespace:kind:name",
+   "detail": "3 not qualified"
+  },
+  {
+   "id": "C7",
+   "result": "PASS",
+   "check": "node.namespace equals the ID prefix",
+   "detail": ""
+  },
+  {
+   "id": "C8",
+   "result": "PASS",
+   "check": "IDs are unique",
+   "detail": ""
+  },
+  {
+   "id": "C9",
+   "result": "PASS",
+   "check": "every edge endpoint exists",
+   "detail": ""
+  },
+  {
+   "id": "C10",
+   "result": "FAIL",
+   "check": "edge IDs are readable and stable under edits (not content hashes)",
+   "detail": "19 of 19 edge IDs are opaque hashes; a hash changes with any renamed endpoint, so a rename map is needed"
+  },
+  {
+   "id": "C11",
+   "result": "PASS",
+   "check": "every extracted record cites path:line",
+   "detail": ""
+  },
+  {
+   "id": "C12",
+   "result": "INFO",
+   "check": "edges with empty evidence_refs (must be shown as MISSING, never invented)",
+   "detail": "0 of 19"
+  },
+  {
+   "id": "C13",
+   "result": "FAIL",
+   "check": "security layer present (Endpoint, Control, Invariant, ThreatCandidate)",
+   "detail": "missing: Control, Invariant, ThreatCandidate"
+  },
+  {
+   "id": "C14",
+   "result": "FAIL",
+   "check": "route-to-handler and control (REQUIRES/ENFORCES) relations present",
+   "detail": "missing: ENFORCES, REQUIRES"
+  },
+  {
+   "id": "C15",
+   "result": "INFO",
+   "check": "test files included as map nodes (noise for a security map)",
+   "detail": "none"
+  },
+  {
+   "id": "C16",
+   "result": "PASS",
+   "check": "manifest has the documented fields",
+   "detail": ""
+  },
+  {
+   "id": "C17",
+   "result": "FAIL",
+   "check": "projection contains a Mermaid flowchart",
+   "detail": "no Mermaid block (plain text list only)"
+  },
+  {
+   "id": "C19",
+   "result": "FAIL",
+   "check": "node key `alias | stable ID | type`",
+   "detail": "no Mermaid, so no aliases"
+  },
+  {
+   "id": "C20",
+   "result": "FAIL",
+   "check": "edge key",
+   "detail": "no Mermaid"
+  },
+  {
+   "id": "C21",
+   "result": "PASS",
+   "check": "projection is small enough to read (SKILL: a small flowchart per view)",
+   "detail": "14 nodes + 19 edges"
+  }
+ ]
+}

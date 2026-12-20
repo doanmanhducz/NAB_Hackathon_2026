@@ -5,7 +5,9 @@ P, M = sys.argv[1], json.load(open(sys.argv[2]))   # manifest: {rid: {"arm":..,"
 rng = random.Random(secrets.randbits(64))
 RED = [(re.compile(r"changed_files=\[\][^\n]*"), ""), (re.compile(r"\bATLAS\b", re.I), "[TOOL]"),
        (re.compile(r"\bboa:[\w:./{}\-]+"), "[ID]"), (re.compile(r"DRAFT ONLY|execution NOT_RUN|release NOT_ASSESSED"), ""),
-       (re.compile(r"\bDEV-[ABC]\b"), "[ROLE]")]
+       (re.compile(r"\bDEV-[ABC]\b"), "[ROLE]"),
+       (re.compile(r"\.atlas/[\w./\-]*"), "[PATH]"), (re.compile(r"atlas-proposal/[\d.]+"), "[SCHEMA]"),
+       (re.compile(r"\b[\w\-]+-p1\b"), "[PROPOSAL]"), (re.compile(r"\b(?:proposal|CURRENT\.json|OUTPUT-CONTRACT)\b", re.I), "[X]")]
 key = {}
 for task in ("T1", "T2", "T3"):
     rids = [r for r, v in M.items() if v["task"] == task]; rng.shuffle(rids)
