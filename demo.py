@@ -9,7 +9,8 @@ skill = project / '.claude/skills/atlas'
 skill.mkdir(parents=True)
 for name in ('directory.py', 'portal.py'):
     shutil.copyfile(source / 'fixtures/employee_portal' / name, project / name)
-shutil.copyfile(source / 'atlas.py', skill / 'atlas.py')
+for name in ('atlas.py', 'SpringMap.java'):
+    shutil.copyfile(source / name, skill / name)
 shutil.copyfile(source / '.claude/skills/atlas/SKILL.md', skill / 'SKILL.md')
 (project / '.gitignore').write_text('.atlas/\n__pycache__/\n')
 print(project)

@@ -1,6 +1,6 @@
 # ATLAS — Map risk. Guide build.
 
-**Adaptive Threat-Led Agent System** is a hackathon prototype for reviewing software changes. It maps Python routes and function calls, then compares a proposed feature with the edited source. Separate tests check whether the feature behaves as intended.
+**Adaptive Threat-Led Agent System** is a hackathon prototype for reviewing software changes. It maps Python, Spring Boot and React source relationships, then compares a proposed feature with the edited source. Separate tests check whether the feature behaves as intended.
 
 ## Run the transaction history demo
 
@@ -17,15 +17,22 @@ This replay uses a hand-written proposal and reference implementation. Expect **
 
 For a model-generated proposal, follow the [live Scenario 01 walkthrough](demo/scenario_01/LIVE.md). With a pinned `.atlas/CURRENT.json`, `/atlas` writes only a proposal. Review it before a separate implementation session edits source.
 
-## Map a Python project
+## Map a Python, Spring Boot or React project
 
 ```sh
 python3 -I atlas.py .
 ```
 
+With the development skill installed, use `/atlas Map this project.` instead of running the command yourself. The trusted skill folder needs `SKILL.md`, `atlas.py` and `SpringMap.java` together. The mapper detects languages by extension.
+
+- **Spring Boot (Java):** requires a local JDK 17+ (`java` on PATH). The bundled helper uses the compiler parser only, not Maven, Gradle or the application. Maps top-level methods, controller mappings with a single literal path and verb, and simple field calls.
+- **React:** requires local `tree-sitter` (tested 0.26.0), `tree-sitter-javascript` (0.25.0) for JS/JSX and `tree-sitter-typescript` (0.23.2) for TS/TSX, available to `python3 -I`. Maps top-level functions, arrow functions, JSX component references and relative imports.
+- **Mixed projects:** matches root-relative `fetch` and `axios.get/post/...` calls to a unique Spring method and path, including simple path variables. `INVOKES` and Java/JS `CALLS` are inferred, not proof of runtime routing. Proxies, custom clients, aliases, dependency injection, nested scopes and dynamic mappings can produce missing or incorrect links. Run `python3 -I test_web.py` for the synthetic cross-stack check.
+- **Python:** standard library only. Existing Python demo commands are unchanged.
+
 Replace `.` with an authorized project directory. The mapper parses source without importing the application. Open the returned `map.md` for symbols, relationships and unresolved locations. The target’s `.atlas/poc/` stores a local `CURRENT.json` pointer and per-revision `manifest.json`, `graph/nodes.jsonl`, `graph/edges.jsonl` and `delta.json`. Keep `.atlas/` out of Git.
 
-Run the command again after editing source. An unchanged scan reuses the revision, **not** cached parsing: every scan rereads and reparses eligible files. Limits: 500 Python files, 1 MiB per file, 16 MiB total. Dynamic calls, framework configuration and runtime authorization can remain unresolved. A missing edge does not prove a relationship is absent.
+Run the command again after editing source. Scans reread and hash eligible files. Unchanged scans reuse the stored graph without parsing; changes trigger a full parse. Limits: 500 source files, 1 MiB per file, 16 MiB total. Dynamic calls, framework configuration and runtime authorization can remain unresolved. A missing edge does not prove a relationship is absent.
 
 ## Try a feature change with Claude Code
 
