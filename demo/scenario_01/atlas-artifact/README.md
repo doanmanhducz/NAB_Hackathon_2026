@@ -56,7 +56,9 @@ It stays a proposal until review. It is what a PR would carry.
 3. CODEOWNERS review it. This was not run in the demo: owner decisions D04 and D07 are open.
 4. On merge, the single writer publishes the next revision and replaces `CURRENT.json`. The journal and ledger record it.
 
-Rebuild this folder: `landscape/build_artifact.sh <Bank of Anthos f86183a checkout> landscape/runs/L2/boa-threat-landscape-p1.json`.
+The source it describes is the submodule `demo/scenario_01/bank-of-anthos` (pinned at `f86183a`). Every `path:line` resolves against it, and `manifest.json` `file_hashes` match it.
+
+Rebuild this folder: `git submodule update --init --depth 1 demo/scenario_01/bank-of-anthos`, then `demo/scenario_01/landscape/build_artifact.sh bank-of-anthos landscape/runs/L2/boa-threat-landscape-p1.json landscape/runs/F2/transaction-history-export-p1.json`. The script works from `demo/scenario_01`, so paths are relative to it.
 
 ## Limits
 - Static reading of one commit. Nothing was executed or tested, and reachability is not exploitability.

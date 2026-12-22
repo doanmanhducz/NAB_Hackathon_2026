@@ -1,0 +1,4 @@
+[submodule "demo/scenario_01/bank-of-anthos"]
+	path = demo/scenario_01/bank-of-anthos
+	url = https://github.com/GoogleCloudPlatform/bank-of-anthos.git
+	shallow = true

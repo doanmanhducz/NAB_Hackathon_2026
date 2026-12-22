@@ -3,7 +3,7 @@
 # usage: run.sh RUNID      (env: SRC = read-only Bank of Anthos copy, W = scratch workspace)
 set -u
 H="$(cd "$(dirname "$0")" && pwd)"
-SRC="${SRC:?set SRC to a read-only Bank of Anthos f86183a checkout}"
+SRC="${SRC:-$(cd "$(dirname "$0")/.." && pwd)/bank-of-anthos}"   # submodule pinned at f86183a; override with SRC=...
 W="${W:-${TMPDIR:-/tmp}/atlas-hybrid}"
 RUNID=$1; D=$W/runs/$RUNID; mkdir -p $D $W/streams
 cp $H/requirement-T1.md $D/requirement.md
