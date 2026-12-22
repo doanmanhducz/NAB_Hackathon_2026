@@ -7,11 +7,12 @@
 <tr><td>Code-extracted, Python mapper on Bank of Anthos</td><td>11 / 7</td><td>No routes, controls or threats. Hashed edge IDs. No diagram</td></tr>
 <tr><td>Model-written proposals, 6 runs</td><td>16 / 3 each</td><td>Diagram too large to read (61 to 66 nodes)</td></tr>
 <tr><td>Teammate’s Python history fixture</td><td>11 / 7</td><td>3 IDs unqualified. No controls or threats</td></tr>
-<tr><td>Mapper with Java support, converted (slide 14)</td><td>17 / 2</td><td>No controls or threats, which /atlas adds</td></tr>
-<tr><td>/atlas on that map, 2 runs (slide 14)</td><td>valid</td><td>New routes have no handler link</td></tr>
+<tr><td>Mapper with Java support, converted</td><td>17 / 2</td><td>No controls or threats, which /atlas adds</td></tr>
+<tr><td>/atlas on that map, export feature, 2 runs</td><td>valid</td><td>New routes have no handler link</td></tr>
+<tr><td>Published revision with threat model (slide 14)</td><td>19 / 0</td><td>None in form; content not reviewed</td></tr>
 </table>
 <div class="card blue" style="margin-top:24px"><p style="font-size:26px"><b>Best fit: both, now run end to end.</b> Code extracts files, calls and Java routes with path:line. The model and the domain pack add controls, invariants and threats. Code still cannot see Flask <code>@app.route</code> or library calls such as the token check.</p></div>
 <p class="small" style="margin-top:14px">21 checks from the schema, skill and output contract. The checker tests form, not truth.</p>
-<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>22 / 23</span></div>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>23 / 24</span></div>
 <aside>The two sides fail in opposite ways. The code mapper never invents anything and cites a line for every record, but it saw no endpoints and no security content. The model builds the security layer, but a check that only tests form cannot tell whether a link is right. The pilot maps used the hand-built baseline, because the mapper then read Python only. The teammate has since added Spring Boot. A small converter gives the output readable IDs and drops test files, which brings it to the same score as the hand-built map; the two remaining failures are the security layer that /atlas adds. The /atlas rows were checked on the proposal delta: valid, every cited line exists, but the new routes are not linked to a handler.</aside>
 </section>

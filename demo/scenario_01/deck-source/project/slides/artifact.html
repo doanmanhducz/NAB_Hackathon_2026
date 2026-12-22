@@ -1,22 +1,24 @@
 <section id="artifact" data-transition="fade">
-<p class="eyebrow">The deliverable</p>
-<h2>What /atlas leaves in the repository</h2>
-<div class="row">
-<div class="card grow" style="flex:1.1"><h3>Files, committed with the PR</h3>
-<pre style="font-size:21px;line-height:1.45;margin:12px 0 0;white-space:pre-wrap">.atlas/
-  CURRENT.json          pointer to accepted map
-  revisions/&lt;rev&gt;/
-    graph/*.jsonl        agents read this
-    MAP.md               people read this
-  proposals/atlas/
-    &lt;feature&gt;.json      written by /atlas
-    &lt;feature&gt;.md        generated from the JSON
-knowledge/static/…/domain-pack.md</pre></div>
-<div class="card blue grow"><h3>Life of a map</h3>
-<ul style="font-size:26px"><li>Developer runs <code>/atlas</code> on a feature</li><li>Proposal and its readable view go in the PR</li><li>Required check validates it, owners review</li><li>On merge, one writer publishes the next revision</li><li>The next feature starts from that revision</li></ul></div>
+<p class="eyebrow">The deliverable · committed in the repository</p>
+<h2>What ATLAS leaves in the repository</h2>
+<div class="row" style="align-items:stretch">
+<div class="card grow" style="flex:1.15"><h3>.atlas/ for Bank of Anthos, built and checked</h3>
+<pre style="font-size:19px;line-height:1.42;margin:10px 0 0;white-space:pre-wrap">CURRENT.json            → boa-f86183a-c2
+revisions/
+  c0  structure, by code
+  c1  + Flask routes, by code
+  c2  + threat model, by /atlas
+      graph/*.jsonl     agents read this
+      THREAT-MODEL.md   people read this
+      manifest · state · ledger · events
+      evidence-index    every path:line
+proposals/atlas/        the next feature, pending
+evidence/ · indexes/    excerpts, per-endpoint lookups</pre></div>
+<div class="card blue grow"><h3>Life of the map</h3>
+<ul style="font-size:24px"><li>Code maps the structure on every change</li><li><code>/atlas</code> writes the threat model as a proposal</li><li>Checks run, owners review, one writer publishes</li><li>The next feature starts from that revision</li></ul>
+<p style="font-size:22px;margin-top:12px"><b>Tried once:</b> the export feature run from c2 reused 4 existing threats and 4 existing controls, and added 9 threats and 24 gaps. $0.63. It was not cheaper than the run on the bare map ($0.42 to $0.50).</p></div>
 </div>
-<div class="card" style="margin-top:22px"><p style="font-size:26px"><b>Example, written by the model and validated:</b> 36 new nodes, 59 new edges, 8 threat candidates, 13 required controls not yet enforced, 9 open questions. Every new route is linked to the controls it must inherit.</p></div>
-<p class="small" style="margin-top:14px">Not measured yet: whether starting the next feature from a published revision saves anything.</p>
-<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>13 / 23</span></div>
-<aside>This is the actual product. The review text a developer sees on screen is secondary; the files are what a teammate or an agent picks up later. Agents read the JSON, people read the generated Markdown, which includes a flowchart and an ID key. The example is from a real run of the command, headless, and passes the validator, which checks form only: it cannot tell whether a control edge is correct. The final step, one writer publishing revisions, is a design that still needs an owner decision.</aside>
+<p class="small" style="margin-top:16px">Layout from docs/knowledge-base.md. Every manifest hash checked; a rebuild from the pinned source is byte-identical. Model-written records stay “candidate” until an owner approves them.</p>
+<div class="foot"><span>ATLAS · Scenario 01 · DRAFT · execution NOT_RUN · release NOT_ASSESSED</span><span>13 / 24</span></div>
+<aside>This is the product: a folder a team commits next to its code. Agents read the JSONL, people read the generated threat model, auditors read the manifest, journal, ledger and evidence. Three revisions show the split. The first two are built by deterministic code: structure only. The third adds the security layer, written by the model and held to rules that code checks. We tried the full life cycle once: a feature started from the published revision reused existing threat and control IDs instead of re-deriving them. It was not cheaper, and that is two runs. Owner review and the single writer are designs that still need an owner decision.</aside>
 </section>

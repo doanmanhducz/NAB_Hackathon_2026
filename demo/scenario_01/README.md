@@ -34,7 +34,7 @@ ATLAS is a **design-time complement**, not an alternative:
 | [landscape/](landscape/) | How the artifact was made: code-built map, two threat-landscape runs, the single writer, two feature runs from the published revision |
 | [hybrid/](hybrid/) | Demo run end to end: the teammate's mapper builds the map from Java and Python, `/atlas` adds the threat model as one validated proposal (2 runs, $0.92). Kit, proposals, generated Markdown, slide figure. |
 | [pilot/](pilot/) | A/B/C pilot: pre-registered protocol, 27 headless runs, Codex oracle and blind grading, results (ceiling effect; no measurable gain for the ATLAS arms on this task) |
-| [deck-source/](deck-source/) | Source of the 23-slide deck (main track 15 slides + 8 appendix slides). The live copy is a private claude.ai Slides artifact |
+| [deck-source/](deck-source/) | Source of the 24-slide deck (main track 16 slides + 8 appendix slides). The live copy is a private claude.ai Slides artifact |
 | `../../fixtures/demo-scenario-01/ID-MAP.md` | Old draft ID to qualified ID table |
 | `../../fixtures/demo-scenario-01/*.jsonl` | Machine-readable nodes/edges (`docs/graph-schema.md` fields) |
 

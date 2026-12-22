@@ -1,0 +1,33 @@
+<svg viewBox="0 0 1070 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:Inter,Arial,sans-serif">
+<defs><marker id="sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2E7D32"/></marker><marker id="sr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B3261E"/></marker></defs>
+<text x="20" y="38" font-size="18" font-weight="700" fill="#4A5361">Endpoints (ledgerwriter, transactionhistory, balancereader)</text>
+<text x="650" y="38" font-size="18" font-weight="700" fill="#4A5361">Controls</text>
+<path d="M350 141C500 141 500 392 650 392" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 141C500 141 500 236 650 236" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 487C500 487 500 392 650 392" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 487C500 487 500 236 650 236" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 184 650 184" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 132 650 132" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 340 650 340" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 236 650 236" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 288 650 288" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 314C500 314 500 80 650 80" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#sg)" opacity="0.85"/>
+<path d="M350 141C500 141 500 496 650 496" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#sr)" opacity="0.85"/>
+<path d="M350 487C500 487 500 496 650 496" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#sr)" opacity="0.85"/>
+<path d="M350 314C500 314 500 444 650 444" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#sr)" opacity="0.85"/>
+<path d="M350 314C500 314 500 548 650 548" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#sr)" opacity="0.85"/>
+<path d="M350 314C500 314 500 496 650 496" fill="none" stroke="#B3261E" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#sr)" opacity="0.85"/>
+<rect x="20" y="121" width="330" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/><text x="185" y="147" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">balancereader  GET /balances/{acco…</text>
+<rect x="20" y="294" width="330" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/><text x="185" y="320" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">ledgerwriter  POST /transactions</text>
+<rect x="20" y="467" width="330" height="40" rx="8" fill="#F1F2F4" stroke="#6B7785" stroke-width="2"/><text x="185" y="493" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">transactionhistory  GET /transacti…</text>
+<rect x="650" y="60" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="86" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Account format, self-send and positive am…</text>
+<rect x="650" y="112" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="138" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Balance check before save (not atomic)</text>
+<rect x="650" y="164" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="190" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">DB rules block update and delete</text>
+<rect x="650" y="216" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="242" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Java RS256 token verification</text>
+<rect x="650" y="268" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="294" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Local sender must be the token account</text>
+<rect x="650" y="320" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="346" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Optional in-memory uuid dedup, 1 hour</text>
+<rect x="650" y="372" width="400" height="40" rx="8" fill="#E6F4EA" stroke="#2E7D32" stroke-width="2"/><text x="850" y="398" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Path account equals token acct claim</text>
+<rect x="650" y="424" width="400" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/><text x="850" y="450" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Required: atomic balance reservation and …</text>
+<rect x="650" y="476" width="400" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/><text x="850" y="502" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Required: caller workload restriction, mT…</text>
+<rect x="650" y="528" width="400" height="40" rx="8" fill="#FBE9E7" stroke="#B3261E" stroke-width="2"/><text x="850" y="554" font-size="16.5" font-weight="600" fill="#111827" text-anchor="middle">Required: proof of authority for external…</text>
+</svg>
